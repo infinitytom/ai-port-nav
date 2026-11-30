@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "projects": [
   {
    "id": "soh",
@@ -15,11 +15,12 @@
    "note": "N64 反编译移植的标杆：高帧率、宽屏、随机器、大量 Mod，Windows/Linux/macOS/Switch 全平台。",
    "play": {
     "rating": "full",
-    "community": "发布四年多、版本持续更新，随机器社区长期完整游玩；评测普遍认为体验优于官方 NSO 版。",
+    "community": "发布四年多仍持续更新（9.3.1），社区通关与随机器玩法普遍，媒体长期评价为完整可玩；300 余个 open issue 中崩溃类仅十来个、多为边缘情况。",
     "sources": [
-     "https://en.wikipedia.org/wiki/Ship_of_Harkinian"
+     "https://en.wikipedia.org/wiki/Ship_of_Harkinian",
+     "https://www.videogameschronicle.com/news/zelda-ocarina-of-time-pc-port/"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -31,16 +32,17 @@
    "type": "decomp",
    "ai": "assist",
    "status": "released",
-   "repo": "HarbourMasters/2ship2harkinian",
+   "repo": "2ship2harkinian/2ship2harkinian",
    "featured": true,
-   "note": "与时之笛同团队，功能和增强选项最全的假面版本。",
+   "note": "与时之笛同团队，功能和增强选项最全的假面版本。 仓库已从 HarbourMasters 迁至 2ship2harkinian 组织。",
    "play": {
     "rating": "full",
-    "community": "2024 年起稳定发布至 4.x，随机器等玩法社区活跃，主线可完整游玩。",
+    "community": "可完整通关，近期 issue 主要是随机器逻辑与增强选项细节，另有零星启动崩溃；仓库已迁至 2ship2harkinian 组织。",
     "sources": [
-     "https://en.wikipedia.org/wiki/Ship_of_Harkinian"
+     "https://gamingonlinux.com/2024/11/unofficial-pc-port-of-zelda-majoras-mask-2-ship-2-harkinian-has-a-big-new-release-out",
+     "https://github.com/2ship2harkinian/2ship2harkinian/releases"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -57,12 +59,12 @@
    "note": "N64Recomp 静态重编译代表作，支持光追级渲染器 RT64、超高帧率；项目声明不使用生成式 AI。",
    "play": {
     "rating": "full",
-    "community": "发布两年多口碑很好；Steam Deck 实测稳定 60 帧、自动存档。唯一常见吐槽是原生不支持右摇杆视角。",
+    "community": "被广泛完整游玩、模组生态成熟；崩溃类 issue 多与特定显卡/驱动有关。",
     "sources": [
-     "https://steamdeckhq.com/tips-and-guides/zelda-majoras-mask-pc-steam-deck/",
-     "https://lemmy.imagisphe.re/post/726617"
+     "https://www.gamingonlinux.com/2025/05/zelda-64-recompiled-majoras-mask-adds-modding-support-texture-pack-support-optimizations-and-more",
+     "https://github.com/Zelda64Recomp/Zelda64Recomp/releases"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -79,12 +81,12 @@
    "note": "HarbourMasters 出品的 SM64 移植，2.0 版加入大量增强。",
    "play": {
     "rating": "mostly",
-    "community": "整体可玩；近 30 天有数个崩溃报告，多与随机器关卡切换和音频线程有关。",
+    "community": "主线与后期内容（随机器、库巴钥匙相关）都有玩家在玩，但仍有安卓关卡内崩溃、主菜单/音频设备断开崩溃等报告，评论区也有人遇到崩溃。",
     "sources": [
-     "https://gamingonlinux.com/2026/01/ghostship-is-a-new-super-mario-64-pc-port-from-harbourmasters",
-     "https://github.com/HarbourMasters/Ghostship/issues"
+     "https://www.gamingonlinux.com/2026/09/ghostship-the-super-mario-64-pc-port-from-harbour-masters-gets-vulkan-post-processing-a-web-player-and-more/",
+     "https://github.com/HarbourMasters/Ghostship/issues/308"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -147,12 +149,12 @@
    "note": "支持自定义赛道、高帧率与宽屏。",
    "play": {
     "rating": "mostly",
-    "community": "实测未遇到破坏性 bug，支持超宽屏与高刷；比赛中其他角色偶尔闪烁。",
+    "community": "大奖赛各杯可以跑完，但玩家持续报告杯赛结算、切换音频选项时崩溃以及 CPU 卡住等问题。",
     "sources": [
-     "https://retrohandhelds.gg/you-havent-played-mario-kart-64-like-this-before/",
-     "https://github.com/HarbourMasters/SpaghettiKart/issues"
+     "https://www.gamingonlinux.com/2026/02/spaghettikart-the-mario-kart-64-fan-made-pc-port-gets-a-big-upgrade",
+     "https://github.com/HarbourMasters/SpaghettiKart/issues/785"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -241,17 +243,18 @@
    "ai": "assist",
    "status": "released",
    "repo": "HarbourMasters/PaperBoat",
-   "featured": false,
+   "featured": true,
    "note": "2026 年 9 月发布 1.0，接受 AI 辅助的提交。",
    "wiki": "Paper Mario (video game)",
    "play": {
-    "rating": "partial",
-    "community": "1.0 刚发布，近 30 天多个剧情战斗处的崩溃报告（库巴兄弟战、开场打库巴等），建议勤存档或稍后再玩。",
+    "rating": "mostly",
+    "community": "已有玩家打到片尾（片尾名单错乱已修），较上次核查明显好转；但 Steam Deck 上序章库巴战黑屏卡死仍未解决，高帧率下连打类操作可能失效，作者自称菜单尚简陋。",
     "sources": [
-     "https://www.gamingonlinux.com/2026/09/harbour-masters-release-paperboat-their-paper-mario-64-pc-port/",
-     "https://github.com/HarbourMasters/PaperBoat/issues"
+     "https://github.com/HarbourMasters/PaperBoat/issues/229",
+     "https://github.com/HarbourMasters/PaperBoat/issues/218",
+     "https://www.gamingonlinux.com/2026/09/harbour-masters-release-paperboat-their-paper-mario-64-pc-port/"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -292,13 +295,14 @@
    "note": "N64Recomp 版，Mod 支持完善。",
    "wiki": "Banjo-Kazooie",
    "play": {
-    "rating": "mostly",
-    "community": "2026 年 1 月发布后反馈正面，支持高帧率与超宽屏；近期问题报告很少。",
+    "rating": "full",
+    "community": "已有玩家打到结局（结局过场与片尾小瑕疵、最终 Jinjo 雕像卡关属原版 1.0 bug）；另有 macOS 长时间运行冻结、Flatpak 启动崩溃等个别报告。",
     "sources": [
-     "https://www.timeextension.com/news/2026/01/banjo-recompiled-adds-better-frame-rates-widescreen-support-and-more-to-rares-n64-classic-and-you-can-play-it-on-steam-deck",
-     "https://github.com/BanjoRecomp/BanjoRecomp/issues"
+     "https://github.com/BanjoRecomp/BanjoRecomp/issues/127",
+     "https://github.com/BanjoRecomp/BanjoRecomp/issues/242",
+     "https://www.timeextension.com/news/2026/01/random-we-should-have-anticipated-this-28-years-ago-i-guess-banjo-recompiled-throws-up-an-amusing-issue"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -357,13 +361,13 @@
    "featured": true,
    "note": "2026 年 9 月更新，原生 PC 运行大金刚 64。",
    "play": {
-    "rating": "mostly",
-    "community": "8 月底正式发布，评论区反馈运行良好；近 30 天仅一个内存溢出崩溃报告。",
+    "rating": "full",
+    "community": "有玩家打到片尾（片尾字幕背景宽屏小问题），但仍有长时间游玩后访问冲突崩溃、Linux 启动器加载 ROM 段错误、AMD 显卡 D3D12 崩溃等报告。",
     "sources": [
-     "https://www.timeextension.com/news/2026/08/play-donkey-kong-64-like-never-before-in-this-promising-native-pc-port-made-without-the-use-of-genai",
-     "https://github.com/Rainchus/Donkey-Kong-64-Recompiled/issues"
+     "https://github.com/Rainchus/Donkey-Kong-64-Recompiled/issues/91",
+     "https://www.timeextension.com/news/2026/08/play-donkey-kong-64-like-never-before-in-this-promising-native-pc-port-made-without-the-use-of-genai"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -397,7 +401,16 @@
    "ai": "none",
    "status": "released",
    "repo": "HarvestMoon64Recomp/HarvestMoon64Recomp",
-   "note": "牧场物语 64 原生移植。"
+   "note": "牧场物语 64 原生移植。",
+   "play": {
+    "rating": "mostly",
+    "community": "SteamDeckHQ 实测运行流畅约 90 帧，issue 仅十余个（4:3 显示、Mac 退出报错、草多卡顿已修），但尚未见完整一年流程的游玩报告。",
+    "sources": [
+     "https://steamdeckhq.com/harvest-moon-64-native-pc-port-on-steam-deck/",
+     "https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/issues/18"
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "bm64",
@@ -410,7 +423,16 @@
    "status": "released",
    "repo": "RevoSucks/BM64Recomp",
    "note": "",
-   "wiki": "Bomberman 64 (1997 video game)"
+   "wiki": "Bomberman 64 (1997 video game)",
+   "play": {
+    "rating": "mostly",
+    "community": "SteamDeckHQ 实测玩得愉快，但 AppImage 版加载即崩溃（需改用 Linux x64 包），另有开场/关卡中随机冻结等未解决 issue；项目 3 月后基本停更，未见完整通关报告。",
+    "sources": [
+     "https://steamdeckhq.com/bomberman-64-native-pc-perfect-steam-deck/",
+     "https://github.com/RevoSucks/BM64Recomp/issues/11"
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "bmhero",
@@ -589,11 +611,12 @@
    "featured": true,
    "play": {
     "rating": "mostly",
-    "community": "版本迭代很快（1.1.x）；近 30 天有改设置时崩溃等报告，Linux 版仍为实验性。",
+    "community": "全部 issue（含早期启动崩溃、火山关卡冻结）均已关闭，媒体评价接近卡带原版体验；但未找到独立的完整通关报告，作者也说 Linux/macOS/安卓构建未在真机充分验证。",
     "sources": [
-     "https://github.com/JackandBeans/Snap64Recomp/issues"
+     "https://github.com/JackandBeans/Snap64Recomp/issues/11",
+     "https://www.generationamiga.com/2026/09/06/nintendo-64-favourite-pokemon-snap-makes-an-unexpected-windows-return/"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -635,12 +658,12 @@
    "note": "GameCube 塞尔达首个原生 PC 移植。",
    "play": {
     "rating": "full",
-    "community": "RPGFan 评测用 1.1–1.3 版完整通关，全程无崩溃，评分 90；近期少量报告集中在传送和 Mod 相关的崩溃。",
+    "community": "已非常成熟：RPGFan 评测一路玩到后期无崩溃，2.0 起支持 GC/Wii 多版本光盘与六大平台；尚缺韩版 Wii 光盘支持和 Wii 体感操作。",
     "sources": [
      "https://www.rpgfan.com/review/dusklight/",
-     "https://github.com/TwilitRealm/dusklight/issues"
+     "https://heldgames.com/guides/dusklight-2-0-mods-randomizer"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -751,12 +774,13 @@
    "wiki": "The Legend of Zelda: Link's Awakening (2019 video game)",
    "play": {
     "rating": "partial",
-    "community": "作者称测试版存在若干严重已知问题；玩家报告在固定地点（如丹佩小屋）崩溃。",
+    "community": "已到 v0.6.1 并覆盖六个平台，随机器/房间乱序说明全流程可达，但作者仍称有「数个严重已知问题」，issue 里动物村、传送、丹培小屋、启动等多处崩溃，暂无明确通关报告。",
     "sources": [
-     "https://www.techspot.com/news/114228-nintendo-switch-games-latest-targets-ai-built-pc.html",
-     "https://github.com/peiikai/LASRecomp/issues"
+     "https://github.com/peiikai/LASRecomp/issues/883",
+     "https://newreleases.io/project/github/peiikai/LASRecomp/release/beta_6",
+     "https://www.techspot.com/community/topics/switch-games-are-the-latest-targets-of-ai-built-pc-ports-and-zelda-links-awakening-is-already-playable.299165/"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -1358,12 +1382,13 @@
    "repo": "Zorkats/G-Diffuser",
    "featured": true,
    "play": {
-    "rating": "mostly",
-    "community": "作者称原版和扩展包内容均可从头玩到尾，社区暂无反例；近期仅安卓转译环境下的崩溃报告。",
+    "rating": "full",
+    "community": "玩家已跑完大奖赛并看到片尾（片尾音乐、颁奖烟花问题已修复），早期崩溃 issue 均已关闭；媒体实测赛道无崩溃。",
     "sources": [
-     "https://github.com/Zorkats/G-Diffuser/issues"
+     "https://github.com/Zorkats/G-Diffuser/issues/44",
+     "https://www.generationamiga.com/2026/08/11/f-zero-x-gets-a-native-pc-port-with-big-visual-and-performance-upgrades/"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-11-30"
    }
   },
   {
@@ -2660,7 +2685,7 @@
    "ai": "unknown",
    "status": "beta",
    "featured": false,
-   "note": "【疑遭下架/已失效：作者 Apolinario-coder 账号已从 GitHub 消失，portedgames 标注暂不可用】 Switch 版御天之剑 HD 的静态重编译，整理站标注可游玩。",
+   "note": "【疑遭下架/已失效：作者 Apolinario-coder 账号已从 GitHub 消失，portedgames 标注暂不可用；媒体称 11 月中旬随任天堂 DMCA 一波下架，未见官方迁移地址，现存的同名仓库均为第三方 fork】 Switch 版御天之剑 HD 的静态重编译，整理站标注可游玩。",
    "wiki": "The Legend of Zelda: Skyward Sword",
    "play": {
     "rating": "partial",
@@ -2682,8 +2707,8 @@
    "type": "recomp",
    "ai": "ai",
    "status": "beta",
-   "repo": "OpenSmash-Ultimate/ssbu-recomp",
-   "note": "早期版本，整理站标注可游玩。 无预编译游戏包，由安装器用你自己的转储本地构建。 仓库已迁至 OpenSmash-Ultimate 组织下（原 Denkishi/ssbu-recomp 已不存在）。",
+   "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+   "note": "WindowSmash 与 ssbu-recomp 已合并为 OpenSmash-Ultimate 主仓库（旧 ssbu-recomp 仓库保留历史并注明已迁移）。无预编译游戏包，由安装器用你自己的 13.0.4 转储本地构建；Windows 为主，Linux/macOS 实验性。",
    "targets": [
     "windows"
    ],
@@ -2707,7 +2732,7 @@
    "type": "recomp",
    "ai": "unknown",
    "status": "beta",
-   "note": "实验性 Windows x64 原生移植工具包：AArch64 静态重编译。 无预编译游戏包，由安装器用你自己的转储本地构建；项目正并入 OpenSmash-Ultimate/OpenSmash-Ultimate。",
+   "note": "实验性 Windows x64 原生移植工具包：AArch64 静态重编译。 无预编译游戏包，由安装器用你自己的转储本地构建；已与 ssbu-recomp 合并为 OpenSmash-Ultimate/OpenSmash-Ultimate，新版本请到合并后的仓库。",
    "repo": "OpenSmash-Ultimate/WindowSmash",
    "play": {
     "rating": "partial",
@@ -3254,7 +3279,7 @@
    "ai": "assist",
    "status": "beta",
    "wiki": "The Legend of Zelda: Ocarina of Time",
-   "note": "【疑遭下架/已失效：NotRexed/Hookshot 仓库与账号约 11 月 12–15 日从 GitHub 消失，据报道为开发者自行撤下而非任天堂 DMCA；最后的 GitHub 版本为 v2.1.0（11/11），尚无可信的官方迁移公告】 重制版发售数日内出现的原生重编译，更新很快（已到 v2.0.5），Windows/Linux；README 早期只保证科基利森林，新版已在修卡卡利科、海拉鲁平原、格鲁德峡谷的画面问题，尚无完整流程验证。需 Vulkan 网格着色器显卡，用自备 Switch 2 游戏本地构建。",
+   "note": "【疑遭下架/已失效：NotRexed/Hookshot 仓库与账号约 11 月 12–15 日从 GitHub 消失，据报道为开发者自行撤下而非任天堂 DMCA；最后的 GitHub 版本为 v2.1.0（11/11），之后项目先迁到作者自有域名的 Forgejo（git.notrexed.dev，v2.3.x），11 月 20 日又出现名为 NotRexed 的新 GitHub 账号 ItsNotRexed/Hookshot（v3.x），媒体称是作者本人页面，但尚未见作者明确公告，暂不直链】 重制版发售数日内出现的原生重编译，更新很快（已到 v2.0.5），Windows/Linux；README 早期只保证科基利森林，新版已在修卡卡利科、海拉鲁平原、格鲁德峡谷的画面问题，尚无完整流程验证。需 Vulkan 网格着色器显卡，用自备 Switch 2 游戏本地构建。",
    "search": "Hookshot Ocarina of Time Switch 2 recomp",
    "play": {
     "rating": "partial",
@@ -3320,7 +3345,7 @@
    "status": "beta",
    "search": "Power Moon Recomp Super Mario Odyssey",
    "wiki": "Super Mario Odyssey",
-   "note": "【疑遭下架/已失效：原 GitLab 仓库约 11 月 11 日起 404，疑似 DMCA；其他账号的重新上传与 GitHub 上的延续项目非原作者，未收录】 发布时媒体报道可从头玩到结局、Windows/Linux 原生；需自备 1.0.0 版游戏文件。"
+   "note": "【疑遭下架/已失效：原 GitLab 仓库约 11 月 11 日起 404，疑似 DMCA；其他账号的重新上传与 GitHub 上的延续项目非原作者，未收录（含 Simon3Sarkis/super-odyssey-pc-recomp，其 README 自述为 Power Moon 的延续）】 发布时媒体报道可从头玩到结局、Windows/Linux 原生；需自备 1.0.0 版游戏文件。"
   },
   {
    "id": "fefw",
@@ -3533,7 +3558,163 @@
    "status": "beta",
    "repo": "imnotsharingmyname/pcportastrobot",
    "wiki": "Astro Bot",
-   "note": "首个 PS5 独占的非官方原生 PC 移植（TweakTown、BornCity 报道），基于 AnyPS5 重链接与 KytyPS5 着色器转换，支持 DLSS 与帧生成；作者称大量借助 AI。早期版本可玩、CPU 负担重；需自备解密的 PS5 游戏文件，不含索尼代码。注意网上有冒充 AnyPS5/Kyty 的恶意仓库，请认准本仓库。"
+   "note": "首个 PS5 独占的非官方原生 PC 移植（TweakTown、BornCity 报道），基于 AnyPS5 重链接与 KytyPS5 着色器转换，支持 DLSS 与帧生成；作者称大量借助 AI。早期版本可玩、CPU 负担重；需自备解密的 PS5 游戏文件，不含索尼代码。注意网上有冒充 AnyPS5/Kyty 的恶意仓库，请认准本仓库。",
+   "play": {
+    "rating": "mostly",
+    "community": "多家媒体实测可正常游玩：中端机约 30–40 帧、开帧生成 60–120+，高端机 1440p 光追 60 帧；仍有着色器卡顿、Xbox 手柄无体感操作、超分仅限 N 卡，尚无完整通关报告。",
+    "sources": [
+     "https://www.tweaktown.com/news/114679/astro-bot-becomes-the-first-ps5-exclusive-to-get-an-unofficial-native-pc-port-with-dlss-pushing-it-past-120-fps/index.html",
+     "https://hothardware.com/news/first-ps5-exclusive-hits-pc-as-dlss-pushes-astro-bot-fan-port-past-120-fps"
+    ],
+    "checked": "2026-11-30"
+   }
+  },
+  {
+   "id": "sms-pc",
+   "game": "超级马力欧 阳光",
+   "game_en": "Super Mario Sunshine",
+   "platform": "GameCube",
+   "project": "SMS PC Port / SMS Launcher",
+   "type": "port",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "chasem-dev/sms-launcher",
+   "wiki": "Super Mario Sunshine",
+   "note": "基于作者自己的匹配反编译（sms-english）构建的原生 PC 移植，SMS Launcher 负责引导安装、HD 材质与 21 段高清过场、60 帧和联机合作，Windows/macOS/Linux（另有安卓与 Switch 自制版姊妹仓库）；需自备美版 GMSE01 光盘在本机构建，不含游戏内容。源码在 chasem-dev/sms-pc-port。DSOGaming 报道。"
+  },
+  {
+   "id": "starfox-ns2",
+   "game": "星际火狐（Switch 2 重制版）",
+   "game_en": "Star Fox (2026)",
+   "platform": "Switch 2",
+   "project": "SpaceAnimalsRecomp",
+   "type": "recomp",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "SerenityG4K/SpaceAnimalsRecomp",
+   "wiki": "Star Fox (2026 video game)",
+   "note": "6 月发售的 Switch 2《星际火狐》重制版的原生 Windows 静态重编译（Linux 为实验性），作者称几乎全部由 Claude Code 编写；需自备 2.0.0 版游戏在本机重编译，不提供游戏文件、密钥或固件。作者称已多次完整通关、60 帧有音效与存档，尚待社区验证。"
+  },
+  {
+   "id": "xc3recomp",
+   "game": "异度神剑3",
+   "game_en": "Xenoblade Chronicles 3",
+   "platform": "Switch",
+   "project": "xc3-recomp",
+   "type": "recomp",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "jmars125/xc3-recomp",
+   "wiki": "Xenoblade Chronicles 3",
+   "note": "异度神剑X 重编译作者的新作，原生 Windows x86-64 + Vulkan（Linux/Steam Deck 可构建但未测）；作者称从新游戏起剧情、过场与战斗都能玩，部分场景掉到 40 帧左右；代码大多由 Claude Code 编写。需自备游戏与 2.2.1 更新，在本机构建，产物请勿分享。"
+  },
+  {
+   "id": "melee-unlocked",
+   "game": "任天堂明星大乱斗 DX",
+   "game_en": "Super Smash Bros. Melee",
+   "platform": "GameCube",
+   "project": "Melee Unlocked",
+   "type": "port",
+   "ai": "ai",
+   "status": "released",
+   "repo": "Hero88go/melee-unlocked",
+   "wiki": "Super Smash Bros. Melee",
+   "note": "基于 doldecomp 100% 反编译源码编译的原生源码移植，Windows/Linux（macOS 需自行构建），支持 Slippi 等回滚联机；作者称大量借助 AI 完成，Android Authority 报道。需自备 NTSC 1.02 光盘镜像。"
+  },
+  {
+   "id": "albw",
+   "game": "塞尔达传说：众神的三角力量2",
+   "game_en": "The Legend of Zelda: A Link Between Worlds",
+   "platform": "3DS",
+   "project": "albw-native",
+   "type": "port",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "spacestate1/albw-native",
+   "wiki": "The Legend of Zelda: A Link Between Worlds",
+   "note": "基于 albw 反编译代码构建的原生移植，提供 Linux AppImage、安卓（实验）和掌机 armhf 版，Windows 需自行构建；README 称已能玩过大部分剧情（东之神殿、尤加一带已验证），后期迷宫多未测试。需自备解密欧版卡带转储，不含游戏数据。"
+  },
+  {
+   "id": "gen2recomped",
+   "game": "宝可梦 金/银/水晶",
+   "game_en": "Pokémon Gold and Silver",
+   "platform": "GBC",
+   "project": "Gen2Recomped",
+   "type": "port",
+   "ai": "unknown",
+   "status": "released",
+   "repo": "UNDERdecoded/Gen2Recomped",
+   "wiki": "Pokémon Gold and Silver",
+   "note": "从 Gen1Recomp 分支的 LÖVE2D 重新实现（读取你自己卡带的数据，并非严格意义的重编译），金/银/水晶标为稳定，另在扩展火红叶绿、绿宝石（alpha）；提供 Windows、安卓、Switch 自制版、iOS 等下载包，均不含 ROM，需 SHA-1 校验的自备转储。注意：README 提醒 gen1recomp[.]com 网站与项目无关、不可信。"
+  },
+  {
+   "id": "superwonders",
+   "game": "超级马力欧兄弟 惊奇",
+   "game_en": "Super Mario Bros. Wonder",
+   "platform": "Switch",
+   "project": "SuperWonders",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "vfjoo888/SuperWonders",
+   "wiki": "Super Mario Bros. Wonder",
+   "note": "与已失效的 SuperMarioWonderRecomp 无关的另一个独立静态重编译项目，原生 Windows，更新活跃（11 月底到 0.9.x）；需自备 Switch 版游戏在本机构建。"
+  },
+  {
+   "id": "regaliant",
+   "game": "恶魔之魂（PS5 重制版）",
+   "game_en": "Demon's Souls (2020)",
+   "platform": "PS5",
+   "project": "Regaliant",
+   "type": "port",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "SulphurS16/Regaliant",
+   "wiki": "Demon's Souls (2020 video game)",
+   "note": "Bluepoint 重制版的非官方 Windows 原生移植：游戏自身 x86-64 代码直接运行（无 CPU 模拟），Vulkan 渲染，支持键鼠、DLSS/FSR/XeSS、超宽屏与 HDR；首次启动需编译着色器约 1 小时，仅离线。TweakTown、Wccftech 报道多数区域约 60 帧，尚无完整通关报告。需自备 PPSA01341 1.07 版并自行解密，不含游戏数据、代码或密钥；提交记录显示大量借助 AI。"
+  },
+  {
+   "id": "sm3dl",
+   "game": "超级马力欧 3D 乐园",
+   "game_en": "Super Mario 3D Land",
+   "platform": "3DS",
+   "project": "super-mario-3d-land-recompiled",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "lead",
+   "repo": "Okxmir/super-mario-3d-land-recompiled",
+   "wiki": "Super Mario 3D Land",
+   "note": "线索：3DS《超级马力欧 3D 乐园》的原生 Windows/Linux 实验性重编译，用自备欧版卡带在本机构建；DSOGaming 移植汇总提及，尚未确认有可玩的发布版本。"
+  },
+  {
+   "id": "saros",
+   "game": "Saros",
+   "game_en": "Saros",
+   "platform": "PS5",
+   "project": "Saros-Recomp",
+   "type": "port",
+   "ai": "unknown",
+   "status": "lead",
+   "repo": "portingpete/Saros-Recomp",
+   "wiki": "Saros (video game)",
+   "note": "线索：基于 AnyPS5 让 Housemarque 新作《Saros》在 Windows 原生运行，提供本地构建套件（v0.3.0），需自备解密的 PPSA07631 1.000 版；目前作者只验证到开场序章（移动与镜头教程、存档可读），retrogems 报道。"
+  },
+  {
+   "id": "longshot-ps5",
+   "game": "塞尔达传说：时之笛（Switch 2 重制版）",
+   "game_en": "The Legend of Zelda: Ocarina of Time (Switch 2 remake)",
+   "platform": "Switch 2",
+   "project": "PS5_Longshot",
+   "type": "port",
+   "ai": "unknown",
+   "status": "lead",
+   "repo": "heydemoura/PS5_Longshot",
+   "wiki": "The Legend of Zelda: Ocarina of Time",
+   "targets": [
+    "ps5"
+   ],
+   "targetsChecked": true,
+   "note": "线索：把时之笛 Switch 2 重制版的 Longshot 静态重编译移植到破解 PS5 自制程序，仓库提供 Linux/Windows 上的 PS5 构建器、不提供 PC 版；需自备游戏在本机构建。社区称 30–60 帧、着色器准备耗时较长，发布与可玩性尚待核实。"
   }
  ]
 }
