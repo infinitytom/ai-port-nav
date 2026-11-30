@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T10:51:02.612Z",
+ "generated": "2026-11-30T02:11:00.303Z",
  "covers": {
   "soh": {
    "src": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1695,6 +1695,94 @@
    "h": 365,
    "page": "https://en.wikipedia.org/wiki/Astro_Bot",
    "title": "Astro Bot",
+   "how": "title"
+  },
+  "sms-pc": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/0/05/Super_Mario_Sunshine_Box_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 261,
+   "h": 363,
+   "page": "https://en.wikipedia.org/wiki/Super_Mario_Sunshine",
+   "title": "Super Mario Sunshine",
+   "how": "title"
+  },
+  "starfox-ns2": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/0/03/StarFox2026Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 316,
+   "h": 316,
+   "page": "https://en.wikipedia.org/wiki/Star_Fox_(2026_video_game)",
+   "title": "Star Fox (2026 video game)",
+   "how": "title"
+  },
+  "xc3recomp": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 316,
+   "h": 316,
+   "page": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3",
+   "title": "Xenoblade Chronicles 3",
+   "how": "title"
+  },
+  "melee-unlocked": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/7/75/Super_Smash_Bros_Melee_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 267,
+   "h": 373,
+   "page": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+   "title": "Super Smash Bros. Melee",
+   "how": "title"
+  },
+  "albw": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/1/1b/The_Legend_of_Zelda_A_Link_Between_Worlds_NA_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 250,
+   "h": 250,
+   "page": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_Between_Worlds",
+   "title": "The Legend of Zelda: A Link Between Worlds",
+   "how": "title"
+  },
+  "gen2recomped": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/4c/Pok%C3%A9mon_box_art_-_Gold_Version.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 446,
+   "h": 223,
+   "page": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+   "title": "Pokémon Gold and Silver",
+   "how": "title"
+  },
+  "superwonders": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/a/a3/Mariowonder.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 298,
+   "h": 296,
+   "page": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+   "title": "Super Mario Bros. Wonder",
+   "how": "title"
+  },
+  "regaliant": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/1/11/Demons_Souls_remake_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 273,
+   "h": 365,
+   "page": "https://en.wikipedia.org/wiki/Demon%27s_Souls_(2020_video_game)",
+   "title": "Demon's Souls (2020 video game)",
+   "how": "title"
+  },
+  "sm3dl": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/42/Super-Mario-3D-Land-Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 250,
+   "h": 250,
+   "page": "https://en.wikipedia.org/wiki/Super_Mario_3D_Land",
+   "title": "Super Mario 3D Land",
+   "how": "title"
+  },
+  "saros": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/9/95/Saros_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 273,
+   "h": 365,
+   "page": "https://en.wikipedia.org/wiki/Saros_(video_game)",
+   "title": "Saros (video game)",
+   "how": "title"
+  },
+  "longshot-ps5": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 378,
+   "h": 264,
+   "page": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+   "title": "The Legend of Zelda: Ocarina of Time",
    "how": "title"
   }
  }
