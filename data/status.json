@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:06:55.532Z",
+ "generated": "2026-11-30T02:13:01.633Z",
  "repos": {
   "HarbourMasters/Shipwright": {
    "stars": 6184,
@@ -2563,7 +2563,7 @@
   },
   "mstan/EmeraldRecomp": {
    "stars": 63,
-   "pushed_at": "2026-11-30T00:51:31Z",
+   "pushed_at": "2026-11-30T02:10:09Z",
    "archived": false,
    "release": {
     "tag": "v0.1.8",
@@ -2582,9 +2582,9 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 2,
+    "issues30d": 3,
     "bugs30d": 0,
-    "open": 2,
+    "open": 3,
     "bugTitles": []
    },
    "assets": [
@@ -2632,7 +2632,7 @@
   },
   "mstan/MarioKartSuperCircuitRecomp": {
    "stars": 91,
-   "pushed_at": "2026-11-30T00:51:29Z",
+   "pushed_at": "2026-11-30T02:09:59Z",
    "archived": false,
    "release": {
     "tag": "v0.1.14",
@@ -3671,7 +3671,7 @@
    "targetsFrom": "assets"
   },
   "ZeldaWWHDRecomp/ZeldaWWHDRecomp": {
-   "stars": 1800,
+   "stars": 1801,
    "pushed_at": "2026-11-30T01:56:52Z",
    "archived": false,
    "release": {
@@ -4268,7 +4268,7 @@
    "assets": []
   },
   "supermedo/bloodborne_pc": {
-   "stars": 5764,
+   "stars": 5765,
    "pushed_at": "2026-11-14T21:58:22Z",
    "archived": false,
    "release": {
@@ -4410,7 +4410,7 @@
    "targetsFrom": "assets"
   },
   "HayatoG/iss_pc": {
-   "stars": 1289,
+   "stars": 1290,
    "pushed_at": "2026-11-27T15:06:08Z",
    "archived": false,
    "release": {
@@ -4471,15 +4471,15 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 42,
-    "bugs30d": 11,
-    "open": 40,
+    "issues30d": 43,
+    "bugs30d": 13,
+    "open": 41,
     "bugTitles": [
+     "U2 crash 0.3.16",
+     "Crashing on Launch",
      "Since new update 3.16 game immadiately crashes after loading.",
      "AMD gpu crash",
-     "Crash in Uncharted 1 - Community build by drakolordx7 2026-11-04",
-     "Uncharted 1 Game Crash Log Radeon 7900xtx 5800x3d",
-     "U3 chapter 5 crash"
+     "Crash in Uncharted 1 - Community build by drakolordx7 2026-11-04"
     ]
    },
    "assets": [
@@ -4707,8 +4707,8 @@
    "targetsFrom": "assets"
   },
   "boykopovar/AnyPS5": {
-   "stars": 63299,
-   "pushed_at": "2026-11-30T02:07:39Z",
+   "stars": 63301,
+   "pushed_at": "2026-11-30T02:10:28Z",
    "archived": false,
    "release": {
     "tag": "v0.1.5",
@@ -6035,7 +6035,7 @@
    "targetsFrom": "assets"
   },
   "valentderah/totk-pc-recomp": {
-   "stars": 8524,
+   "stars": 8525,
    "pushed_at": "2026-11-29T19:22:19Z",
    "archived": false,
    "release": {
@@ -6075,7 +6075,7 @@
    "targetsFrom": "assets"
   },
   "Revivedx/SavageWindRecomp": {
-   "stars": 5373,
+   "stars": 5374,
    "pushed_at": "2026-11-29T23:27:02Z",
    "archived": false,
    "release": {
@@ -6239,7 +6239,7 @@
    "targetsFrom": "assets"
   },
   "morerokk/MHGURecomp": {
-   "stars": 801,
+   "stars": 802,
    "pushed_at": "2026-11-29T23:20:20Z",
    "archived": false,
    "release": {
@@ -6709,8 +6709,8 @@
      "windows",
      "linux"
     ],
-    "issues30d": 27,
-    "bugs30d": 6,
+    "issues30d": 26,
+    "bugs30d": 5,
     "open": 20,
     "bugTitles": [
      "Game freezes after cutscene",
