@@ -3671,7 +3671,11 @@
    "status": "beta",
    "repo": "SulphurS16/Regaliant",
    "wiki": "Demon's Souls (2020 video game)",
-   "note": "Bluepoint 重制版的非官方 Windows 原生移植：游戏自身 x86-64 代码直接运行（无 CPU 模拟），Vulkan 渲染，支持键鼠、DLSS/FSR/XeSS、超宽屏与 HDR；首次启动需编译着色器约 1 小时，仅离线。TweakTown、Wccftech 报道多数区域约 60 帧，尚无完整通关报告。需自备 PPSA01341 1.07 版并自行解密，不含游戏数据、代码或密钥；提交记录显示大量借助 AI。"
+   "note": "Bluepoint 重制版的非官方 Windows 原生移植：游戏自身 x86-64 代码直接运行（无 CPU 模拟），Vulkan 渲染，支持键鼠、DLSS/FSR/XeSS、超宽屏与 HDR；首次启动需编译着色器约 1 小时，仅离线。TweakTown、Wccftech 报道多数区域约 60 帧，尚无完整通关报告。需自备 PPSA01341 1.07 版并自行解密，不含游戏数据、代码或密钥；提交记录显示大量借助 AI。",
+   "targets": [
+    "windows"
+   ],
+   "targetsChecked": true
   },
   {
    "id": "sm3dl",
@@ -3681,10 +3685,10 @@
    "project": "super-mario-3d-land-recompiled",
    "type": "recomp",
    "ai": "unknown",
-   "status": "lead",
+   "status": "beta",
    "repo": "Okxmir/super-mario-3d-land-recompiled",
    "wiki": "Super Mario 3D Land",
-   "note": "线索：3DS《超级马力欧 3D 乐园》的原生 Windows/Linux 实验性重编译，用自备欧版卡带在本机构建；DSOGaming 移植汇总提及，尚未确认有可玩的发布版本。"
+   "note": "3DS《超级马力欧 3D 乐园》的原生 Windows/Linux 实验性重编译（已有 v1.1.x 下载包），用自备欧版卡带在本机构建；DSOGaming 移植汇总提及，可玩性尚待社区验证。"
   },
   {
    "id": "saros",
