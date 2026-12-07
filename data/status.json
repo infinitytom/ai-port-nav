@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:04:51.852Z",
+ "generated": "2026-12-07T02:12:35.040Z",
  "repos": {
   "HarbourMasters/Shipwright": {
    "stars": 6223,
@@ -1276,7 +1276,7 @@
   },
   "keepvaibin/nebula": {
    "stars": 696,
-   "pushed_at": "2026-12-07T01:29:03Z",
+   "pushed_at": "2026-12-07T02:06:03Z",
    "archived": false,
    "release": {
     "tag": "v2.0.0-beta.1",
@@ -2181,7 +2181,7 @@
    "targetsFrom": "assets"
   },
   "OAleex/ShaolinMonksRecomp": {
-   "stars": 404,
+   "stars": 405,
    "pushed_at": "2026-11-24T00:18:42Z",
    "archived": false,
    "release": {
@@ -2676,7 +2676,7 @@
   },
   "moozilla/boktai3-decomp": {
    "stars": 4,
-   "pushed_at": "2026-12-07T02:01:30Z",
+   "pushed_at": "2026-12-07T02:13:10Z",
    "archived": false,
    "release": null,
    "targets": [],
@@ -4087,7 +4087,7 @@
      "linux",
      "macos"
     ],
-    "issues30d": 21,
+    "issues30d": 20,
     "bugs30d": 3,
     "open": 34,
     "bugTitles": [
@@ -4666,7 +4666,7 @@
   },
   "boykopovar/AnyPS5": {
    "stars": 63795,
-   "pushed_at": "2026-12-07T01:55:04Z",
+   "pushed_at": "2026-12-07T02:15:03Z",
    "archived": false,
    "release": {
     "tag": "v0.1.5",
@@ -6037,7 +6037,7 @@
    "targetsFrom": "assets"
   },
   "Revivedx/SavageWindRecomp": {
-   "stars": 5712,
+   "stars": 5713,
    "pushed_at": "2026-12-07T01:11:39Z",
    "archived": false,
    "release": {
