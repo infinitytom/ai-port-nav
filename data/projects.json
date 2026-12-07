@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "projects": [
   {
    "id": "soh",
@@ -108,7 +108,7 @@
      "https://en.wikipedia.org/wiki/Super_Mario_64_Coop_Deluxe",
      "https://www.pcgamer.com/super-mario-64-online-turns-the-classic-into-a-co-op-platformer"
     ],
-    "checked": "2026-11-02"
+    "checked": "2026-12-07"
    }
   },
   {
@@ -196,7 +196,7 @@
      "https://www.engadget.com/gaming/pc/fans-made-a-native-star-fox-64-pc-port-with-some-modern-flourishes-174612229.html",
      "https://hothardware.com/news/star-fox-64-starship-port"
     ],
-    "checked": "2026-11-02"
+    "checked": "2026-12-07"
    },
    "targets": [
     "windows",
@@ -345,7 +345,7 @@
      "https://timeextension.com/news/2023/11/perfect-dark-has-got-a-fanmade-pc-port-which-adds-a-bunch-of-great-qol-features",
      "https://www.tweaktown.com/news/94083/nintendo-64-classic-perfect-dark-ported-to-pc-playable-in-4k-60-fps-with-keyboard-and-mouse/index.html"
     ],
-    "checked": "2026-11-02"
+    "checked": "2026-12-07"
    }
   },
   {
@@ -693,25 +693,30 @@
    "game": "动物森友会（GC）",
    "game_en": "Animal Crossing",
    "platform": "GameCube",
-   "project": "ACGC-PC-Port",
+   "project": "Nookery（原 ACGC-PC-Port）",
    "type": "port",
    "ai": "ai",
    "status": "released",
-   "note": "作者披露使用 Claude Code 制作。",
+   "note": "作者披露使用 Claude Code 制作。已更名 Nookery 并发布 v1.0.0，提供 Windows/macOS/Linux/Android/iOS 包。",
    "wiki": "Animal Crossing (video game)",
-   "repo": "flyngmt/ACGC-PC-Port",
+   "repo": "flyngmt/Nookery",
    "featured": false,
    "play": {
     "rating": "mostly",
-    "community": "媒体与玩家（含 Steam Deck 实机）普遍认为日常游玩已可行；仍为 playtest 版，有音频杂音、偶发黑屏/贴图错误、物品栏软锁，作者建议备份存档。",
+    "community": "更名 Nookery 后发布 1.0，修复多处崩溃与软锁，社区普遍认为日常游玩可行；近期 issue 仍有与村民对话崩溃、Linux 旧存档崩溃、macOS 岛屿软锁等报告，建议备份存档。",
     "sources": [
-     "https://www.pcgamer.com/games/sim/a-native-port-of-the-gamecube-animal-crossing-has-made-its-way-to-pc-which-means-all-other-cozy-games-are-cancelled-as-nothing-else-matters",
-     "https://opencritic.com/news/28356/animal-crossing-fans-floored-by-pc-release"
+     "https://newreleases.io/project/github/flyngmt/Nookery/release/v1.0.0",
+     "https://heldgames.com/guides/gamecube-recompiled-games-list",
+     "https://steamdeckhq.com/news/animal-crossing-native-pc-port-on-steam-deck/"
     ],
-    "checked": "2026-11-02"
+    "checked": "2026-12-07"
    },
    "targets": [
-    "windows"
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
    ],
    "targetsChecked": true
   },
@@ -820,7 +825,7 @@
      "https://www.zeldadungeon.net/a-link-to-the-past-has-been-reverse-engineered-unofficial-pc-port-now-available/",
      "https://www.techspot.com/news/97469-legend-zelda-link-past-recreated-pc-reverse-engineered.html"
     ],
-    "checked": "2026-11-02"
+    "checked": "2026-12-07"
    },
    "targetsChecked": true,
    "featured": true
@@ -1352,7 +1357,7 @@
    "type": "decomp",
    "ai": "unknown",
    "status": "released",
-   "note": "报道称可游玩。",
+   "note": "GoldenEye 007 反编译 PC 移植，提供 Windows 与 Steam Deck（Linux）包；注意媒体报道的「21 关原生 PC 移植」多指另一项目 jkdansereau/goldeneye-pc-port，本项目尚无独立实测。",
    "wiki": "GoldenEye 007 (1997 video game)",
    "repo": "murkantor/Project-Midas"
   },
@@ -2554,11 +2559,20 @@
    "status": "beta",
    "repo": "boykopovar/AnyPS5",
    "wiki": false,
-   "note": "把 PS5 可执行文件预先转换为原生 Windows/Linux 程序的重链接器，已发布 v0.1.4；目前可确认《Dreaming Sarah》可玩，非官方追踪站称有 7 款可通关，尚未证实。请只从 GitHub Releases 下载，网上有仿冒站。",
+   "note": "把 PS5 可执行文件预先转换为原生 Windows/Linux 程序的重链接器，已发布 v0.1.5（11 月 11 日），着色器指令覆盖已达 100%；目前可确认《Dreaming Sarah》可玩，非官方追踪站称有 7 款可通关，尚未证实。请只从 GitHub Releases 下载，网上有仿冒站。",
    "targets": [
     "windows",
     "linux"
-   ]
+   ],
+   "play": {
+    "rating": "partial",
+    "community": "作者与媒体仅确认 2D 游戏《Dreaming Sarah》稳定 60 帧可玩，媒体明确称复杂 3D 游戏尚无法正常运行，「7 款可通关」的说法仍无可靠证实；《Saros》等社区移植基于它推进中。",
+    "sources": [
+     "https://www.tweaktown.com/news/114005/anyps5-now-translates-every-ps5-gpu-shader-instruction-it-tracks-but-games-are-still-a-way-off/index.html",
+     "https://hothardware.com/news/anyps5-hits-100-gpu-shader-coverage-for-playing-ps5-games-on-pc"
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "ps3recomp",
@@ -2758,7 +2772,7 @@
    "ai": "ai",
    "status": "lead",
    "repo": "Nycolazs/EoWRecomp",
-   "note": "开发中，已发布 alpha_1 预览版（Android/macOS），可玩程度待核实。"
+   "note": "开发中，已发布 alpha_1 预览版（Android/macOS），可玩程度待核实。 10 月 21 日后无更新，社区询问项目是否继续，疑似停滞。"
   },
   {
    "id": "astralchain",
@@ -2900,8 +2914,8 @@
    "project": "Yo-kai Watch 4++ Recomp",
    "type": "recomp",
    "ai": "ai",
-   "status": "lead",
-   "note": "ARM64 转 C、NVN 转 Vulkan，目标 Windows/Linux。",
+   "status": "beta",
+   "note": "ARM64 转 C、NVN 转 Vulkan 的妖怪手表 4++ 原生移植，11 月 13 日发布首个公开版本 1.0.0，提供 Windows/Linux 构建，支持高帧率、超宽屏与联机；需自备游戏转储，不含游戏文件和密钥。",
    "repo": "ILFforever/YW4Recomp"
   },
   {
@@ -3428,7 +3442,21 @@
    "status": "beta",
    "repo": "kuraeow/ultratears",
    "wiki": "The Legend of Zelda: Tears of the Kingdom",
-   "note": "另一个王国之泪原生 PC / Steam Deck 移植（与 TotK PC Recomp 不同项目），Release 有预编译程序，需自备 1.4.3 版解包文件本地构建，不提供游戏文件、密钥或转储工具；v0.3.0 修复了地底在 AMD 显卡和 Deck 上的画面错误与崩溃，重做体感瞄准。"
+   "note": "另一个王国之泪原生 PC / Steam Deck 移植（与 TotK PC Recomp 不同项目），Release 有预编译程序，需自备 1.4.3 版解包文件本地构建，不提供游戏文件、密钥或转储工具；最新 v0.4.0（11 月 11 日）；v0.3.0 修复了地底在 AMD 显卡和 Deck 上的画面错误与崩溃，重做体感瞄准。",
+   "play": {
+    "rating": "partial",
+    "community": "作者称流程可玩，但近 30 天 41 个 issue（27 个未关闭）中有多条随机崩溃、新开存档崩溃、给马命名崩溃等报告，实际稳定性不及作者描述；媒体只转述更新日志，没有实测（注意 Notebookcheck 等报道的「王国之泪 PC 移植」多指另一项目 SkyboundTOTK）。",
+    "sources": [
+     "https://github.com/kuraeow/ultratears/issues",
+     "https://en.gamegpu.com/news/igry/nativnyj-port-zelda-tears-of-the-kingdom-dlya-pk-i-steam-deck-obnovilsya-do-versii-0-3-0"
+    ],
+    "checked": "2026-12-07"
+   },
+   "targets": [
+    "windows",
+    "linux"
+   ],
+   "targetsChecked": true
   },
   {
    "id": "mhgu",
@@ -3441,7 +3469,23 @@
    "status": "beta",
    "repo": "morerokk/MHGURecomp",
    "wiki": "Monster Hunter Generations Ultimate",
-   "note": "MHGU 原生 PC 移植，Release 提供 Windows、Linux 和实验性 Android 包；需自备 1.4.0 版转储，不含游戏文件和密钥。作者称单人与联机均可完整游玩，与模拟器的跨平台联机仍属实验性。"
+   "note": "MHGU 原生 PC 移植，Release 提供 Windows、Linux 和实验性 Android 包；需自备 1.4.0 版转储，不含游戏文件和密钥。作者称单人与联机均可完整游玩，与模拟器的跨平台联机仍属实验性。",
+   "play": {
+    "rating": "mostly",
+    "community": "作者称单人和联机「完全可玩但有些 bug」，社区非常活跃（近 30 天 42 个 issue，好友列表、联机大厅等持续加入），崩溃报告零星（进村屋、断线时），媒体多为转述。",
+    "sources": [
+     "https://raw.githubusercontent.com/morerokk/MHGURecomp/master/README.md",
+     "https://wccftech.com/monster-hunter-generations-ultimate-240-fps-pc-port-amd-fsr-4/",
+     "https://mixed-news.com/en/monster-hunter-generations-ultimate-pc-recomp-friends-list/"
+    ],
+    "checked": "2026-12-07"
+   },
+   "targets": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "targetsChecked": true
   },
   {
    "id": "dread",
@@ -3476,7 +3520,21 @@
    "status": "beta",
    "repo": "Zexyen/Witch-Time",
    "wiki": "Bayonetta 3",
-   "note": "猎天使魔女3 原生 PC 静态重编译，Windows（Release 压缩包附 sha256）与 Linux/Steam Deck；需自备 exefs/romfs 在本机构建，不含游戏代码、素材、SDK 或密钥。作者称游戏流程 60 帧（东京、涩谷已测）、偶有短暂卡顿，120 帧和 FSR 3.1 为实验性。"
+   "note": "猎天使魔女3 原生 PC 静态重编译，Windows（Release 压缩包附 sha256）、Linux/Steam Deck 与实验性 Apple Silicon macOS（v0.19.0 起）；需自备 exefs/romfs 在本机构建，不含游戏代码、素材、SDK 或密钥。作者称游戏流程 60 帧（东京、涩谷已测）、偶有短暂卡顿，120 帧和 FSR 3.1 为实验性。",
+   "play": {
+    "rating": "partial",
+    "community": "作者状态表只测试了东京和涩谷章节，未见社区通关报告；issue 中有 Intel 核显随机崩溃、到达涩谷崩溃、无限加载等问题（DSOGaming 报道的「猎天使魔女3 PC 移植」是另一项目 B3-Express）。",
+    "sources": [
+     "https://raw.githubusercontent.com/zexyen/witch-time/HEAD/README.md"
+    ],
+    "checked": "2026-12-07"
+   },
+   "targets": [
+    "windows",
+    "linux",
+    "macos"
+   ],
+   "targetsChecked": true
   },
   {
    "id": "mp4beyond",
@@ -3506,7 +3564,21 @@
    "status": "beta",
    "repo": "AksharDP/xc2-recomp",
    "wiki": "Xenoblade Chronicles 2",
-   "note": "异度神剑2 原生 Windows 静态重编译（Vulkan），可通过 RecompLauncher 安装；需自备本体与 3.0.1 更新（DLC 可选）及自己主机导出的密钥，不含游戏文件。Tecnobits 实测 60–100 帧、未遇闪退，仅有雾效闪烁；需 AVX2 与 Vulkan 1.3。"
+   "note": "异度神剑2 原生 Windows/Linux 静态重编译（Vulkan），可通过 RecompLauncher 安装；需自备本体与 3.0.1 更新（DLC 可选）及自己主机导出的密钥，不含游戏文件。Tecnobits 实测 60–100 帧、未遇闪退，仅有雾效闪烁；需 AVX2 与 Vulkan 1.3。",
+   "play": {
+    "rating": "mostly",
+    "community": "Tecnobits 实测 60–100 帧、测试中未闪退，仅远景雾效闪烁；已有玩家在 issue 中反馈黄金国 DLC 的性能问题，说明游玩已深入到后期，近 30 天几乎没有崩溃类 issue，但尚无完整通关报告。",
+    "sources": [
+     "https://tecnobits.net/?p=98167",
+     "https://www.generationamiga.com/2026/11/04/xenoblade-chronicles-2-is-getting-an-unofficial-pc-port-and-its-already-playable/"
+    ],
+    "checked": "2026-12-07"
+   },
+   "targets": [
+    "windows",
+    "linux"
+   ],
+   "targetsChecked": true
   },
   {
    "id": "xcxrecomp",
@@ -3580,7 +3652,7 @@
    "status": "beta",
    "repo": "chasem-dev/sms-launcher",
    "wiki": "Super Mario Sunshine",
-   "note": "基于作者自己的匹配反编译（sms-english）构建的原生 PC 移植，SMS Launcher 负责引导安装、HD 材质与 21 段高清过场、60 帧和联机合作，Windows/macOS/Linux（另有安卓与 Switch 自制版姊妹仓库）；需自备美版 GMSE01 光盘在本机构建，不含游戏内容。源码在 chasem-dev/sms-pc-port。DSOGaming 报道。"
+   "note": "基于作者自己的匹配反编译（sms-english）构建的原生 PC 移植，SMS Launcher 负责引导安装、HD 材质与 21 段高清过场、60 帧和联机合作，Windows/macOS/Linux（安卓包已于 10 月底撤下，README 链接的 Switch 版目前失效）；需自备美版 GMSE01 光盘在本机构建，不含游戏内容。源码在 chasem-dev/sms-pc-port。DSOGaming 报道。"
   },
   {
    "id": "starfox-ns2",
@@ -3619,7 +3691,7 @@
    "status": "released",
    "repo": "Hero88go/melee-unlocked",
    "wiki": "Super Smash Bros. Melee",
-   "note": "基于 doldecomp 100% 反编译源码编译的原生源码移植，Windows/Linux（macOS 需自行构建），支持 Slippi 等回滚联机；作者称大量借助 AI 完成，Android Authority 报道。需自备 NTSC 1.02 光盘镜像。"
+   "note": "基于 doldecomp 100% 反编译源码编译的原生源码移植，Windows/Linux（macOS 需自行构建），支持 Slippi 等回滚联机，更新频繁；作者称大量借助 AI 完成（Android Authority 报道中顺带提及，该文主要实测的是另一项目）。需自备 NTSC 1.02 光盘镜像。"
   },
   {
    "id": "albw",
@@ -3698,10 +3770,10 @@
    "project": "Saros-Recomp",
    "type": "port",
    "ai": "unknown",
-   "status": "lead",
+   "status": "beta",
    "repo": "portingpete/Saros-Recomp",
    "wiki": "Saros (video game)",
-   "note": "线索：基于 AnyPS5 让 Housemarque 新作《Saros》在 Windows 原生运行，提供本地构建套件（v0.3.0），需自备解密的 PPSA07631 1.000 版；目前作者只验证到开场序章（移动与镜头教程、存档可读），retrogems 报道。"
+   "note": "基于 AnyPS5 让 Housemarque 新作《Saros》在 Windows 原生运行，11 月 30 日合入 RC2 构建套件（带图形启动器与性能预设），需自备解密的 PPSA07631 版本；gamegpu 称部分可玩：已确认序章流程、存档与重启，后续内容未验证。"
   },
   {
    "id": "longshot-ps5",
@@ -3711,14 +3783,118 @@
    "project": "PS5_Longshot",
    "type": "port",
    "ai": "unknown",
-   "status": "lead",
+   "status": "beta",
    "repo": "heydemoura/PS5_Longshot",
    "wiki": "The Legend of Zelda: Ocarina of Time",
    "targets": [
     "ps5"
    ],
    "targetsChecked": true,
-   "note": "线索：把时之笛 Switch 2 重制版的 Longshot 静态重编译移植到破解 PS5 自制程序，仓库提供 Linux/Windows 上的 PS5 构建器、不提供 PC 版；需自备游戏在本机构建。社区称 30–60 帧、着色器准备耗时较长，发布与可玩性尚待核实。"
+   "note": "把时之笛 Switch 2 重制版的 Longshot 静态重编译移植到破解 PS5 自制程序，已发布 v0.2.0；仓库提供 Linux/Windows 上的 PS5 构建器、不提供 PC 版，需自备游戏在本机构建。社区称 30–60 帧、着色器准备耗时较长，可玩性尚无独立实测。"
+  },
+  {
+   "id": "mgs-twinsnakes",
+   "game": "合金装备：双蛇",
+   "game_en": "Metal Gear Solid: The Twin Snakes",
+   "platform": "GameCube",
+   "project": "Twin Snakes Recomp",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "gminustwo/mgs-snakes",
+   "wiki": "Metal Gear Solid: The Twin Snakes",
+   "note": "GameCube 版《合金装备：双蛇》的静态重编译原生 PC 移植（PPC→C++），11 月底上线、12 月 6 日已到 v1.1.1，Windows（需 AVX2）/Linux/Steam Deck/Apple Silicon Mac，另有实验性安卓；需自备美版光盘镜像，vgtimes、Held Games 报道。"
+  },
+  {
+   "id": "sm3dw-super3d",
+   "game": "超级马力欧3D世界 + 狂怒世界",
+   "game_en": "Super Mario 3D World + Bowser's Fury",
+   "platform": "Switch",
+   "project": "Super3D",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "vfjoo888/Super3D",
+   "wiki": "Super Mario 3D World",
+   "note": "Switch 版《超级马力欧3D世界+狂怒世界》的原生 PC 静态重编译（与马力欧惊奇 SuperWonders 同作者），12 月 6 日发布 v0.5.1，提供 Windows x64 与 Linux AppImage；需自备游戏转储，不含游戏文件和密钥。另有 gminustwo/3dnew-world 等并行项目。"
+  },
+  {
+   "id": "marathon",
+   "game": "索尼克 06（刺猬索尼克 2006）",
+   "game_en": "Sonic the Hedgehog (2006)",
+   "platform": "Xbox 360",
+   "project": "Marathon Recompiled",
+   "type": "recomp",
+   "ai": "none",
+   "status": "released",
+   "repo": "sonicnext-dev/MarathonRecomp",
+   "wiki": "Sonic the Hedgehog (2006 video game)",
+   "note": "Xbox 360 版《索尼克06》的静态重编译原生 PC 移植（XenonRecomp，与 Unleashed Recompiled 同一技术路线），20 周年之际发布 v1.0，支持 Windows/Linux/macOS；需自备未修改的 360 版游戏文件，不支持 PS3 版。Generation Amiga 等报道。"
+  },
+  {
+   "id": "soulbrandt",
+   "game": "恶魔之魂（PS3）",
+   "game_en": "Demon's Souls",
+   "platform": "PS3",
+   "project": "Soulbrandt",
+   "type": "recomp",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "JonathanDC64/Soulbrandt",
+   "wiki": "Demon's Souls",
+   "note": "初代 PS3《恶魔之魂》基于 ps3recomp 的原生 PC 移植（与 PS5 重制版移植 Regaliant 不同），11 月发布 alpha，0.2.x 起提供 Windows/Linux 包（Mac 包作者称未测试）；提交记录显示大量借助 Claude 开发。需自备光盘或 PSN 版。另有 timboat/demons-souls-recomp 并行项目，gamegpu 称可完整通关。Held Games 报道。"
+  },
+  {
+   "id": "cogbox",
+   "game": "战争机器 1/2/3/审判",
+   "game_en": "Gears of War",
+   "platform": "Xbox 360",
+   "project": "COGBox",
+   "type": "recomp",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "Shagg88/COGBox",
+   "wiki": "Gears of War (video game)",
+   "note": "360 版《战争机器》四部作品合一的静态重编译原生 PC 移植，自带原生渲染器，近期快速迭代（12 月初到 0.7.3）；README 称 1、3、审判可玩，2 代全章节测试可玩。Windows 与原生 Linux，Mac 需借助 CrossOver。提交记录显示大量借助 Claude 开发。需自备光盘镜像或 GoD 版及更新档。"
+  },
+  {
+   "id": "lostodyssey",
+   "game": "失落的奥德赛",
+   "game_en": "Lost Odyssey",
+   "platform": "Xbox 360",
+   "project": "LostOdysseyRecomp",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "freefrank/LostOdysseyRecomp",
+   "wiki": "Lost Odyssey",
+   "note": "Xbox 360 独占 RPG《失落的奥德赛》的实验性静态重编译原生 PC 移植，11 月 25 日发布 v1.2.0，提供 Windows/Linux/安卓构建；不含游戏素材，需自备游戏文件。VGC 报道。"
+  },
+  {
+   "id": "silenthill-pc",
+   "game": "寂静岭（Silent Hill PC）",
+   "game_en": "Silent Hill",
+   "platform": "PS1",
+   "project": "Silent Hill PC",
+   "type": "port",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "keklick1337/silent-hill-pc",
+   "wiki": "Silent Hill (video game)",
+   "note": "以反编译资料为参考从零重写的初代《寂静岭》C++20 引擎（与 silent-hill-decomp 系 AI 移植不同项目），11 月 24 日发布 1.0、12 月初到 1.4.x，Windows/Linux/macOS，支持光追、HDR 与 Mod；作者称大量使用 AI，反编译团队不为 AI 移植背书。需自备美版 v1.1 光盘原始扇区镜像，目前仅英文文本。Notebookcheck、Wccftech 报道。"
+  },
+  {
+   "id": "pikmin4",
+   "game": "皮克敏4",
+   "game_en": "Pikmin 4",
+   "platform": "Switch",
+   "project": "Pluckomp",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "lead",
+   "repo": "TheDemandingNinja/Pluckomp",
+   "wiki": "Pikmin 4",
+   "note": "线索：《皮克敏4》静态重编译为原生 x86-64 + Vulkan 渲染器，Held Games 记录 v0.1.4（11 月 30 日）为面向测试者的 pre-alpha，尚无公开可玩版本。"
   }
  ]
 }
