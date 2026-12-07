@@ -3816,7 +3816,7 @@
    "status": "beta",
    "repo": "vfjoo888/Super3D",
    "wiki": "Super Mario 3D World",
-   "note": "Switch 版《超级马力欧3D世界+狂怒世界》的原生 PC 静态重编译（与马力欧惊奇 SuperWonders 同作者），12 月 6 日发布 v0.5.1，提供 Windows x64 与 Linux AppImage；需自备游戏转储，不含游戏文件和密钥。另有 gminustwo/3dnew-world 等并行项目。"
+   "note": "Switch 版《超级马力欧3D世界+狂怒世界》的原生 PC 静态重编译（与马力欧惊奇 SuperWonders 同作者），12 月 6 日发布 v0.5.1，目前 Release 只提供 Windows x64 包；需自备游戏转储，不含游戏文件和密钥。另有 gminustwo/3dnew-world 等并行项目。"
   },
   {
    "id": "marathon",
@@ -3894,7 +3894,7 @@
    "status": "lead",
    "repo": "TheDemandingNinja/Pluckomp",
    "wiki": "Pikmin 4",
-   "note": "线索：《皮克敏4》静态重编译为原生 x86-64 + Vulkan 渲染器，Held Games 记录 v0.1.4（11 月 30 日）为面向测试者的 pre-alpha，尚无公开可玩版本。"
+   "note": "线索：《皮克敏4》静态重编译为原生 x86-64 + Vulkan 渲染器，Held Games 记录 v0.1.4（11 月 30 日）为面向测试者的 pre-alpha，Release 已有 v0.2.0 Windows 测试包，但仍为早期测试，可玩性未经验证。"
   }
  ]
 }
