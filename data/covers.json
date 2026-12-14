@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:37:52.110Z",
+ "generated": "2026-12-14T02:05:03.724Z",
  "covers": {
   "soh": {
    "src": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1847,6 +1847,54 @@
    "h": 316,
    "page": "https://en.wikipedia.org/wiki/Pikmin_4",
    "title": "Pikmin 4",
+   "how": "title"
+  },
+  "relink": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 378,
+   "h": 264,
+   "page": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "how": "title"
+  },
+  "nsmbu": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/0/03/New_Super_Mario_Bros._U_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 256,
+   "h": 362,
+   "page": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros._U",
+   "title": "New Super Mario Bros. U",
+   "how": "title"
+  },
+  "khdays": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/5/56/KingdomdaysNA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 256,
+   "h": 228,
+   "page": "https://en.wikipedia.org/wiki/Kingdom_Hearts_358/2_Days",
+   "title": "Kingdom Hearts 358/2 Days",
+   "how": "title"
+  },
+  "sunpad": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/0/05/Super_Mario_Sunshine_Box_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 261,
+   "h": 363,
+   "page": "https://en.wikipedia.org/wiki/Super_Mario_Sunshine",
+   "title": "Super Mario Sunshine",
+   "how": "title"
+  },
+  "xc2ns2": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/4a/Xenoblade_Chronicles_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 300,
+   "h": 300,
+   "page": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2",
+   "title": "Xenoblade Chronicles 2",
+   "how": "title"
+  },
+  "ageofdecomp": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/8/82/HyruleWarriors-AgeOfImprisonment-KeyArt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "w": 316,
+   "h": 316,
+   "page": "https://en.wikipedia.org/wiki/Hyrule_Warriors:_Age_of_Imprisonment",
+   "title": "Hyrule Warriors: Age of Imprisonment",
    "how": "title"
   }
  }
