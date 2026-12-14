@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "projects": [
   {
    "id": "soh",
@@ -271,13 +271,12 @@
    "wiki": "Banjo-Kazooie",
    "play": {
     "rating": "mostly",
-    "community": "官方称原版可 100% 通关，Steam Deck HQ 实测 60 帧、手柄正常，GamingOnLinux 评论有用户称运行良好，开放 issue 多为功能需求；暂未读到具体的完整通关报告。",
+    "community": "官方称原版可 100% 通关，Steam Deck HQ 实测 60 帧，GBAtemp/GamingOnLinux 玩家称运行良好；1.0.2 已修复早期卡关崩溃，近 30 天仅 1 个崩溃 issue（已关闭），但仍未见玩家本人的完整通关报告。",
     "sources": [
      "https://steamdeckhq.com/news/banjo-kazooie-native-pc-port-harbour-masters/",
-     "https://gamingonlinux.com/2026/08/lighthouse-the-harbour-masters-pc-port-of-banjo-kazooie-is-out-now",
-     "https://github.com/HarbourMasters/Lighthouse/issues"
+     "https://gbatemp.net/threads/banjo-kazooie-pc-port-lighthouse-released-includes-built-in-randomiser-and-rom-hack-support.683451/"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    },
    "featured": true
   },
@@ -460,13 +459,12 @@
    "wiki": "Dinosaur Planet (video game)",
    "play": {
     "rating": "mostly",
-    "community": "作者仍称开发中；粉丝站称 Recomp 已含推进所需修复，配合 Dinomod Enhanced 可玩到很后面，但原型本身未完成、没有写好的结局。",
+    "community": "作者仍称开发中、建议搭配 Dinomod 推进；ResetEra 有玩家以 Recomp 0.3 + Dinomod 0.93「从头玩到尾」的帖子，近一个月仅 2 个 issue、崩溃报告很少，但原型游戏本身未完成、无正式结局。",
     "sources": [
-     "https://dinosaurpla.net/faq",
-     "https://www.readonlymemo.com/dinosaur-planet-recompiled-pc-port",
-     "https://thunderstore.io/c/dinosaur-planet-recompiled/p/DinomodEnhanced/DinomodEnhanced/"
+     "https://www.resetera.com/threads/lttp-dinosaur-planet-with-recomp-0-3-and-dinomod-0-93-start-to-finish.1581295/",
+     "https://newreleases.io/project/github/DinosaurPlanetRecomp/dino-recomp/release/v0.3.0"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -595,7 +593,20 @@
    "ai": "ai",
    "status": "released",
    "note": "README 自称“大量 AI 协助”、可完整通关（未独立验证）。",
-   "repo": "TK22-26/JetForceGemini-Recomp"
+   "repo": "TK22-26/JetForceGemini-Recomp",
+   "play": {
+    "rating": "mostly",
+    "community": "作者称可从头到尾通关（Codex 协助），43 个 issue 多为 Playtest 反馈，玩家已推进到终盘 Mizar 宫殿，1.5.0 的 Mizar 首战必崩已修（#64）；仍有黑屏启动、音频延迟未解决，未见独立通关报告或媒体实测。",
+    "sources": [
+     "https://github.com/TK22-26/JetForceGemini-Recomp",
+     "https://github.com/TK22-26/JetForceGemini-Recomp/issues/64"
+    ],
+    "checked": "2026-12-14"
+   },
+   "targets": [
+    "windows"
+   ],
+   "targetsChecked": true
   },
   {
    "id": "snap",
@@ -679,13 +690,13 @@
    "note": "60–120 帧运行，需要美版光盘镜像；媒体称大量依赖 AI。 注意：上游 BlueWake 的现成 Windows/Linux 包内含作者光盘转译的游戏代码，不符合本站收录红线，这里不提供直链，请用自备光盘自行构建。",
    "play": {
     "rating": "partial",
-    "community": "玩家能进游戏并玩到禁忌要塞、风之岛一带，但常见低帧率，禁忌要塞软锁未确认修复，暂无通关报告；作者也承认后期迷宫和 Boss 大多未测，整理站的「可玩」偏乐观。",
+    "community": "项目已与 BlueWake 合并（v0.14.0，12 月 13 日）；玩家已推进到龙之岛与 Gohma 战（相关冻结已修），但风之岛海盗船停机、反复崩溃等问题仍未关闭，作者未声称可通关，后期迷宫与 Boss 基本未测，整理站标「Working」偏乐观。",
     "sources": [
-     "https://github.com/chrissotraidis/bluewake/issues/76",
-     "https://github.com/chrissotraidis/bluewake/issues/104",
-     "https://portedgames.com/zelda-wind-waker-pc/"
+     "https://newreleases.io/project/github/chrissotraidis/bluewake/release/v0.14.0",
+     "https://github.com/chrissotraidis/bluewake/issues/657",
+     "https://isitported.com/games/zelda-wind-waker/pc/"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -753,15 +764,16 @@
    "status": "beta",
    "repo": "patchzyy/Wiicompiled",
    "featured": false,
-   "note": "首个 Wii 静态重编译，支持 4K/不锁帧/Retro Rewind 200+ 赛道；因使用 AI 引发社区争议，作者目前仍推荐 Dolphin。",
+   "note": "首个 Wii 静态重编译，支持 4K/不锁帧/Retro Rewind 200+ 赛道，Windows/macOS/Linux（含 arm64）；因使用 AI 引发社区争议。",
    "play": {
     "rating": "partial",
-    "community": "作者目前仍推荐用 Dolphin 模拟器游玩；近期有 D3D12 路径和特定赛道（天空花园）的崩溃报告。",
+    "community": "单场比赛基本可玩，但社区报告集中在安装/本地构建失败、大奖赛结束进入颁奖台时崩溃（#419、#477，12 月仍有新报告）与本地多人缓冲区溢出；无媒体实测与完整流程报告。（更正：此前「作者推荐 Dolphin」的说法无出处，已删除。）",
     "sources": [
-     "https://www.notebookcheck.net/Mario-Kart-Wii-gets-native-PC-port-with-60-FPS-and-online-play-even-as-fans-decry-AI-use.1346163.0.html",
-     "https://github.com/patchzyy/Wiicompiled/issues"
+     "https://github.com/patchzyy/wiicompiled",
+     "https://github.com/patchzyy/Wiicompiled/issues/249",
+     "https://www.notebookcheck.net/Mario-Kart-Wii-gets-native-PC-port-with-60-FPS-and-online-play-even-as-fans-decry-AI-use.1346163.0.html"
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -1002,8 +1014,8 @@
    "type": "recomp",
    "ai": "ai",
    "status": "beta",
-   "repo": "khasinski/rage-racer-pc",
-   "note": "已发布 0.6.10-alpha 可玩测试版（Windows/Linux/macOS）。"
+   "note": "【疑遭下架/已失效：原仓库已无法访问，据报道 Bandai Namco 于 12 月 3 日对相关 GitHub 仓库发起 DMCA 下架】已发布 0.6.10-alpha 可玩测试版（Windows/Linux/macOS）。",
+   "search": "rage-racer-pc Rage Racer"
   },
   {
    "id": "opengoal",
@@ -1196,12 +1208,9 @@
    "type": "recomp",
    "ai": "unknown",
    "status": "beta",
-   "repo": "sal063/AC6_recomp",
-   "note": "已发布 v1.0.0-beta.2 测试版。",
-   "targets": [
-    "windows"
-   ],
-   "wiki": "Ace Combat 6: Fires of Liberation"
+   "note": "【疑遭下架/已失效：原仓库已无法访问，据报道 Bandai Namco 于 12 月 3 日对相关 GitHub 仓库发起 DMCA 下架】已发布 v1.0.0-beta.2 测试版。",
+   "wiki": "Ace Combat 6: Fires of Liberation",
+   "search": "AC6_recomp Ace Combat 6 recomp"
   },
   {
    "id": "acfa",
@@ -1300,13 +1309,13 @@
    "wiki": "The Legend of Zelda: The Minish Cap",
    "play": {
     "rating": "mostly",
-    "community": "作者自称 WIP 较保守，但玩家已推进到云之顶风之塔，当时的软锁由可选的「跳过 Ezlo 提示」导致且有绕过方法；另有 Windows 启动崩溃和随机器失败，暂无 PC 版通关报告。",
+    "community": "作者自称 WIP，但 issue 显示玩家早已打到黑暗海拉鲁城最终 Vaati 战（相关崩溃/软锁已修），主线可推进到底；仍有风之塔软锁、火之元素 Boss 隐形攻击、Windows 访问冲突崩溃等未修问题，且 10 月 20 日后未再更新。",
     "sources": [
-     "https://github.com/999sian/tmc/issues/221",
-     "https://github.com/999sian/tmc/pull/222",
-     "https://screenrant.com/legend-of-zelda-minish-cap-modern-makeover-recomp/"
+     "https://github.com/999sian/tmc/issues/151",
+     "https://github.com/999sian/tmc/issues/245",
+     "https://recompendium.com/en/port/minish-cap/"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -1993,12 +2002,12 @@
    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
    "play": {
     "rating": "mostly",
-    "community": "作者称已在四个平台通关，但未见独立玩家通关记录；XDA 实测从 Cemu 存档继续玩了多个迷宫，整体流畅，仍有着色器卡顿、实验性真 60 帧表现差，稳定性略逊于 Cemu。",
+    "community": "作者称已在四平台通关，社区尚无独立完整通关记录，但 issue 显示玩家已推进到后期（风之神殿、魔王傀儡），卡关类 bug 修复很快；12 月 8–10 日连发 v0.6.0–0.6.2（真 90 帧逻辑、恢复音效），仍有打开地图崩溃、海上 Vulkan device lost 等开放问题。",
     "sources": [
-     "https://www.xda-developers.com/the-zelda-wind-waker-hd-pc-port-ive-dreamed-of-finally-real-complete-with-buttery-smooth-60fps/",
-     "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues"
+     "https://www.arcadepunks.com/wind-waker-hd-pc-port-v0-6-2-adds-true-90fps-logic-and-restores-the-games-sound/",
+     "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/740"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    },
    "featured": true
   },
@@ -2559,7 +2568,7 @@
    "status": "beta",
    "repo": "boykopovar/AnyPS5",
    "wiki": false,
-   "note": "把 PS5 可执行文件预先转换为原生 Windows/Linux 程序的重链接器，已发布 v0.1.5（11 月 11 日），着色器指令覆盖已达 100%；目前可确认《Dreaming Sarah》可玩，非官方追踪站称有 7 款可通关，尚未证实。请只从 GitHub Releases 下载，网上有仿冒站。",
+   "note": "把 PS5 可执行文件预先转换为原生 Windows/Linux 程序的重链接器，已发布 v0.1.6（12 月 12 日），系统库实现进度 12 月 13 日达 51%；非官方兼容表称 560 款测试游戏中约 10 款可玩（未证实），《Dreaming Sarah》《Stray》等可进游戏。请只从 GitHub Releases 下载，网上有仿冒站。",
    "targets": [
     "windows",
     "linux"
@@ -2828,18 +2837,18 @@
    "type": "recomp",
    "ai": "unknown",
    "status": "beta",
-   "note": "NVN 转 Vulkan/MoltenVK，支持 macOS、安卓、Windows。 原仓库已失效。",
+   "note": "【原仓库已失效】NVN 转 Vulkan/MoltenVK 的早期项目，原 BelmanteGu/SuperMarioWonderRecomp 已不存在，仅剩无更新的镜像；目前活跃的替代是本站另收录的 SuperWonders（Switch 版）。",
    "featured": false,
    "search": "Super Mario Bros Wonder recomp",
    "play": {
     "rating": "partial",
-    "community": "作者只列到标题、选人、世界地图和 1-1 正常，后续关卡未验证；Windows 有选人后崩溃报告，安卓有黑屏与渲染问题，且需自行编译；个别整理站标「可玩」并不可靠。",
+    "community": "原仓库已消失、镜像自 10 月中旬起无更新，此项目已基本停滞；社区现在主要玩 SuperWonders（Switch 版）与 Wondershot（Switch 2 版，alpha），玩家已推进到中期关卡，但高帧率下机关失效、个别关卡卡关、更新后加载崩溃频出，暂无通关报告。",
     "sources": [
-     "https://github.com/BelmanteGu/SuperMarioWonderRecomp",
-     "https://portedgames.com/super-mario-wonder-pc/",
-     "https://recompsoftware.com/p/super-mario-wonder-recomp/"
+     "https://github.com/vfjoo888/SuperWonders",
+     "https://gamerbrowser.com/story/super-mario-wonder-superwonders",
+     "https://github.com/Kendoismebutmaybenot/wondershot/releases"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -2854,15 +2863,20 @@
    "note": "非官方 Windows 静态重编译，从你自己的游戏文件构建。",
    "repo": "K0NL/B2recomp",
    "play": {
-    "rating": "mostly",
-    "community": "作者 README 只确认序章和第一章开头，较保守；已有玩家报告全章节通关、稳定 60 帧（仅此一例），同时仍有点 Play 即崩、swgame.dll 访问冲突等报告。",
+    "rating": "full",
+    "community": "作者 README 只确认到第一章开头、整理站也只给 C 级，但社区已有两位玩家报告完整通关（#68：全章节 60 帧零崩溃；#86：仅片尾过场掉帧，v0.3.5 已修）；个别机器「点 Play 即崩」（#72、#75）仍未关闭，120 帧模式仍是测试。",
     "sources": [
      "https://github.com/K0NL/B2recomp/issues/68",
-     "https://github.com/K0NL/B2recomp/issues/75",
-     "https://github.com/K0NL/B2recomp/issues/39"
+     "https://github.com/K0NL/B2recomp/issues/86",
+     "https://newreleases.io/project/github/K0NL/B2recomp/release/v0.3.5"
     ],
-    "checked": "2026-11-09"
-   }
+    "checked": "2026-12-14"
+   },
+   "targets": [
+    "windows"
+   ],
+   "targetsChecked": true,
+   "featured": true
   },
   {
    "id": "mk8d",
@@ -2897,13 +2911,13 @@
    "repo": "smm2recomp/smm2recomp",
    "play": {
     "rating": "partial",
-    "community": "作者自称早期开发；玩家已能深入故事模式（第 87 关崩溃在 v0.5.10 修复），但 Course World 点赞、评论、上传未完成，联机未验证，仍有不少崩溃与安装类 issue。",
+    "community": "反馈两极：Steam Deck 用户称「非常可玩」（58–60 帧，#106），故事模式已玩到 87 关以后，Course World 可经第三方服务器使用；但也有故事模式 1-3 起图形错误（#125）、AMD/旧显卡崩溃，近 30 天 8 个崩溃 issue，未见完整通关。",
     "sources": [
-     "https://github.com/smm2recomp/smm2recomp/issues/30",
-     "https://github.com/smm2recomp/smm2recomp/issues/56",
-     "https://github.com/smm2recomp/smm2recomp/releases/tag/v0.7.10"
+     "https://github.com/smm2recomp/smm2recomp/issues/106",
+     "https://github.com/smm2recomp/smm2recomp/issues/125",
+     "https://recomphaven.com/games/super-mario-maker-2/"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -2957,13 +2971,13 @@
    "note": "实验性移植，已发布 v0.8.0-beta 测试版。",
    "play": {
     "rating": "mostly",
-    "community": "作者只保证测过前期并标注实验性，但已有玩家通关并看完片尾（片尾崩溃在 beta.1.2 修复后本人确认），社区进度超过作者说法；仍有神庙过场卡死、启动崩溃等未关闭问题，通关报告仅一例。",
+    "community": "社区有一例完整通关（#104，片尾崩溃已修）；近 30 天崩溃 issue 约一半属于同仓库的《梅祖拉的假面 3D》alpha，时之笛 3D 本身主要是启动崩溃、老显卡不支持 Vulkan、AMD 长时间游玩后崩溃，另有德库灌木不互动（#190）；11 月 12 日后无新提交。",
     "sources": [
      "https://github.com/coccofresco/TriAevum/issues/104",
-     "https://github.com/coccofresco/TriAevum/issues/45",
-     "https://github.com/coccofresco/TriAevum/issues/119"
+     "https://github.com/coccofresco/TriAevum/issues/160",
+     "https://github.com/coccofresco/TriAevum/issues/190"
     ],
-    "checked": "2026-11-09"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -3587,11 +3601,20 @@
    "platform": "Switch",
    "project": "xcx-recomp",
    "type": "recomp",
-   "ai": "unknown",
+   "ai": "ai",
    "status": "beta",
    "repo": "jmars125/xcx-recomp",
    "wiki": "Xenoblade Chronicles X",
-   "note": "异度神剑X 终极版原生 Windows 静态重编译（Vulkan），更新频繁（v0.1.15），已支持 60 帧以上、超宽屏、Steam Deck 与无 AVX2 的 CPU；需自备游戏文件，不含游戏数据。"
+   "note": "异度神剑X 终极版的静态重编译，已到 v0.1.23（12 月 3 日），提供 Windows 包与 Linux AppImage（含 Steam Deck 配置）；README 称大部分代码由 Claude Code 编写，仍属早期开发。需自备游戏与自行导出的密钥。",
+   "play": {
+    "rating": "partial",
+    "community": "玩家已推进到第 1–3 章、可连续游玩数小时，但仍有开放的进度阻断（支线无法完成、对话中断 #266/#233）、部分 AMD 用户新游戏过场后必崩（#310）、高帧率动画加速等；媒体多为转述，无实测与通关报告。",
+    "sources": [
+     "https://windowsforum.com/news/xcx-recomp-brings-xenoblade-chronicles-x-to-windows-10-and-11-setup-requirements-and-amd-fixes.450493/",
+     "https://framesgames.com/xenoblade-chronicles-x-pc-port/"
+    ],
+    "checked": "2026-12-14"
+   }
   },
   {
    "id": "luigimansion",
@@ -3604,7 +3627,16 @@
    "status": "released",
    "repo": "rob646464/luigis-mansion-recompiled",
    "wiki": "Luigi's Mansion",
-   "note": "GameCube 路易吉洋馆的原生 PC 静态重编译，10 月 16 日发布 1.0，后续修复欧版钥匙门内存溢出、Steam Deck 30 帧以上卡死等；Windows/Linux/Apple Silicon Mac，需自备 GLME01/GLMP01 光盘镜像在本地构建，不含游戏文件。"
+   "note": "GameCube 路易吉洋馆的原生 PC 静态重编译，10 月 16 日发布 1.0，后续修复欧版钥匙门内存溢出、Steam Deck 30 帧以上卡死等；Windows/Linux/Apple Silicon Mac，需自备 GLME01/GLMP01 光盘镜像在本地构建，不含游戏文件。",
+   "play": {
+    "rating": "mostly",
+    "community": "1.0 发布后的帧率、着色器缓存、Steam Deck 卡死、欧版钥匙门溢出等问题已在 1.1.x 修复（崩溃类 issue 全部关闭），现有 issue 多为功能请求；README 仅承认双人模式未完成，未找到完整通关报告。",
+    "sources": [
+     "https://portedgames.com/luigis-mansion-pc/",
+     "https://www.tgames.fr/en/news/12422-luigi-s-mansion-recompile-en-natif-sur-pc-et-linux"
+    ],
+    "checked": "2026-12-14"
+   }
   },
   {
    "id": "eternaldarkness",
@@ -3652,7 +3684,16 @@
    "status": "beta",
    "repo": "chasem-dev/sms-launcher",
    "wiki": "Super Mario Sunshine",
-   "note": "基于作者自己的匹配反编译（sms-english）构建的原生 PC 移植，SMS Launcher 负责引导安装、HD 材质与 21 段高清过场、60 帧和联机合作，Windows/macOS/Linux（安卓包已于 10 月底撤下，README 链接的 Switch 版目前失效）；需自备美版 GMSE01 光盘在本机构建，不含游戏内容。源码在 chasem-dev/sms-pc-port。DSOGaming 报道。"
+   "note": "基于作者自己的匹配反编译（sms-english）构建的原生 PC 移植，SMS Launcher 负责引导安装、HD 材质与 21 段高清过场、60 帧和联机合作，Windows/macOS/Linux（安卓包已于 10 月底撤下，README 链接的 Switch 版目前失效）；需自备美版 GMSE01 光盘在本机构建，不含游戏内容。源码在 chasem-dev/sms-pc-port。DSOGaming 报道。",
+   "play": {
+    "rating": "mostly",
+    "community": "玩家普遍称性能好、启动器用心，早期 Bianco/Delfino 区域崩溃已修，但仍有随机崩溃（#282）、选存档后崩溃（#421）、低端核显在机械酷霸王战前闪退（#450）及音画不同步等开放问题；媒体报道均为转述，未找到全 Shine 通关报告。",
+    "sources": [
+     "https://heldgames.com/guides/super-mario-sunshine-pc-port",
+     "https://www.tweaktown.com/news/113921/nintendo-gamecubes-super-mario-sunshine-ported-to-pc/index.html"
+    ],
+    "checked": "2026-12-14"
+   }
   },
   {
    "id": "starfox-ns2",
@@ -3691,7 +3732,16 @@
    "status": "released",
    "repo": "Hero88go/melee-unlocked",
    "wiki": "Super Smash Bros. Melee",
-   "note": "基于 doldecomp 100% 反编译源码编译的原生源码移植，Windows/Linux（macOS 需自行构建），支持 Slippi 等回滚联机，更新频繁；作者称大量借助 AI 完成（Android Authority 报道中顺带提及，该文主要实测的是另一项目）。需自备 NTSC 1.02 光盘镜像。"
+   "note": "基于 doldecomp 100% 反编译源码编译的原生源码移植，Windows/Linux（macOS 需自行构建），支持 Slippi 等回滚联机，更新频繁；作者称大量借助 AI 完成（Android Authority 报道中顺带提及，该文主要实测的是另一项目）。需自备 NTSC 1.02 光盘镜像。",
+   "play": {
+    "rating": "mostly",
+    "community": "52 个 issue 几乎全是联机（Slippi）、手柄、Linux 输入与性能问题，仅 1 个崩溃报告（已修），冒险模式冰山关卡损坏也已修复，社区主要用于日常对战与联机；无系统评测。",
+    "sources": [
+     "https://androidauthority.com/super-smash-bros-melee-pc-port-android-3710807",
+     "https://recompendium.com/en/consola/gamecube/"
+    ],
+    "checked": "2026-12-14"
+   }
   },
   {
    "id": "albw",
@@ -3730,7 +3780,16 @@
    "status": "beta",
    "repo": "vfjoo888/SuperWonders",
    "wiki": "Super Mario Bros. Wonder",
-   "note": "与已失效的 SuperMarioWonderRecomp 无关的另一个独立静态重编译项目，原生 Windows，更新活跃（11 月底到 0.9.x）；需自备 Switch 版游戏在本机构建。"
+   "note": "与已失效的 SuperMarioWonderRecomp 无关的另一个独立静态重编译项目，更新活跃（12 月初到 v1.1.2），提供 Windows 与 Linux AppImage；需自备 Switch 版 1.0.0/1.2.1 的 ExeFS/RomFS 在本机构建。另有面向 Switch 2 版的 Wondershot（基于 Longshot，仅 Windows，alpha）。",
+   "play": {
+    "rating": "partial",
+    "community": "作者只测到教程与世界 1，issue 显示玩家已推进到中期（飞空艇、Roy 关等），但高帧率下机关/惊奇效果失效、v1.1.2 加载崩溃（#203）等问题较多，暂无通关报告。",
+    "sources": [
+     "https://github.com/vfjoo888/SuperWonders",
+     "https://gamerbrowser.com/story/super-mario-wonder-superwonders"
+    ],
+    "checked": "2026-12-14"
+   }
   },
   {
    "id": "regaliant",
@@ -3743,7 +3802,7 @@
    "status": "beta",
    "repo": "SulphurS16/Regaliant",
    "wiki": "Demon's Souls (2020 video game)",
-   "note": "Bluepoint 重制版的非官方 Windows 原生移植：游戏自身 x86-64 代码直接运行（无 CPU 模拟），Vulkan 渲染，支持键鼠、DLSS/FSR/XeSS、超宽屏与 HDR；首次启动需编译着色器约 1 小时，仅离线。TweakTown、Wccftech 报道多数区域约 60 帧，尚无完整通关报告。需自备 PPSA01341 1.07 版并自行解密，不含游戏数据、代码或密钥；提交记录显示大量借助 AI。",
+   "note": "Bluepoint 重制版的非官方 Windows 原生移植（12 月 13 日发布 v0.2.0）：游戏自身 x86-64 代码直接运行（无 CPU 模拟），Vulkan 渲染，支持键鼠、DLSS/FSR/XeSS、超宽屏与 HDR；首次启动需编译着色器约 1 小时，仅离线。TweakTown、Wccftech 报道多数区域约 60 帧，尚无完整通关报告。需自备 PPSA01341 1.07 版并自行解密，不含游戏数据、代码或密钥；提交记录显示大量借助 AI。",
    "targets": [
     "windows"
    ],
@@ -3895,6 +3954,164 @@
    "repo": "TheDemandingNinja/Pluckomp",
    "wiki": "Pikmin 4",
    "note": "线索：《皮克敏4》静态重编译为原生 x86-64 + Vulkan 渲染器，Held Games 记录 v0.1.4（11 月 30 日）为面向测试者的 pre-alpha，Release 已有 v0.2.0 Windows 测试包，但仍为早期测试，可玩性未经验证。"
+  },
+  {
+   "id": "relink",
+   "game": "塞尔达传说：时之笛（Switch 2 重制版）",
+   "game_en": "The Legend of Zelda: Ocarina of Time (Switch 2 remake)",
+   "platform": "Switch 2",
+   "project": "Project ReLink",
+   "type": "recomp",
+   "ai": "unknown",
+   "status": "beta",
+   "repo": "pixl27/ProjectReLink",
+   "wiki": "The Legend of Zelda: Ocarina of Time",
+   "note": "时之笛重制版的静态重编译 Windows 移植（600+ 星，GameGPU 报道），源自 Hookshot 系，主打低显存与 GTX 10 系兼容（RTX 3050 4GB 笔记本约 30 帧）、DLSS/FSR 3.1 与物品轮盘；需自备 v131072 更新版游戏在本机构建，不含游戏文件与密钥。",
+   "play": {
+    "rating": "mostly",
+    "community": "玩家已打到加农多夫战与片尾（相关冻结与片尾后卡死已在 v0.7.9.3 修复），但暗影神殿崩溃（#242）及 AMD/Arc 显卡植被闪烁、标题画面低帧等显卡相关问题较多。",
+    "sources": [
+     "https://github.com/pixl27/ProjectReLink/issues/194",
+     "https://github.com/pixl27/ProjectReLink/issues/156",
+     "https://en.gamegpu.com/news/igry/remejk-the-legend-of-zelda-ocarina-of-time-zapustili-na-noutbuke-s-rtx-3050-s-4-gb-v-30-fps"
+    ],
+    "checked": "2026-12-14"
+   }
+  },
+  {
+   "id": "nsmbu",
+   "game": "新超级马力欧兄弟 U",
+   "game_en": "New Super Mario Bros. U",
+   "platform": "Wii U",
+   "project": "nsmbu-recomp",
+   "type": "recomp",
+   "ai": "assist",
+   "status": "beta",
+   "repo": "nsmbu-recomp/nsmbu-recomp",
+   "wiki": "New Super Mario Bros. U",
+   "note": "Wii U《新超级马力欧兄弟 U》的静态重编译原生移植，更新极快（12 月已到 v0.13–0.14），提供 Windows/macOS/Linux/安卓包；安装器用自备光盘镜像（及自己导出的密钥）或 Cemu .wua 在本地构建，不含游戏文件。",
+   "play": {
+    "rating": "mostly",
+    "community": "95 个 issue 大多很快关闭，已有玩家报告最终 Boss 软锁（#99，已修）说明可玩到结尾；近期有 C0000005 崩溃与 v0.13 性能回退（#126、#128）也已修复，尚无媒体实测。",
+    "sources": [
+     "https://github.com/nsmbu-recomp/nsmbu-recomp/issues/99",
+     "https://github.com/nsmbu-recomp/nsmbu-recomp/issues/128",
+     "https://playported.com/ports/631-new-super-mario-bros-u/"
+    ],
+    "checked": "2026-12-14"
+   }
+  },
+  {
+   "id": "khdays",
+   "game": "王国之心 358/2 Days",
+   "game_en": "Kingdom Hearts 358/2 Days",
+   "platform": "DS",
+   "project": "khdays-port",
+   "type": "port",
+   "ai": "assist",
+   "status": "beta",
+   "repo": "Yokimitsuro/khdays-port",
+   "wiki": "Kingdom Hearts 358/2 Days",
+   "note": "基于作者完整反编译（khdays-decomp）的原生 PC 运行时，支持高帧率、HD 菜单/过场（可读取自备 1.5+2.5 PC 版资源）与联机，目前仅 Windows 安装包（Linux/macOS/Switch 计划中）；需自备游戏 ROM。TheGamer 报道。",
+   "play": {
+    "rating": "mostly",
+    "community": "README 称故事模式、任务模式、战斗、商店与存档均可用，issue 中玩家已推进到第 20 个任务与全息任务，开放问题多为画面与卡顿，以及 Wine 下 GPU 崩溃（#52）；暂无完整通关报告。",
+    "sources": [
+     "https://www.thegamer.com/kingdom-hearts-358-2-days-nears-playable-pc-release/",
+     "https://github.com/Yokimitsuro/khdays-port/issues/69"
+    ],
+    "checked": "2026-12-14"
+   }
+  },
+  {
+   "id": "sunpad",
+   "game": "超级马力欧 阳光",
+   "game_en": "Super Mario Sunshine",
+   "platform": "GameCube",
+   "project": "SunPad",
+   "type": "port",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "chrissotraidis/sunpad",
+   "wiki": "Super Mario Sunshine",
+   "note": "基于反编译代码在 iPhone/iPad（及 Apple Silicon Mac、实验性 tvOS）原生运行的《超级马力欧 阳光》：用 PadMint 以自备 GMSE01 光盘镜像在本地生成 IPA 后自行侧载，发布包不含游戏代码。Retro Dodo 报道；README 声明大量借助 AI。",
+   "play": {
+    "rating": "partial",
+    "community": "作者主要在 iPad Pro 上测试，iPhone 14 体验较差；开放问题有无法启动（#54）、掉帧（#12）、宽屏错误（#23），Mac/tvOS 未验证，暂无通关报告。",
+    "sources": [
+     "https://retrododo.com/super-mario-sunshine-now-runs-natively-on-mac-ios-ipados/",
+     "https://github.com/chrissotraidis/sunpad/issues/54"
+    ],
+    "checked": "2026-12-14"
+   }
+  },
+  {
+   "id": "xc2ns2",
+   "game": "异度神剑2（Switch 2 版）",
+   "game_en": "Xenoblade Chronicles 2 (Nintendo Switch 2 Edition)",
+   "platform": "Switch 2",
+   "project": "xc2-ns2-recomp",
+   "type": "recomp",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "weile10000/xc2-ns2-recomp",
+   "wiki": "Xenoblade Chronicles 2",
+   "note": "《异度神剑2》Switch 2 版的静态重编译 Windows 原生移植（Vulkan），支持 4K、90/120 帧、键鼠与 DLSS/FSR；需自备 3.0.1 版转储在本机构建，不含密钥与游戏数据。与本站已收录的 Switch 1 版 xc2-recomp 是不同项目；作者称运行时由 AI 结对编写。",
+   "play": {
+    "rating": "mostly",
+    "community": "186 个 issue 显示玩家已推进到第 4 章之后，问题主要是任务软锁（#225）、回忆过场黑屏、第 4 章结尾卡死（#184）等，暂无通关报告。",
+    "sources": [
+     "https://averagetechnerds.com/xenoblade-chronicles-2-switch-2-edition-pc-port/",
+     "https://github.com/weile10000/xc2-ns2-recomp/issues/184",
+     "https://github.com/weile10000/xc2-ns2-recomp/issues/225"
+    ],
+    "checked": "2026-12-14"
+   }
+  },
+  {
+   "id": "gsrecomp",
+   "game": "黄金太阳 / 黄金太阳 失落的时代",
+   "game_en": "Golden Sun / Golden Sun: The Lost Age",
+   "platform": "GBA",
+   "project": "Golden Sun Recompiled",
+   "type": "recomp",
+   "ai": "assist",
+   "status": "beta",
+   "repo": "Shmargus/GSRecomp",
+   "wiki": "Golden Sun",
+   "note": "GBA《黄金太阳》两作的静态重编译原生移植，单一启动器可无缝衔接两作，支持宽屏、困难模式与随机器，Windows/Linux/安卓；需自备 ROM（启动器校验）。",
+   "play": {
+    "rating": "mostly",
+    "community": "作者称两作均可从头玩到片尾，issue 多为安卓界面、随机器软锁与小画面问题，失落的时代安卓启动崩溃（#49）已修；暂未见第三方通关报告与媒体报道。",
+    "sources": [
+     "https://github.com/Shmargus/GSRecomp",
+     "https://github.com/Shmargus/GSRecomp/issues/49",
+     "https://playported.com/ports/156-golden-sun/"
+    ],
+    "checked": "2026-12-14"
+   }
+  },
+  {
+   "id": "ageofdecomp",
+   "game": "塞尔达无双 封印战记",
+   "game_en": "Hyrule Warriors: Age of Imprisonment",
+   "platform": "Switch 2",
+   "project": "Age of Decomp",
+   "type": "recomp",
+   "ai": "ai",
+   "status": "beta",
+   "repo": "iCosiSenpai/age-of-decomp",
+   "wiki": "Hyrule Warriors: Age of Imprisonment",
+   "note": "Switch 2《塞尔达无双 封印战记》的静态重编译 PC 移植，基于 HWAoI Recomp（Alano6678/hwaoi-recomp）的分支，附启动器与完整设置，提供 Windows 包；需自备 3.0.0 更新版 .nup，不下载任何游戏文件、密钥或固件。Recompendium 收录。",
+   "play": {
+    "rating": "partial",
+    "community": "玩家能推进到较后的战斗，但击败特定 Boss 时 code-70 崩溃（#105）、高端显卡战斗中仅十几帧（#101）、战斗冻结（#92）等问题明显，暂无通关报告。",
+    "sources": [
+     "https://recompendium.com/en/recomp/hyrule-warriors-age-of-imprisonment-icosisenpai/",
+     "https://gamerbrowser.com/story/age-of-decomp-hyrule-warriors-aoi"
+    ],
+    "checked": "2026-12-14"
+   }
   }
  ]
 }
