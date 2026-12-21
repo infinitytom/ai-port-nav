@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-14T17:25:07.334Z",
+ "generated": "2026-12-21T08:53:38.219Z",
  "repos": {
   "HarbourMasters/Shipwright": {
-   "stars": 6252,
-   "pushed_at": "2026-12-13T07:41:47Z",
+   "stars": 6272,
+   "pushed_at": "2026-12-20T21:52:17Z",
    "archived": false,
    "release": {
-    "tag": "9.3.2",
-    "published_at": "2026-12-07T04:34:05Z",
+    "tag": "9.3.3",
+    "published_at": "2026-12-19T22:06:39Z",
     "prerelease": false
    },
    "targets": [
@@ -25,23 +25,24 @@
      "linux",
      "macos"
     ],
-    "issues30d": 21,
-    "bugs30d": 2,
-    "open": 11,
+    "issues30d": 22,
+    "bugs30d": 3,
+    "open": 9,
     "bugTitles": [
-     "Game sometimes freezes for 10-20 seconds, causes controller to disconnect",
-     "Crash: closed with code -1073740940: a memória dele foi corrompida (corrupção de heap) after 26 s"
+     "King Zora 1.0 crash when giving item to player",
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 3397 s",
+     "Game sometimes freezes for 10-20 seconds, causes controller to disconnect"
     ]
    },
    "assets": [
-    "SoH-Dewey-Charlie-Mac.zip",
-    "SoH-Dewey-Charlie-Win64.zip",
-    "SoH-Dewey-Charlie.appimage"
+    "SoH-Dewey-Delta-Mac.zip",
+    "SoH-Dewey-Delta-Win64.zip",
+    "SoH-Dewey-Delta.appimage"
    ],
    "targetsFrom": "assets"
   },
   "2ship2harkinian/2ship2harkinian": {
-   "stars": 2588,
+   "stars": 2598,
    "pushed_at": "2026-12-01T23:43:46Z",
    "archived": false,
    "release": {
@@ -66,10 +67,10 @@
     ],
     "issues30d": 14,
     "bugs30d": 2,
-    "open": 13,
+    "open": 19,
     "bugTitles": [
-     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 5 s",
-     "Crash: closed with code -1073741819: il a lu ou écrit de la mémoire interdite (violation d'accès) after 27 s"
+     "Crash: closed with code 139 after 84 s",
+     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 5 s"
     ]
    },
    "assets": [
@@ -80,7 +81,7 @@
    "targetsFrom": "assets"
   },
   "Zelda64Recomp/Zelda64Recomp": {
-   "stars": 7818,
+   "stars": 7833,
    "pushed_at": "2026-09-25T18:57:57Z",
    "archived": false,
    "release": {
@@ -102,9 +103,9 @@
      "linux",
      "macos"
     ],
-    "issues30d": 6,
+    "issues30d": 7,
     "bugs30d": 1,
-    "open": 28,
+    "open": 29,
     "bugTitles": [
      "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 6358 s"
     ]
@@ -119,8 +120,8 @@
    "targetsFrom": "assets"
   },
   "HarbourMasters/Ghostship": {
-   "stars": 979,
-   "pushed_at": "2026-12-10T15:59:22Z",
+   "stars": 997,
+   "pushed_at": "2026-12-18T18:45:43Z",
    "archived": false,
    "release": {
     "tag": "3.0.0",
@@ -143,12 +144,11 @@
      "windows",
      "macos"
     ],
-    "issues30d": 7,
-    "bugs30d": 2,
-    "open": 14,
+    "issues30d": 8,
+    "bugs30d": 1,
+    "open": 16,
     "bugTitles": [
-     "[ANDROID] crash when falling in the trapdoor in the 8-star hallway",
-     "[Android]It crashes unexpectedly when in the WHOMP'S FORTRESS."
+     "[ANDROID] crash when falling in the trapdoor in the 8-star hallway"
     ]
    },
    "assets": [
@@ -161,7 +161,7 @@
    "targetsFrom": "assets"
   },
   "coop-deluxe/sm64coopdx": {
-   "stars": 1600,
+   "stars": 1610,
    "pushed_at": "2026-12-10T15:00:42Z",
    "archived": false,
    "release": {
@@ -177,12 +177,10 @@
    "signals": {
     "readme": [],
     "readmeTargets": [],
-    "issues30d": 7,
-    "bugs30d": 1,
+    "issues30d": 9,
+    "bugs30d": 0,
     "open": 11,
-    "bugTitles": [
-     "Crash: closed with code 1 after 1 s"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "sm64coopdx_Linux.zip",
@@ -194,7 +192,7 @@
    "targetsFrom": "assets"
   },
   "MorsGames/sm64plus": {
-   "stars": 656,
+   "stars": 658,
    "pushed_at": "2026-03-11T14:43:16Z",
    "archived": false,
    "release": {
@@ -223,7 +221,7 @@
    "targetsFrom": "readme"
   },
   "HarbourMasters/SpaghettiKart": {
-   "stars": 2527,
+   "stars": 2530,
    "pushed_at": "2026-10-22T15:55:20Z",
    "archived": false,
    "release": {
@@ -246,8 +244,8 @@
      "linux",
      "macos"
     ],
-    "issues30d": 10,
-    "bugs30d": 7,
+    "issues30d": 9,
+    "bugs30d": 5,
     "open": 15,
     "bugTitles": [
      "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 54 s",
@@ -266,8 +264,8 @@
    "targetsFrom": "assets"
   },
   "sonicdcer/MarioKart64Recomp": {
-   "stars": 646,
-   "pushed_at": "2026-11-12T01:41:19Z",
+   "stars": 651,
+   "pushed_at": "2026-12-21T02:36:00Z",
    "archived": false,
    "release": {
     "tag": "v0.9.2",
@@ -289,9 +287,9 @@
      "linux",
      "macos"
     ],
-    "issues30d": 4,
+    "issues30d": 3,
     "bugs30d": 0,
-    "open": 5,
+    "open": 0,
     "bugTitles": []
    },
    "assets": [
@@ -304,7 +302,7 @@
    "targetsFrom": "assets"
   },
   "HarbourMasters/Starship": {
-   "stars": 2167,
+   "stars": 2173,
    "pushed_at": "2026-09-15T21:17:12Z",
    "archived": false,
    "release": {
@@ -326,7 +324,7 @@
      "windows",
      "macos"
     ],
-    "issues30d": 1,
+    "issues30d": 0,
     "bugs30d": 0,
     "open": 24,
     "bugTitles": []
@@ -342,7 +340,7 @@
    ]
   },
   "sonicdcer/Starfox64Recomp": {
-   "stars": 417,
+   "stars": 416,
    "pushed_at": "2026-08-11T17:36:21Z",
    "archived": false,
    "release": {
@@ -380,8 +378,8 @@
    "targetsFrom": "assets"
   },
   "HarbourMasters/PaperBoat": {
-   "stars": 596,
-   "pushed_at": "2026-11-09T20:11:35Z",
+   "stars": 602,
+   "pushed_at": "2026-12-16T20:11:01Z",
    "archived": false,
    "release": {
     "tag": "1.0.3",
@@ -404,9 +402,12 @@
      "macos"
     ],
     "issues30d": 8,
-    "bugs30d": 0,
-    "open": 20,
-    "bugTitles": []
+    "bugs30d": 2,
+    "open": 22,
+    "bugTitles": [
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 4264 s",
+     "PMMQ and Dark Star crashing"
+    ]
    },
    "assets": [
     "Paperboat-Mulberry-Delta-Linux.zip",
@@ -416,8 +417,8 @@
    "targetsFrom": "assets"
   },
   "HarbourMasters/Lighthouse": {
-   "stars": 579,
-   "pushed_at": "2026-12-13T18:39:45Z",
+   "stars": 584,
+   "pushed_at": "2026-12-18T00:55:34Z",
    "archived": false,
    "release": {
     "tag": "1.2.2",
@@ -438,12 +439,10 @@
      "windows",
      "macos"
     ],
-    "issues30d": 1,
-    "bugs30d": 1,
+    "issues30d": 0,
+    "bugs30d": 0,
     "open": 0,
-    "bugTitles": [
-     "Description of the crash"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "Lighthouse-Montauk-Charlie-Mac.zip",
@@ -453,7 +452,7 @@
    "targetsFrom": "assets"
   },
   "BanjoRecomp/BanjoRecomp": {
-   "stars": 2168,
+   "stars": 2172,
    "pushed_at": "2026-09-25T18:57:08Z",
    "archived": false,
    "release": {
@@ -475,7 +474,7 @@
      "linux",
      "macos"
     ],
-    "issues30d": 4,
+    "issues30d": 3,
     "bugs30d": 1,
     "open": 13,
     "bugTitles": [
@@ -514,12 +513,10 @@
      "linux",
      "macos"
     ],
-    "issues30d": 5,
-    "bugs30d": 1,
+    "issues30d": 4,
+    "bugs30d": 0,
     "open": 9,
-    "bugTitles": [
-     "Beginning Klungo Cutscene Crash"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "BanjoTooieScurvyDogPort-Alpha5-Windows-x64.zip",
@@ -532,7 +529,7 @@
    ]
   },
   "fgsfdsfgs/perfect_dark": {
-   "stars": 2132,
+   "stars": 2136,
    "pushed_at": "2026-10-27T20:20:09Z",
    "archived": false,
    "release": {
@@ -577,7 +574,7 @@
    "targetsFrom": "assets"
   },
   "Rainchus/Donkey-Kong-64-Recompiled": {
-   "stars": 612,
+   "stars": 615,
    "pushed_at": "2026-11-08T18:53:19Z",
    "archived": false,
    "release": {
@@ -600,7 +597,7 @@
      "linux",
      "macos"
     ],
-    "issues30d": 8,
+    "issues30d": 3,
     "bugs30d": 2,
     "open": 27,
     "bugTitles": [
@@ -618,12 +615,12 @@
    "targetsFrom": "assets"
   },
   "ThatGuyMcd/DKR-R": {
-   "stars": 286,
-   "pushed_at": "2026-12-06T20:35:22Z",
+   "stars": 292,
+   "pushed_at": "2026-12-20T19:50:44Z",
    "archived": false,
    "release": {
-    "tag": "Version1.0.18",
-    "published_at": "2026-12-06T18:49:19Z",
+    "tag": "Version1.0.21",
+    "published_at": "2026-12-19T02:20:51Z",
     "prerelease": false
    },
    "targets": [
@@ -632,15 +629,14 @@
    ],
    "signals": {
     "readme": [
-     "Hardware ray tracing remains experimental.",
-     "capability checks and experimental options.",
-     "mods (docs/LEGACY-MODS-BETA.md),",
-     "Automatic crash reporting is optional."
+     "About DKR-R → Support   lets you manage optional crash reporting and preview storage cleanup.",
+     "All guides (docs/README.md) ·  Troubleshooting (docs/TROUBLESHOOTING.md) ·  Crash reporting (docs/CRASH REPORTING.md) ·  Storage (docs/STORAGE.md)"
     ],
     "readmeTargets": [
      "windows",
      "linux",
      "macos",
+     "android",
      "ios"
     ],
     "issues30d": 6,
@@ -652,22 +648,25 @@
     ]
    },
    "assets": [
-    "DKR-R-1.0.18-Windows-x64.zip",
+    "DKR-R-1.0.21-Windows-x64.zip",
     "DKR-R-Modding-SDK-2.1.zip",
     "DKR-R-update.json",
     "DKR-R-update.sig",
-    "DKR-R-Version1.0.18-Linux-aarch64.AppImage",
-    "DKR-R-Version1.0.18-Linux-x86_64.AppImage",
-    "DKR-R-Version1.0.18-SteamDeck-x86_64.AppImage"
+    "DKR-R-v1.0.21-Changelog.txt",
+    "DKR-R-Version1.0.21-Linux-aarch64.AppImage",
+    "DKR-R-Version1.0.21-Linux-x86_64.AppImage",
+    "DKR-R-Version1.0.21-SteamDeck-x86_64.AppImage",
+    "SHA256SUMS.txt"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
     "macos",
+    "android",
     "ios"
    ]
   },
   "HarvestMoon64Recomp/HarvestMoon64Recomp": {
-   "stars": 186,
+   "stars": 187,
    "pushed_at": "2026-11-09T03:54:06Z",
    "archived": false,
    "release": {
@@ -749,7 +748,7 @@
    "targetsFrom": "assets"
   },
   "RevoSucks/BMHeroRecomp": {
-   "stars": 130,
+   "stars": 131,
    "pushed_at": "2026-05-12T03:54:09Z",
    "archived": false,
    "release": {
@@ -790,7 +789,7 @@
    "targetsFrom": "assets"
   },
   "DinosaurPlanetRecomp/dino-recomp": {
-   "stars": 343,
+   "stars": 345,
    "pushed_at": "2026-12-06T23:10:27Z",
    "archived": false,
    "release": {
@@ -810,12 +809,10 @@
      "This recomp is still a work in progress and is missing some enhancements commonly found in other N64 recomps."
     ],
     "readmeTargets": [],
-    "issues30d": 2,
-    "bugs30d": 1,
+    "issues30d": 1,
+    "bugs30d": 0,
     "open": 10,
-    "bugTitles": [
-     "Game keeps crashing"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "DinosaurPlanetRecompiled-v0.3.1-beta3-Linux-x64.AppImage",
@@ -827,7 +824,7 @@
    "targetsFrom": "assets"
   },
   "theboy181/drmario64_recomp_plus": {
-   "stars": 162,
+   "stars": 161,
    "pushed_at": "2025-12-18T04:46:41Z",
    "archived": false,
    "release": {
@@ -854,7 +851,7 @@
    "targetsFrom": "assets"
   },
   "klorfmorf/Goemon64Recomp": {
-   "stars": 349,
+   "stars": 351,
    "pushed_at": "2026-11-22T11:52:54Z",
    "archived": false,
    "release": {
@@ -876,7 +873,7 @@
      "linux",
      "macos"
     ],
-    "issues30d": 1,
+    "issues30d": 0,
     "bugs30d": 0,
     "open": 24,
     "bugTitles": []
@@ -894,7 +891,7 @@
    "targetsFrom": "assets"
   },
   "Rainchus/Quest64-Recomp": {
-   "stars": 293,
+   "stars": 291,
    "pushed_at": "2026-09-29T01:15:22Z",
    "archived": false,
    "release": {
@@ -917,12 +914,10 @@
      "linux",
      "macos"
     ],
-    "issues30d": 1,
-    "bugs30d": 1,
+    "issues30d": 0,
+    "bugs30d": 0,
     "open": 5,
-    "bugTitles": [
-     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 82 s"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "Quest64Recompiledv0.1.zip"
@@ -930,7 +925,7 @@
    "targetsFrom": "readme"
   },
   "cdlewis/snowboardkids2-recomp": {
-   "stars": 118,
+   "stars": 120,
    "pushed_at": "2026-10-25T02:54:43Z",
    "archived": false,
    "release": {
@@ -953,9 +948,9 @@
      "linux",
      "macos"
     ],
-    "issues30d": 0,
+    "issues30d": 1,
     "bugs30d": 0,
-    "open": 19,
+    "open": 20,
     "bugTitles": []
    },
    "assets": [
@@ -1000,7 +995,7 @@
    "targetsFrom": "assets"
   },
   "sonicdcer/DNZHRecomp": {
-   "stars": 213,
+   "stars": 214,
    "pushed_at": "2025-11-03T00:08:08Z",
    "archived": false,
    "release": {
@@ -1039,7 +1034,7 @@
    "targetsFrom": "assets"
   },
   "SunJaycy/GoldenEye-Recomp": {
-   "stars": 945,
+   "stars": 946,
    "pushed_at": "2026-06-18T18:28:00Z",
    "archived": false,
    "release": {
@@ -1056,7 +1051,7 @@
      "AMD GPUs may crash or fail to boot the game."
     ],
     "readmeTargets": [],
-    "issues30d": 1,
+    "issues30d": 0,
     "bugs30d": 0,
     "open": 34,
     "bugTitles": []
@@ -1067,8 +1062,8 @@
    "targetsFrom": "assets"
   },
   "TK22-26/JetForceGemini-Recomp": {
-   "stars": 98,
-   "pushed_at": "2026-12-06T00:24:02Z",
+   "stars": 97,
+   "pushed_at": "2026-12-18T05:05:24Z",
    "archived": false,
    "release": {
     "tag": "v1.5.2",
@@ -1101,7 +1096,7 @@
    "targetsFrom": "assets"
   },
   "JackandBeans/Snap64Recomp": {
-   "stars": 150,
+   "stars": 151,
    "pushed_at": "2026-11-30T23:33:16Z",
    "archived": false,
    "release": {
@@ -1128,7 +1123,7 @@
      "macos",
      "android"
     ],
-    "issues30d": 3,
+    "issues30d": 1,
     "bugs30d": 0,
     "open": 1,
     "bugTitles": []
@@ -1150,7 +1145,7 @@
    "targetsFrom": "assets"
   },
   "doldecomp/melee": {
-   "stars": 2488,
+   "stars": 2492,
    "pushed_at": "2026-12-03T23:22:03Z",
    "archived": false,
    "release": null,
@@ -1168,12 +1163,12 @@
    "assets": []
   },
   "TwilitRealm/dusklight": {
-   "stars": 6679,
-   "pushed_at": "2026-12-13T00:45:17Z",
+   "stars": 6709,
+   "pushed_at": "2026-12-17T00:17:11Z",
    "archived": false,
    "release": {
-    "tag": "v2.0.3",
-    "published_at": "2026-09-30T07:06:44Z",
+    "tag": "v2.0.4",
+    "published_at": "2026-12-18T00:11:13Z",
     "prerelease": false
    },
    "targets": [
@@ -1188,31 +1183,31 @@
     "readmeTargets": [
      "android"
     ],
-    "issues30d": 44,
-    "bugs30d": 14,
+    "issues30d": 43,
+    "bugs30d": 13,
     "open": 29,
     "bugTitles": [
+     "Linux AppImage stuck in a loop when quitting to desktop",
+     "Twilit Essentials 3.3.8 – Installation causes immediate crash",
      "Dusklight crashes at lauch",
      "argorok gets stuck",
-     "Game gets stuck while trying to enter the house on the upper level in Kakariko village",
-     "Whenever i open chest it either frozen or black screen",
-     "Audio and freezing bug"
+     "Game gets stuck while trying to enter the house on the upper level in Kakariko village"
     ]
    },
    "assets": [
-    "Dusklight-v2.0.3-android-arm64.apk",
-    "Dusklight-v2.0.3-ios-arm64.ipa",
-    "Dusklight-v2.0.3-linux-arm64.AppImage",
-    "Dusklight-v2.0.3-linux-x86_64.AppImage",
-    "Dusklight-v2.0.3-macos-arm64.zip",
-    "Dusklight-v2.0.3-macos-x86_64.zip",
-    "Dusklight-v2.0.3-win32-arm64.zip",
-    "Dusklight-v2.0.3-win32-x86_64.zip"
+    "Dusklight-v2.0.4-android-arm64.apk",
+    "Dusklight-v2.0.4-ios-arm64.ipa",
+    "Dusklight-v2.0.4-linux-arm64.AppImage",
+    "Dusklight-v2.0.4-linux-x86_64.AppImage",
+    "Dusklight-v2.0.4-macos-arm64.zip",
+    "Dusklight-v2.0.4-macos-x86_64.zip",
+    "Dusklight-v2.0.4-win32-arm64.zip",
+    "Dusklight-v2.0.4-win32-x86_64.zip"
    ],
    "targetsFrom": "assets"
   },
   "flyngmt/Nookery": {
-   "stars": 1640,
+   "stars": 1646,
    "pushed_at": "2026-11-08T19:47:02Z",
    "archived": false,
    "release": {
@@ -1236,14 +1231,15 @@
      "android",
      "ios"
     ],
-    "issues30d": 16,
-    "bugs30d": 4,
-    "open": 24,
+    "issues30d": 12,
+    "bugs30d": 6,
+    "open": 26,
     "bugTitles": [
+     "Game crashes",
+     "cKF_KeyCalc key search has no bound: reads past the data and crashes on an invalid frame or empty table",
      "Kapp'n Softlock when returning from island",
      "Sleeping Villagers will get stuck in a \"frozen\" state until talked with (with likely fix)",
-     "[arm64 MacOs] Softlock when returning from Kapp'n Island",
-     "Crashes when talking to a villager"
+     "[arm64 MacOs] Softlock when returning from Kapp'n Island"
     ]
    },
    "assets": [
@@ -1259,8 +1255,8 @@
    "targetsFrom": "assets"
   },
   "keepvaibin/nebula": {
-   "stars": 726,
-   "pushed_at": "2026-12-12T17:00:41Z",
+   "stars": 762,
+   "pushed_at": "2026-12-21T08:53:07Z",
    "archived": false,
    "release": {
     "tag": "v2.0.0-beta.1",
@@ -1284,10 +1280,11 @@
      "android",
      "switch"
     ],
-    "issues30d": 32,
-    "bugs30d": 3,
-    "open": 34,
+    "issues30d": 41,
+    "bugs30d": 4,
+    "open": 38,
     "bugTitles": [
+     "[Android] Graphical glitches and black screen on POCO C71",
      "Doesn't start on macOS Sequoia",
      "Glitched platforms in Freezeflame Galaxy",
      "Intro bugged and crashes after a minute"
@@ -1312,12 +1309,12 @@
    ]
   },
   "patchzyy/Wiicompiled": {
-   "stars": 1525,
-   "pushed_at": "2026-12-14T17:12:03Z",
+   "stars": 1538,
+   "pushed_at": "2026-12-20T01:25:20Z",
    "archived": false,
    "release": {
-    "tag": "v0.9.10",
-    "published_at": "2026-12-13T12:39:25Z",
+    "tag": "v0.9.12",
+    "published_at": "2026-12-17T18:56:04Z",
     "prerelease": false
    },
    "targets": [
@@ -1337,14 +1334,12 @@
      "linux",
      "macos"
     ],
-    "issues30d": 21,
-    "bugs30d": 4,
-    "open": 13,
+    "issues30d": 11,
+    "bugs30d": 2,
+    "open": 3,
     "bugTitles": [
      "Crash after finishing Grand Prix and Versus-Race",
-     "[Crash] Black screen freeze at boot (SDL libusb USB scan hangs on a faulty USB device)",
-     "[Crash] PPCHalt",
-     "[Crash]"
+     "[Crash] Black screen freeze at boot (SDL libusb USB scan hangs on a faulty USB device)"
     ]
    },
    "assets": [
@@ -1357,16 +1352,20 @@
    "targetsFrom": "assets"
   },
   "peiikai/LASRecomp": {
-   "stars": 2722,
-   "pushed_at": "2026-12-14T17:19:51Z",
+   "stars": 2746,
+   "pushed_at": "2026-12-19T17:24:31Z",
    "archived": false,
    "release": {
-    "tag": "test-1018-surround",
-    "published_at": "2026-12-13T22:50:32Z",
-    "prerelease": true
+    "tag": "v0.6.4",
+    "published_at": "2026-12-18T23:15:32Z",
+    "prerelease": false
    },
    "targets": [
-    "linux"
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "windows"
    ],
    "signals": {
     "readme": [
@@ -1382,28 +1381,27 @@
      "android",
      "ios"
     ],
-    "issues30d": 5,
+    "issues30d": 8,
     "bugs30d": 3,
-    "open": 5,
+    "open": 3,
     "bugTitles": [
-     "The game stuck at 30fps with GPU usage at 40%. Linux, Intel Arc 140t. 255h",
-     "The app won't start.",
-     "Random Crashes with AMD GPU"
+     "[Bug] Game crashes with exception c0000005 during boot step",
+     "Consistent Crashing",
+     "[Linux aarch64] Random segfaults on Mali-G610 PanVK (RK3588): heap object at 0x7240716000 has a bad table pointer (same "
     ]
    },
    "assets": [
-    "LAS.Recomp-test-1018-surround-linux-x86_64.AppImage"
+    "LAS.Recomp-v0.6.4-android.apk",
+    "LAS.Recomp-v0.6.4-iOS.laskit",
+    "LAS.Recomp-v0.6.4-linux-aarch64.AppImage",
+    "LAS.Recomp-v0.6.4-linux-x86_64.AppImage",
+    "LAS.Recomp-v0.6.4-macOS.dmg",
+    "LAS.Recomp-v0.6.4-windows.zip"
    ],
-   "targetsFrom": "assets",
-   "targetsReadmeOnly": [
-    "windows",
-    "macos",
-    "android",
-    "ios"
-   ]
+   "targetsFrom": "assets"
   },
   "snesrev/zelda3": {
-   "stars": 5061,
+   "stars": 5070,
    "pushed_at": "2026-10-02T23:58:23Z",
    "archived": false,
    "release": {
@@ -1417,7 +1415,7 @@
      "The game is playable from start to end."
     ],
     "readmeTargets": [],
-    "issues30d": 1,
+    "issues30d": 0,
     "bugs30d": 0,
     "open": 29,
     "bugTitles": []
@@ -1427,7 +1425,7 @@
    ]
   },
   "RadzPrower/Super-Metroid-Launcher": {
-   "stars": 219,
+   "stars": 220,
    "pushed_at": "2026-10-23T14:35:06Z",
    "archived": false,
    "release": {
@@ -1454,7 +1452,7 @@
    "targetsFrom": "readme"
   },
   "stephini/SMAS_Launcher": {
-   "stars": 64,
+   "stars": 63,
    "pushed_at": "2023-10-19T17:48:17Z",
    "archived": false,
    "release": {
@@ -1485,7 +1483,7 @@
    ]
   },
   "BodbDearg/PsyDoom": {
-   "stars": 562,
+   "stars": 561,
    "pushed_at": "2025-10-05T05:06:23Z",
    "archived": false,
    "release": {
@@ -1540,10 +1538,12 @@
      "- Sep 19, 2020 - reimplementing game complete - game is fully playable"
     ],
     "readmeTargets": [],
-    "issues30d": 1,
-    "bugs30d": 0,
-    "open": 14,
-    "bugTitles": []
+    "issues30d": 3,
+    "bugs30d": 1,
+    "open": 15,
+    "bugTitles": [
+     "Crash: closed with code -1073740791: it stopped itself after a serious error after 92 s"
+    ]
    },
    "assets": [
     "REDRIVER2_Linux_Release.tar.gz",
@@ -1554,7 +1554,7 @@
    "targetsFrom": "assets"
   },
   "wipeout-phantom-edition/wipeout-phantom-edition": {
-   "stars": 1001,
+   "stars": 1002,
    "pushed_at": "2024-08-21T02:53:02Z",
    "archived": false,
    "release": {
@@ -1586,8 +1586,8 @@
    "targetsFrom": "readme"
   },
   "BlackLabelHQ/SymphonyRecomp": {
-   "stars": 1235,
-   "pushed_at": "2026-12-06T14:17:21Z",
+   "stars": 1260,
+   "pushed_at": "2026-12-17T19:07:30Z",
    "archived": false,
    "release": {
     "tag": "v1.3.0p",
@@ -1607,15 +1607,14 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 27,
-    "bugs30d": 6,
-    "open": 8,
+    "issues30d": 16,
+    "bugs30d": 4,
+    "open": 10,
     "bugTitles": [
+     "[Bug] Changing Aspect Ratio may put Alucard out of bounds",
      "[Bug] Crashes at launch on my MACBOOK Air m4",
      "Crash: closed with code -1073740791: it stopped itself after a serious error after 239 s",
-     "Crash: closed with code -1073741819: il a lu ou écrit de la mémoire interdite (violation d'accès) after 798 s",
-     "Crash 0x80131509 (InvalidOperationException: unmapped call: 0x00000000 at Recompiled.SoTN_dra.HandleTitle) when loading ",
-     "Alcuard stuck outside castle after prologue in 21:9 Aspect ratio"
+     "Crash: closed with code -1073741819: il a lu ou écrit de la mémoire interdite (violation d'accès) after 798 s"
     ]
    },
    "assets": [
@@ -1628,7 +1627,7 @@
    "targetsFrom": "assets"
   },
   "BlackLabelHQ/MediEvilRecomp": {
-   "stars": 320,
+   "stars": 321,
    "pushed_at": "2026-11-16T22:42:10Z",
    "archived": false,
    "release": {
@@ -1646,15 +1645,13 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 10,
-    "bugs30d": 5,
-    "open": 9,
+    "issues30d": 7,
+    "bugs30d": 3,
+    "open": 8,
     "bugTitles": [
      "Crash: closed with code -1073740791: it stopped itself after a serious error after 10392 s",
      "Crashes when selecting Quit from the menu",
-     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 45 s",
-     "Crash: closed with code -1073740791: se detuvo solo tras un error grave after 9 s",
-     "Crash: closed with code -1073740791: se detuvo solo tras un error grave after 3 s"
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 45 s"
     ]
    },
    "assets": [
@@ -1667,8 +1664,8 @@
    "targetsFrom": "assets"
   },
   "Mikompilation/MikuPan": {
-   "stars": 168,
-   "pushed_at": "2026-12-13T16:58:16Z",
+   "stars": 171,
+   "pushed_at": "2026-12-21T02:25:16Z",
    "archived": false,
    "release": {
     "tag": "v1.0.0",
@@ -1691,10 +1688,12 @@
      "macos",
      "android"
     ],
-    "issues30d": 3,
-    "bugs30d": 0,
-    "open": 2,
-    "bugTitles": []
+    "issues30d": 9,
+    "bugs30d": 1,
+    "open": 3,
+    "bugTitles": [
+     "Performance, Graphical and Crash Issues"
+    ]
    },
    "assets": [
     "MikuPan_unified_linux_v1.0.0.zip",
@@ -1707,8 +1706,8 @@
    ]
   },
   "SAT-R/sa2": {
-   "stars": 708,
-   "pushed_at": "2026-11-17T23:33:26Z",
+   "stars": 715,
+   "pushed_at": "2026-12-18T12:57:43Z",
    "archived": false,
    "release": null,
    "targets": [],
@@ -1718,7 +1717,7 @@
      "sa2 beta.gba   (https://datomatic.no-intro.org/index.php?page=show record&s=23&n=x149)  sha1: 3368642fc4157824af63367e2a685b7d6ee9b09d  (USA) (Beta) (2002-10-25)"
     ],
     "readmeTargets": [],
-    "issues30d": 0,
+    "issues30d": 1,
     "bugs30d": 0,
     "open": 4,
     "bugTitles": []
@@ -1745,8 +1744,8 @@
    "assets": []
   },
   "tangosdev/sm64ds-decomp": {
-   "stars": 294,
-   "pushed_at": "2026-12-04T03:59:14Z",
+   "stars": 295,
+   "pushed_at": "2026-12-21T08:42:42Z",
    "archived": false,
    "release": null,
    "targets": [],
@@ -1761,7 +1760,7 @@
    "assets": []
   },
   "hedge-dev/UnleashedRecomp": {
-   "stars": 5482,
+   "stars": 5502,
    "pushed_at": "2026-11-28T12:01:17Z",
    "archived": false,
    "release": {
@@ -1785,10 +1784,11 @@
      "linux",
      "macos"
     ],
-    "issues30d": 5,
-    "bugs30d": 1,
-    "open": 11,
+    "issues30d": 6,
+    "bugs30d": 2,
+    "open": 8,
     "bugTitles": [
+     "Unleashed Recompiled MacOS crash when loading a level",
      "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 30 s"
     ]
    },
@@ -1802,7 +1802,7 @@
    ]
   },
   "masterspike52/reNut": {
-   "stars": 264,
+   "stars": 265,
    "pushed_at": "2026-12-02T23:25:49Z",
    "archived": false,
    "release": {
@@ -1823,12 +1823,11 @@
      "android"
     ],
     "issues30d": 10,
-    "bugs30d": 3,
-    "open": 4,
+    "bugs30d": 2,
+    "open": 6,
     "bugTitles": [
      "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 12 s  todavia pro",
-     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 5 s",
-     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 8 s"
+     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 5 s"
     ]
    },
    "assets": [
@@ -1842,17 +1841,16 @@
    ]
   },
   "zolaware/reblue": {
-   "stars": 963,
-   "pushed_at": "2026-12-13T22:01:04Z",
+   "stars": 970,
+   "pushed_at": "2026-12-16T22:33:50Z",
    "archived": false,
    "release": {
-    "tag": "v1.5.0",
-    "published_at": "2026-12-13T22:17:17Z",
+    "tag": "v1.6.0",
+    "published_at": "2026-12-15T01:12:06Z",
     "prerelease": false
    },
    "targets": [
     "linux",
-    "macos",
     "windows"
    ],
    "signals": {
@@ -1864,7 +1862,7 @@
     ],
     "issues30d": 17,
     "bugs30d": 4,
-    "open": 7,
+    "open": 6,
     "bugTitles": [
      "[Crash] [macOS ARM64] Crash in MVKCommandEncoder::beginMetalRenderPass when starting a New Game (v1.5.0)",
      "[Crash]",
@@ -1873,13 +1871,15 @@
     ]
    },
    "assets": [
-    "reblue-1.5.0-aarch64.AppImage",
-    "reblue-1.5.0-mac-arm64.zip",
-    "reblue-1.5.0-win-amd64-symbols.zip",
-    "reblue-1.5.0-win-amd64.zip",
-    "reblue-1.5.0-x86_64.AppImage"
+    "reblue-1.6.0-dev-f419338d-9882047b-aarch64.AppImage",
+    "reblue-1.6.0-dev-f419338d-9882047b-win-amd64-symbols.zip",
+    "reblue-1.6.0-dev-f419338d-9882047b-win-amd64.zip",
+    "reblue-1.6.0-dev-f419338d-9882047b-x86_64.AppImage"
    ],
-   "targetsFrom": "assets"
+   "targetsFrom": "assets",
+   "targetsReadmeOnly": [
+    "macos"
+   ]
   },
   "birabittoh/KameoRePowered": {
    "stars": 104,
@@ -1897,13 +1897,12 @@
    "signals": {
     "readme": [],
     "readmeTargets": [],
-    "issues30d": 8,
-    "bugs30d": 3,
+    "issues30d": 7,
+    "bugs30d": 2,
     "open": 10,
     "bugTitles": [
      "Crash: closed with code -1073740791: it stopped itself after a serious error after 170 s",
-     "Crash: closed with code -1073740791: it stopped itself after a serious error after 218 s",
-     "Crash: closed with code -1073741795: tu procesador no tiene una instrucción que necesita after 4 s"
+     "Crash: closed with code -1073740791: it stopped itself after a serious error after 218 s"
     ]
    },
    "assets": [
@@ -1913,8 +1912,8 @@
    "targetsFrom": "assets"
   },
   "SolarCookies/TiP-Recomp": {
-   "stars": 283,
-   "pushed_at": "2026-11-11T08:45:43Z",
+   "stars": 285,
+   "pushed_at": "2026-12-21T06:36:12Z",
    "archived": false,
    "release": {
     "tag": "1.15.0",
@@ -1931,15 +1930,14 @@
      "linux",
      "macos"
     ],
-    "issues30d": 6,
-    "bugs30d": 5,
-    "open": 6,
+    "issues30d": 5,
+    "bugs30d": 4,
+    "open": 5,
     "bugTitles": [
      "[1.14.0 Linux] Frequent Crashing on Steam Deck",
      "Game Crashes When I Try to Load Into a Specific Garden (it might be too full)",
      "(1.15.0) Crashing when sending crates to self",
-     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 6 s my pc is poor",
-     "Crash after Splash Screen"
+     "Crash: closed with code -1073741819: leyó o escribió memoria que no debía (infracción de acceso) after 6 s my pc is poor"
     ]
    },
    "assets": [
@@ -1952,35 +1950,10 @@
    ]
   },
   "MaxDeadBear/Re-Cherry": {
-   "stars": 90,
-   "pushed_at": "2026-10-18T08:03:06Z",
-   "archived": false,
-   "release": {
-    "tag": "beta",
-    "published_at": "2026-10-18T08:01:16Z",
-    "prerelease": true
-   },
-   "targets": [],
-   "signals": {
-    "readme": [
-     "IF YOU FIND ANY CRASHES PLEASE MAKE AN ISSUE EXPLAINING WHERE IT WAS AND WHAT YOU WERE DOING (i.e.",
-     "went to high-school level, game crashed during loading or nick-toss on enemy causing the game to crash)(no these dont happen anymore they're just examples)"
-    ],
-    "readmeTargets": [],
-    "issues30d": 6,
-    "bugs30d": 2,
-    "open": 10,
-    "bugTitles": [
-     "Black Screen soft lock",
-     "crashing at the intro level"
-    ]
-   },
-   "assets": [
-    "re-cherry.Beta.zip"
-   ]
+   "missing": true
   },
   "MaxDeadBear/NaughtyBear_ReStuff": {
-   "stars": 72,
+   "stars": 73,
    "pushed_at": "2026-10-22T04:15:00Z",
    "archived": false,
    "release": {
@@ -1995,12 +1968,10 @@
    "signals": {
     "readme": [],
     "readmeTargets": [],
-    "issues30d": 2,
-    "bugs30d": 1,
+    "issues30d": 1,
+    "bugs30d": 0,
     "open": 8,
-    "bugTitles": [
-     "Crash: closed with code -1073740940: la sua memoria si è danneggiata (corruzione dell'heap) after 8 s"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "ReStuff-linux-x64.tar.gz",
@@ -2009,7 +1980,7 @@
    "targetsFrom": "assets"
   },
   "rensoftworks/Armored-core-ReAnswered": {
-   "stars": 6,
+   "stars": 7,
    "pushed_at": "2026-04-13T03:08:24Z",
    "archived": false,
    "release": null,
@@ -2027,12 +1998,12 @@
    "assets": []
   },
   "YuutaTsubasa/Free-Riders-Recompiled": {
-   "stars": 139,
-   "pushed_at": "2026-12-10T08:32:59Z",
+   "stars": 142,
+   "pushed_at": "2026-12-18T18:56:43Z",
    "archived": false,
    "release": {
-    "tag": "v0.10.79",
-    "published_at": "2026-12-09T05:32:22Z",
+    "tag": "v0.10.82",
+    "published_at": "2026-12-18T18:42:35Z",
     "prerelease": false
    },
    "targets": [
@@ -2058,25 +2029,25 @@
     ],
     "issues30d": 6,
     "bugs30d": 0,
-    "open": 4,
+    "open": 6,
     "bugTitles": []
    },
    "assets": [
-    "FreeRidersRecompiled-0.10.79-android-arm64-licenses.zip",
-    "FreeRidersRecompiled-0.10.79-android-arm64.apk",
-    "FreeRidersRecompiled-0.10.79-android-arm64.apk.idsig",
-    "FreeRidersRecompiled-0.10.79-android10-arm64.apk",
-    "FreeRidersRecompiled-0.10.79-android10-arm64.apk.idsig",
-    "FreeRidersRecompiled-0.10.79-ios-arm64.ipa",
-    "FreeRidersRecompiled-0.10.79-linux-x64.tar.gz",
-    "FreeRidersRecompiled-0.10.79-macos-arm64.zip",
-    "FreeRidersRecompiled-0.10.79-windows-x64.zip",
+    "FreeRidersRecompiled-0.10.82-android-arm64-licenses.zip",
+    "FreeRidersRecompiled-0.10.82-android-arm64.apk",
+    "FreeRidersRecompiled-0.10.82-android-arm64.apk.idsig",
+    "FreeRidersRecompiled-0.10.82-android10-arm64.apk",
+    "FreeRidersRecompiled-0.10.82-android10-arm64.apk.idsig",
+    "FreeRidersRecompiled-0.10.82-ios-arm64.ipa",
+    "FreeRidersRecompiled-0.10.82-linux-x64.tar.gz",
+    "FreeRidersRecompiled-0.10.82-macos-arm64.zip",
+    "FreeRidersRecompiled-0.10.82-windows-x64.zip",
     "SHA256SUMS.txt"
    ],
    "targetsFrom": "assets"
   },
   "OAleex/ShaolinMonksRecomp": {
-   "stars": 414,
+   "stars": 419,
    "pushed_at": "2026-11-24T00:18:42Z",
    "archived": false,
    "release": {
@@ -2098,15 +2069,12 @@
     "readmeTargets": [
      "linux"
     ],
-    "issues30d": 21,
-    "bugs30d": 5,
-    "open": 20,
+    "issues30d": 18,
+    "bugs30d": 2,
+    "open": 22,
     "bugTitles": [
      "Crash: closed with code 3 after 21 s",
-     "[Crash]",
-     "[Crash] Netherrealm Crash - Possibly Linked to Pausing/Unpausing",
-     "[Crash]  ultima fase do game os personagens cai na tela",
-     "[Crash] still eror"
+     "[Crash]"
     ]
    },
    "assets": [
@@ -2117,7 +2085,7 @@
    "targetsFrom": "assets"
   },
   "xenophobentx/takedawn": {
-   "stars": 704,
+   "stars": 721,
    "pushed_at": "2026-11-06T06:16:32Z",
    "archived": false,
    "release": {
@@ -2144,14 +2112,13 @@
      "macos",
      "android"
     ],
-    "issues30d": 18,
-    "bugs30d": 4,
-    "open": 41,
+    "issues30d": 14,
+    "bugs30d": 3,
+    "open": 40,
     "bugTitles": [
      "Crash: closed with code -1073741515: a DLL it needs is missing after 2 s",
      "Snapdragon 6 gen 1 Built In Turnip. Driver Crashes on Start",
-     "Steam Machine Hanging. ",
-     "Vehicle geometry gets messed up after crashing"
+     "Steam Machine Hanging. "
     ]
    },
    "assets": [
@@ -2167,7 +2134,7 @@
    "targetsFrom": "assets"
   },
   "mariopartyrd/marioparty4": {
-   "stars": 896,
+   "stars": 898,
    "pushed_at": "2026-10-15T20:59:34Z",
    "archived": false,
    "release": {
@@ -2199,7 +2166,7 @@
    ]
   },
   "999sian/tmc": {
-   "stars": 582,
+   "stars": 588,
    "pushed_at": "2026-10-20T00:26:50Z",
    "archived": false,
    "release": {
@@ -2242,7 +2209,7 @@
    "targetsFrom": "assets"
   },
   "jkdansereau/goldeneye-pc-port": {
-   "stars": 359,
+   "stars": 371,
    "pushed_at": "2026-12-01T22:52:51Z",
    "archived": false,
    "release": {
@@ -2267,9 +2234,9 @@
      "linux",
      "macos"
     ],
-    "issues30d": 7,
+    "issues30d": 8,
     "bugs30d": 2,
-    "open": 12,
+    "open": 14,
     "bugTitles": [
      "Black Screen Problem in new version 0.7.0",
      "'Bodies Stay' Enabled can cause softlock on two levels - Too many bodies causes one-time NPC spawn scripts to fail."
@@ -2286,7 +2253,7 @@
    "targetsFrom": "assets"
   },
   "murkantor/Project-Midas": {
-   "stars": 478,
+   "stars": 487,
    "pushed_at": "2026-11-08T03:07:50Z",
    "archived": false,
    "release": {
@@ -2319,7 +2286,7 @@
    "targetsFrom": "assets"
   },
   "Zorkats/G-Diffuser": {
-   "stars": 347,
+   "stars": 350,
    "pushed_at": "2026-12-06T15:35:36Z",
    "archived": false,
    "release": {
@@ -2346,9 +2313,9 @@
      "macos",
      "android"
     ],
-    "issues30d": 9,
+    "issues30d": 8,
     "bugs30d": 0,
-    "open": 12,
+    "open": 13,
     "bugTitles": []
    },
    "assets": [
@@ -2362,12 +2329,12 @@
    "targetsFrom": "assets"
   },
   "MikeSemicolonD/RogueSquadron64Recomp": {
-   "stars": 124,
-   "pushed_at": "2026-12-14T16:23:10Z",
+   "stars": 140,
+   "pushed_at": "2026-12-19T19:22:26Z",
    "archived": false,
    "release": {
-    "tag": "v1.0.3",
-    "published_at": "2026-12-11T00:48:07Z",
+    "tag": "v1.0.5",
+    "published_at": "2026-12-19T13:25:42Z",
     "prerelease": false
    },
    "targets": [
@@ -2389,43 +2356,43 @@
      "macos",
      "android"
     ],
-    "issues30d": 15,
-    "bugs30d": 5,
-    "open": 8,
+    "issues30d": 27,
+    "bugs30d": 6,
+    "open": 6,
     "bugTitles": [
+     "Crash using Any Craft, Aby Mission Mod",
+     "Black screen after Demo",
      "Crash on MacOS",
      "[Bug] - Adjust HOTAS Throttle in F6 controls menu causes a crash",
-     "crashing upon name entry",
-     "Slow Down Then Crash When Changing Anti Aliasing",
-     "macOS: crash in mod dependency loading, then silent black screen with all mods disabled"
+     "crashing upon name entry"
     ]
    },
    "assets": [
     "recomplauncher.json",
-    "RecompModTool-linux-x64-v1.0.3.tar.xz",
-    "RecompModTool-windows-x64-v1.0.3.zip",
-    "RogueSquadron64Recomp-android-arm64-v1.0.3.apk",
-    "RogueSquadron64Recomp-linux-arm64-v1.0.3.tar.xz",
-    "RogueSquadron64Recomp-linux-armhf-v1.0.3.tar.xz",
-    "RogueSquadron64Recomp-linux-i386-v1.0.3.tar.xz",
-    "RogueSquadron64Recomp-linux-x64-v1.0.3.tar.xz",
-    "RogueSquadron64Recomp-macos-v1.0.3.zip",
-    "RogueSquadron64Recomp-v1.0.3-aarch64.AppImage",
-    "RogueSquadron64Recomp-v1.0.3-aarch64.flatpak",
-    "RogueSquadron64Recomp-v1.0.3-armhf.AppImage",
-    "RogueSquadron64Recomp-v1.0.3-i686.AppImage",
-    "RogueSquadron64Recomp-v1.0.3-x86_64.AppImage",
-    "RogueSquadron64Recomp-v1.0.3-x86_64.flatpak",
-    "RogueSquadron64Recomp-windows-x64-v1.0.3.zip",
-    "RogueSquadron64Recomp-windows-x86-v1.0.3.zip",
-    "rs64_relay-linux-x64-v1.0.3.tar.gz",
-    "rs64_relay-windows-x64-v1.0.3.zip",
-    "SHA256SUMS.txt"
+    "RecompModTool-linux-x64-v1.0.5.tar.xz",
+    "RecompModTool-windows-x64-v1.0.5.zip",
+    "RogueSquadron64Recomp-android-arm64-v1.0.5.apk",
+    "RogueSquadron64Recomp-linux-arm64-v1.0.5.tar.xz",
+    "RogueSquadron64Recomp-linux-armhf-v1.0.5.tar.xz",
+    "RogueSquadron64Recomp-linux-i386-v1.0.5.tar.xz",
+    "RogueSquadron64Recomp-linux-x64-v1.0.5.tar.xz",
+    "RogueSquadron64Recomp-macos-v1.0.5.zip",
+    "RogueSquadron64Recomp-v1.0.5-aarch64.AppImage",
+    "RogueSquadron64Recomp-v1.0.5-aarch64.AppImage.zsync",
+    "RogueSquadron64Recomp-v1.0.5-aarch64.flatpak",
+    "RogueSquadron64Recomp-v1.0.5-armhf.AppImage",
+    "RogueSquadron64Recomp-v1.0.5-armhf.AppImage.zsync",
+    "RogueSquadron64Recomp-v1.0.5-i686.AppImage",
+    "RogueSquadron64Recomp-v1.0.5-i686.AppImage.zsync",
+    "RogueSquadron64Recomp-v1.0.5-x86_64.AppImage",
+    "RogueSquadron64Recomp-v1.0.5-x86_64.AppImage.zsync",
+    "RogueSquadron64Recomp-v1.0.5-x86_64.flatpak",
+    "RogueSquadron64Recomp-windows-x64-v1.0.5.zip"
    ],
    "targetsFrom": "assets"
   },
   "mstan/PokemonRedAndBlueRecomp": {
-   "stars": 12,
+   "stars": 13,
    "pushed_at": "2026-12-13T00:20:25Z",
    "archived": false,
    "release": {
@@ -2485,7 +2452,7 @@
    "targetsFrom": "readme"
   },
   "mstan/EmeraldRecomp": {
-   "stars": 70,
+   "stars": 73,
    "pushed_at": "2026-12-07T07:11:16Z",
    "archived": false,
    "release": {
@@ -2505,7 +2472,7 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 3,
+    "issues30d": 2,
     "bugs30d": 0,
     "open": 4,
     "bugTitles": []
@@ -2569,9 +2536,9 @@
      "windows",
      "linux"
     ],
-    "issues30d": 0,
+    "issues30d": 2,
     "bugs30d": 0,
-    "open": 0,
+    "open": 2,
     "bugTitles": []
    },
    "assets": [
@@ -2584,7 +2551,7 @@
   },
   "moozilla/boktai3-decomp": {
    "stars": 4,
-   "pushed_at": "2026-12-14T16:43:41Z",
+   "pushed_at": "2026-12-19T06:53:50Z",
    "archived": false,
    "release": null,
    "targets": [],
@@ -2602,7 +2569,7 @@
    "assets": []
   },
   "mstan/MetroidNESRecomp": {
-   "stars": 32,
+   "stars": 33,
    "pushed_at": "2026-12-02T16:49:45Z",
    "archived": false,
    "release": {
@@ -2652,7 +2619,7 @@
    "assets": []
   },
   "mstan/Megaman3NESRecomp": {
-   "stars": 13,
+   "stars": 16,
    "pushed_at": "2026-12-02T16:45:50Z",
    "archived": false,
    "release": {
@@ -2688,7 +2655,7 @@
    ]
   },
   "elliotttate/DKC2Recomp": {
-   "stars": 212,
+   "stars": 214,
    "pushed_at": "2026-09-13T22:12:57Z",
    "archived": false,
    "release": {
@@ -2729,22 +2696,23 @@
    ]
   },
   "mstan/MegaManXSNESRecomp": {
-   "stars": 258,
-   "pushed_at": "2026-12-09T18:23:56Z",
+   "stars": 263,
+   "pushed_at": "2026-12-19T06:36:50Z",
    "archived": false,
    "release": {
-    "tag": "v2.4.17",
-    "published_at": "2026-12-09T18:23:56Z",
+    "tag": "v2.4.19",
+    "published_at": "2026-12-19T06:36:50Z",
     "prerelease": false
    },
    "targets": [
+    "linux",
     "windows"
    ],
    "signals": {
     "readme": [
      "Play  Mega Man X  on PC with playable Zero, couch co-op and online netplay,",
-     "Gameplay screenshots from the  project preview (https://1379.tech/megaman-x-recompiled-coop-zero-weapons-wip/),",
-     "& 9745;     Playable Zero     X3 Zero with his buster/saber combo and grounded character switching.",
+     "Gameplay screenshots from the  project preview (https://1379.tech/megaman-x-recompiled-coop-zero-weapons-wip/).",
+     "& 9745;     Playable Zero     X1 Zero by default, with optional X3 Behavior and Saber Zero.",
      "& 9745;     X2 / X3 Armor (experimental)     Donor X graphics and abilities, unlocked through X1's armor capsules."
     ],
     "readmeTargets": [
@@ -2752,25 +2720,23 @@
      "linux",
      "android"
     ],
-    "issues30d": 17,
-    "bugs30d": 1,
-    "open": 9,
-    "bugTitles": [
-     "Feature Request: Add Complete Edition changes"
-    ]
+    "issues30d": 15,
+    "bugs30d": 0,
+    "open": 7,
+    "bugTitles": []
    },
    "assets": [
-    "MegaManXSNESRecomp-windows-2.4.17.zip"
+    "MegaManXSNESRecomp-v2.4.19-linux-x64.tar.gz",
+    "MegaManXSNESRecomp-windows-2.4.19.zip"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
-    "linux",
     "android"
    ]
   },
   "mstan/StarFoxSNESRecomp": {
    "stars": 44,
-   "pushed_at": "2026-12-14T14:28:24Z",
+   "pushed_at": "2026-12-17T15:13:46Z",
    "archived": false,
    "release": {
     "tag": "v0.3.4",
@@ -2796,7 +2762,7 @@
    "targetsFrom": "assets"
   },
   "mrOt4/babel-recomp": {
-   "stars": 33,
+   "stars": 34,
    "pushed_at": "2026-11-29T05:34:57Z",
    "archived": false,
    "release": {
@@ -2825,7 +2791,7 @@
      "macos",
      "android"
     ],
-    "issues30d": 2,
+    "issues30d": 1,
     "bugs30d": 0,
     "open": 3,
     "bugTitles": []
@@ -2842,8 +2808,8 @@
    "targetsFrom": "assets"
   },
   "mstan/SonicTheHedgehogRecomp": {
-   "stars": 35,
-   "pushed_at": "2026-12-07T22:54:57Z",
+   "stars": 36,
+   "pushed_at": "2026-12-17T18:29:53Z",
    "archived": false,
    "release": {
     "tag": "v1.2.5",
@@ -2865,7 +2831,7 @@
      "linux",
      "macos"
     ],
-    "issues30d": 2,
+    "issues30d": 1,
     "bugs30d": 0,
     "open": 1,
     "bugTitles": []
@@ -2880,8 +2846,8 @@
    ]
   },
   "mstan/Sonic3AndKnucklesRecomp": {
-   "stars": 39,
-   "pushed_at": "2026-12-07T22:55:04Z",
+   "stars": 40,
+   "pushed_at": "2026-12-17T18:30:17Z",
    "archived": false,
    "release": {
     "tag": "v0.8.24",
@@ -2899,7 +2865,7 @@
      "All eleven Sonic 2 zones with a mix of the playable characters and Tails pairings (docs/images/zones/sonic2.png)"
     ],
     "readmeTargets": [],
-    "issues30d": 4,
+    "issues30d": 3,
     "bugs30d": 0,
     "open": 2,
     "bugTitles": []
@@ -2910,7 +2876,7 @@
    "targetsFrom": "assets"
   },
   "mstan/ApeEscapeRecomp": {
-   "stars": 113,
+   "stars": 115,
    "pushed_at": "2026-12-09T00:23:24Z",
    "archived": false,
    "release": {
@@ -2935,7 +2901,7 @@
     ],
     "issues30d": 1,
     "bugs30d": 0,
-    "open": 5,
+    "open": 6,
     "bugTitles": []
    },
    "assets": [
@@ -2951,7 +2917,7 @@
    "targetsFrom": "assets"
   },
   "mstan/MegaManX4Recomp": {
-   "stars": 151,
+   "stars": 154,
    "pushed_at": "2026-12-08T09:11:21Z",
    "archived": false,
    "release": {
@@ -2976,7 +2942,7 @@
     ],
     "issues30d": 11,
     "bugs30d": 1,
-    "open": 14,
+    "open": 15,
     "bugTitles": [
      "ver. 1.0.36 bug second player and version 1.0.37 suddenly crashing."
     ]
@@ -3018,8 +2984,8 @@
    "targetsFrom": "assets"
   },
   "mstan/TombaRecomp": {
-   "stars": 88,
-   "pushed_at": "2026-12-09T22:02:18Z",
+   "stars": 89,
+   "pushed_at": "2026-12-17T18:30:34Z",
    "archived": false,
    "release": {
     "tag": "v1.0.1",
@@ -3057,7 +3023,7 @@
    ]
   },
   "Madxbio97/SF-pc-port": {
-   "stars": 170,
+   "stars": 169,
    "pushed_at": "2026-11-18T13:45:19Z",
    "archived": false,
    "release": {
@@ -3132,12 +3098,12 @@
    "targetsFrom": "readme"
   },
   "Voicedrew11/verdite2": {
-   "stars": 100,
-   "pushed_at": "2026-12-07T06:26:51Z",
+   "stars": 103,
+   "pushed_at": "2026-12-19T16:34:54Z",
    "archived": false,
    "release": {
-    "tag": "v0.6.2",
-    "published_at": "2026-11-25T21:30:09Z",
+    "tag": "v0.7.0",
+    "published_at": "2026-12-19T16:31:05Z",
     "prerelease": false
    },
    "targets": [
@@ -3151,25 +3117,25 @@
     "readmeTargets": [],
     "issues30d": 7,
     "bugs30d": 1,
-    "open": 13,
+    "open": 3,
     "bugTitles": [
      "Crash: closed with code -1073740791: it stopped itself after a serious error after 998 s"
     ]
    },
    "assets": [
-    "Verdite2-0.6.2-win-x64-setup.exe",
-    "Verdite2-0.6.2-win-x64.zip",
-    "Verdite2-0.6.2-x86_64.AppImage"
+    "Verdite2-0.7.0-win-x64-setup.exe",
+    "Verdite2-0.7.0-win-x64.zip",
+    "Verdite2-0.7.0-x86_64.AppImage"
    ],
    "targetsFrom": "assets"
   },
   "SomeoneIsWorking/psx-vagrant-story": {
-   "stars": 4,
-   "pushed_at": "2026-12-10T19:46:12Z",
+   "stars": 5,
+   "pushed_at": "2026-12-18T07:17:26Z",
    "archived": false,
    "release": {
-    "tag": "v0.2.0",
-    "published_at": "2026-12-10T19:46:31Z",
+    "tag": "v0.2.1",
+    "published_at": "2026-12-16T00:39:11Z",
     "prerelease": false
    },
    "targets": [
@@ -3188,16 +3154,16 @@
     "bugTitles": []
    },
    "assets": [
-    "Vagrant_Story_Revamped-v0.2.0-macos-x86_64.zip",
-    "Vagrant_Story_Revamped-v0.2.0-windows-x86_64.zip",
-    "Vagrant_Story_Revamped-v0.2.0-x86_64.AppImage",
-    "Vagrant_Story_Revamped-v0.2.0-x86_64.AppImage.zsync"
+    "Vagrant_Story_Revamped-v0.2.1-macos-x86_64.zip",
+    "Vagrant_Story_Revamped-v0.2.1-windows-x86_64.zip",
+    "Vagrant_Story_Revamped-v0.2.1-x86_64.AppImage",
+    "Vagrant_Story_Revamped-v0.2.1-x86_64.AppImage.zsync"
    ],
    "targetsFrom": "assets"
   },
   "HenryKun55/celosia": {
-   "stars": 102,
-   "pushed_at": "2026-12-04T00:02:15Z",
+   "stars": 105,
+   "pushed_at": "2026-12-19T03:44:11Z",
    "archived": false,
    "release": null,
    "targets": [],
@@ -3212,7 +3178,7 @@
      "windows",
      "vita"
     ],
-    "issues30d": 4,
+    "issues30d": 3,
     "bugs30d": 0,
     "open": 7,
     "bugTitles": []
@@ -3247,7 +3213,7 @@
    "targetsFrom": "readme"
   },
   "menaman123/TwinsanityEvolved": {
-   "stars": 59,
+   "stars": 61,
    "pushed_at": "2026-11-05T03:32:50Z",
    "archived": false,
    "release": {
@@ -3273,7 +3239,7 @@
      "linux",
      "macos"
     ],
-    "issues30d": 6,
+    "issues30d": 3,
     "bugs30d": 0,
     "open": 22,
     "bugTitles": []
@@ -3294,12 +3260,12 @@
    "targetsFrom": "assets"
   },
   "andersfischernielsen/ssx3-decomp": {
-   "stars": 64,
-   "pushed_at": "2026-12-14T09:08:16Z",
+   "stars": 74,
+   "pushed_at": "2026-12-21T05:16:52Z",
    "archived": false,
    "release": {
-    "tag": "v0.1.155",
-    "published_at": "2026-12-14T09:08:16Z",
+    "tag": "v0.1.168",
+    "published_at": "2026-12-18T07:54:58Z",
     "prerelease": false
    },
    "targets": [
@@ -3320,19 +3286,18 @@
     ],
     "issues30d": 4,
     "bugs30d": 0,
-    "open": 2,
+    "open": 3,
     "bugTitles": []
    },
    "assets": [
     "SSX3-Launcher-linux-x64.tar.gz",
     "SSX3-Launcher-macos-arm64.zip",
-    "SSX3-Launcher-macos-x64.zip",
     "SSX3-Launcher-windows-x64.exe"
    ],
    "targetsFrom": "assets"
   },
   "LasVola/godhand-recomp": {
-   "stars": 58,
+   "stars": 60,
    "pushed_at": "2026-10-20T10:53:33Z",
    "archived": false,
    "release": null,
@@ -3345,7 +3310,7 @@
      "The game crashes or freezes   Please report it with the log file (next section)."
     ],
     "readmeTargets": [],
-    "issues30d": 7,
+    "issues30d": 5,
     "bugs30d": 0,
     "open": 9,
     "bugTitles": []
@@ -3416,13 +3381,10 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 7,
-    "bugs30d": 2,
+    "issues30d": 4,
+    "bugs30d": 0,
     "open": 26,
-    "bugTitles": [
-     "Game Crashes",
-     "Button prompt for Crashbreaker"
-    ]
+    "bugTitles": []
    },
    "assets": [
     "Burnout3-0.9.0-alpha-android.apk",
@@ -3476,8 +3438,8 @@
    ]
   },
   "Armandpro12/chibi-robo-pc": {
-   "stars": 7,
-   "pushed_at": "2026-12-14T15:38:06Z",
+   "stars": 9,
+   "pushed_at": "2026-12-17T07:15:39Z",
    "archived": false,
    "release": {
     "tag": "v0.1.1",
@@ -3497,10 +3459,14 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 5,
-    "bugs30d": 0,
-    "open": 9,
-    "bugTitles": []
+    "issues30d": 16,
+    "bugs30d": 3,
+    "open": 13,
+    "bugTitles": [
+     "mwcc_match.py diff: DOL own data whose relocated word runs past the object crashes (struct.error) instead of exiting 2",
+     "mwcc_match.py unit: a source with no .text section crashes (KeyError) instead of exiting 2",
+     "mwcc_match.py diff: a source with no .text section crashes (KeyError) instead of exiting 2"
+    ]
    },
    "assets": [
     "chibi-robo-pc-setup-0.1.1.exe",
@@ -3510,8 +3476,8 @@
    "targetsFrom": "assets"
   },
   "ogdanimal/SkiesOfArcadiaLegends-Recomp": {
-   "stars": 217,
-   "pushed_at": "2026-11-25T03:48:16Z",
+   "stars": 220,
+   "pushed_at": "2026-12-20T03:54:08Z",
    "archived": false,
    "release": {
     "tag": "v0.94.0-beta",
@@ -3526,10 +3492,10 @@
    ],
    "signals": {
     "readme": [
-     "-    v0.83.0-beta (../../releases/tag/v0.83.0-beta)   was the last release on the Dolphin engine; there will be no",
+     "v0.95.0-beta     December 25, 2026   Stability and Input   Steam Deck fixes, transition stutter, audio crackling, menu fixes, shortcut customization, and improved diagnostics",
+     "v0.96.0-beta     January 1, 2027   Rendering and Performance   Interpolation fixes, camera smoothness, performance optimizations, widescreen corrections, and texture replacement",
      "Versions ending in  -beta  (or  -rc1 ,  -rc2 , ...) are published as prereleases.",
-     "The game crashes, stays black or draws things wrong     Settings → Graphics → Renderer   (or the in-game menu's Graphics tab): try another graphics API than Auto (Direct3D 11 or Vulkan on Windows, OpenGL ES on Linux).",
-     "Android:   the game crashes or draws things wrong     Settings → Graphics → Renderer   switches between Vulkan and OpenGL ES."
+     "The game crashes, stays black or draws things wrong     Settings → Graphics → Renderer   (or the in-game menu's Graphics tab): try another graphics API than Auto (Direct3D 11 or Vulkan on Windows, OpenGL ES on Linux)."
     ],
     "readmeTargets": [
      "windows",
@@ -3537,12 +3503,10 @@
      "macos",
      "android"
     ],
-    "issues30d": 11,
-    "bugs30d": 1,
-    "open": 23,
-    "bugTitles": [
-     "Crash when selecting Start Game on AYN Thor"
-    ]
+    "issues30d": 12,
+    "bugs30d": 0,
+    "open": 27,
+    "bugTitles": []
    },
    "assets": [
     "SHA256SUMS.txt",
@@ -3555,8 +3519,8 @@
    "targetsFrom": "assets"
   },
   "ZeldaWWHDRecomp/ZeldaWWHDRecomp": {
-   "stars": 2006,
-   "pushed_at": "2026-12-14T16:47:31Z",
+   "stars": 2050,
+   "pushed_at": "2026-12-20T22:54:07Z",
    "archived": false,
    "release": {
     "tag": "v0.6.2",
@@ -3583,25 +3547,27 @@
      "android",
      "ios"
     ],
-    "issues30d": 20,
-    "bugs30d": 2,
-    "open": 8,
+    "issues30d": 17,
+    "bugs30d": 4,
+    "open": 2,
     "bugTitles": [
-     "Crash when accessing dungeon map",
-     "Crash"
+     "[Android] Touch layout editor top toolbar blocks upper screen area & Import/Export crashes on Android 16",
+     "Android: Controller analog sticks and D-pad stop responding after dismissing the on-screen keyboard in Change Name",
+     "Android: Controller navigation gets stuck on Picture-in-Picture placement in Display settings",
+     "Sometimes the game crashes when changing graphics settings."
     ]
    },
    "assets": [
     "SHA256SUMS.txt",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-android-arm64.apk",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-android-x86_64.apk",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-linux-aarch64.AppImage",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-linux-aarch64.zip",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-linux-x86_64.AppImage",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-linux-x86_64.zip",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-macos-arm64.zip",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-windows-arm64.zip",
-    "WindWakerHD-v0.6.2-devel.0d006ddf-windows-x86_64.zip"
+    "WindWakerHD-v0.6.2-devel.2b075b68-android-arm64.apk",
+    "WindWakerHD-v0.6.2-devel.2b075b68-android-x86_64.apk",
+    "WindWakerHD-v0.6.2-devel.2b075b68-linux-aarch64.AppImage",
+    "WindWakerHD-v0.6.2-devel.2b075b68-linux-aarch64.zip",
+    "WindWakerHD-v0.6.2-devel.2b075b68-linux-x86_64.AppImage",
+    "WindWakerHD-v0.6.2-devel.2b075b68-linux-x86_64.zip",
+    "WindWakerHD-v0.6.2-devel.2b075b68-macos-arm64.zip",
+    "WindWakerHD-v0.6.2-devel.2b075b68-windows-arm64.zip",
+    "WindWakerHD-v0.6.2-devel.2b075b68-windows-x86_64.zip"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
@@ -3640,7 +3606,7 @@
    "targetsFrom": "assets"
   },
   "mchughalex/skate3recomp": {
-   "stars": 1874,
+   "stars": 1890,
    "pushed_at": "2026-12-08T22:02:12Z",
    "archived": false,
    "release": {
@@ -3665,10 +3631,12 @@
      "linux",
      "macos"
     ],
-    "issues30d": 7,
-    "bugs30d": 0,
+    "issues30d": 6,
+    "bugs30d": 1,
     "open": 11,
-    "bugTitles": []
+    "bugTitles": [
+     "PLS ADD A KBM KEYBINDS MENU SO I CAN CHANGE THEM PLS"
+    ]
    },
    "assets": [
     "Skate3Recomp-Linux.zip",
@@ -3678,7 +3646,7 @@
    "targetsFrom": "assets"
   },
   "FluffyQuack/rexglue-SoulCaliburIV": {
-   "stars": 52,
+   "stars": 55,
    "pushed_at": "2026-07-07T15:11:50Z",
    "archived": false,
    "release": {
@@ -3695,9 +3663,9 @@
     "readmeTargets": [
      "linux"
     ],
-    "issues30d": 4,
+    "issues30d": 2,
     "bugs30d": 0,
-    "open": 4,
+    "open": 5,
     "bugTitles": []
    },
    "assets": [
@@ -3708,7 +3676,7 @@
    "targetsFrom": "assets"
   },
   "mstan/supermario64dsrecomp": {
-   "stars": 27,
+   "stars": 28,
    "pushed_at": "2026-12-07T19:11:40Z",
    "archived": false,
    "release": {
@@ -3735,7 +3703,7 @@
    "targetsFrom": "assets"
   },
   "mstan/MetroidPrimeHuntersRecomp": {
-   "stars": 296,
+   "stars": 300,
    "pushed_at": "2026-12-07T19:11:37Z",
    "archived": false,
    "release": {
@@ -3763,7 +3731,7 @@
    "targetsFrom": "assets"
   },
   "CallanCampos/Frigate": {
-   "stars": 10,
+   "stars": 11,
    "pushed_at": "2026-11-04T18:04:56Z",
    "archived": false,
    "release": null,
@@ -3785,7 +3753,7 @@
    "assets": []
   },
   "clockwork-recompdev/clockwork": {
-   "stars": 42,
+   "stars": 45,
    "pushed_at": "2026-12-14T05:58:31Z",
    "archived": false,
    "release": {
@@ -3870,8 +3838,8 @@
    "assets": []
   },
   "mstan/SonicTheHedgehog2Recomp": {
-   "stars": 48,
-   "pushed_at": "2026-12-13T00:20:36Z",
+   "stars": 49,
+   "pushed_at": "2026-12-17T18:30:04Z",
    "archived": false,
    "release": {
     "tag": "v1.2.9",
@@ -3906,7 +3874,7 @@
    ]
   },
   "elliotttate/DKC3Recomp": {
-   "stars": 167,
+   "stars": 169,
    "pushed_at": "2026-09-13T04:22:22Z",
    "archived": false,
    "release": {
@@ -3924,9 +3892,9 @@
      "windows",
      "macos"
     ],
-    "issues30d": 0,
+    "issues30d": 1,
     "bugs30d": 0,
-    "open": 10,
+    "open": 11,
     "bugTitles": []
    },
    "assets": [
@@ -3968,8 +3936,8 @@
    "targetsFrom": "assets"
   },
   "deadinside28/bloodborne_pc": {
-   "stars": 4303,
-   "pushed_at": "2026-10-28T23:56:07Z",
+   "stars": 4331,
+   "pushed_at": "2026-12-15T14:21:26Z",
    "archived": false,
    "release": {
     "tag": "0.7",
@@ -3977,8 +3945,7 @@
     "prerelease": false
    },
    "targets": [
-    "linux",
-    "windows"
+    "linux"
    ],
    "signals": {
     "readme": [
@@ -3992,31 +3959,27 @@
      "linux",
      "macos"
     ],
-    "issues30d": 12,
-    "bugs30d": 1,
-    "open": 34,
-    "bugTitles": [
-     "Mysterious code 23 crash"
-    ]
+    "issues30d": 7,
+    "bugs30d": 0,
+    "open": 32,
+    "bugTitles": []
    },
    "assets": [
-    "Bloodborne-bbport-0.7-linux-x86_64.tar.zst",
-    "Bloodborne-bbport-0.7-windows-x64.zip",
-    "Bloodborne-bbport-0.7-x86_64.AppImage",
-    "SHA256SUMS"
+    "Bloodborne-bbport-x86_64.AppImage"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
+    "windows",
     "macos"
    ]
   },
   "droogie/bbhost": {
-   "stars": 956,
-   "pushed_at": "2026-12-12T11:54:37Z",
+   "stars": 975,
+   "pushed_at": "2026-12-20T18:39:12Z",
    "archived": false,
    "release": {
-    "tag": "v0.2.37",
-    "published_at": "2026-12-12T12:08:06Z",
+    "tag": "v0.2.40",
+    "published_at": "2026-12-20T18:53:02Z",
     "prerelease": false
    },
    "targets": [
@@ -4032,20 +3995,21 @@
      "windows",
      "linux"
     ],
-    "issues30d": 12,
-    "bugs30d": 4,
-    "open": 23,
+    "issues30d": 18,
+    "bugs30d": 6,
+    "open": 25,
     "bugTitles": [
+     "Cathedral Ward - Crash on Loading Save or Continue",
+     "Linux Crashing",
+     "crashes with VK_ERROR_DEVICE_LOST (exit code 3)",
      "[v0.2.35] [Temporary fix was found] Crash right after the loading screen when continuing or respawning after death",
-     "View button on Xbox controller freezes game",
-     "Add as Non-Steam game crash",
-     "Crashing on 6gb vram"
+     "View button on Xbox controller freezes game"
     ]
    },
    "assets": [
     "bbhost",
-    "bbhost-linux-v0.2.37.debug",
-    "bbhost-linux-v0.2.37.tar.gz",
+    "bbhost-linux-v0.2.40.debug",
+    "bbhost-linux-v0.2.40.tar.gz",
     "bbhost-plugin-boss_rush-linux.so",
     "bbhost-plugin-boss_rush-linux.so.sig",
     "bbhost-plugin-boss_rush-windows.dll",
@@ -4067,7 +4031,7 @@
    "targetsFrom": "assets"
   },
   "Awakenchan/LanternEngine": {
-   "stars": 2228,
+   "stars": 2281,
    "pushed_at": "2026-12-07T02:42:58Z",
    "archived": false,
    "release": {
@@ -4105,8 +4069,8 @@
    "targetsFrom": "assets"
   },
   "Yharnam-Hunters/Paleblood": {
-   "stars": 243,
-   "pushed_at": "2026-12-13T08:13:57Z",
+   "stars": 246,
+   "pushed_at": "2026-12-20T22:11:56Z",
    "archived": false,
    "release": null,
    "targets": [],
@@ -4117,15 +4081,15 @@
     "readmeTargets": [
      "linux"
     ],
-    "issues30d": 20,
+    "issues30d": 12,
     "bugs30d": 0,
-    "open": 4,
+    "open": 7,
     "bugTitles": []
    },
    "assets": []
   },
   "supermedo/bloodborne_pc": {
-   "stars": 5966,
+   "stars": 6024,
    "pushed_at": "2026-12-08T11:03:43Z",
    "archived": false,
    "release": {
@@ -4179,15 +4143,16 @@
    "assets": []
   },
   "FelipePrado0/SpartanPort": {
-   "stars": 5166,
-   "pushed_at": "2026-12-01T02:49:06Z",
+   "stars": 5206,
+   "pushed_at": "2026-12-19T22:49:33Z",
    "archived": false,
    "release": {
-    "tag": "windows-v3.2.1",
-    "published_at": "2026-11-16T02:41:14Z",
+    "tag": "windows-v3.3.0",
+    "published_at": "2026-12-15T03:07:43Z",
     "prerelease": false
    },
    "targets": [
+    "linux",
     "windows"
    ],
    "signals": {
@@ -4203,8 +4168,8 @@
      "macos"
     ],
     "issues30d": 46,
-    "bugs30d": 11,
-    "open": 18,
+    "bugs30d": 7,
+    "open": 27,
     "bugTitles": [
      "Crash: SpartanPort closed with code 139",
      "God of War III Remastered (CUSA01623 v1.02): black screen, main/IntroLoaderThread/GpuCommandProcessor spin at ~97% CPU a",
@@ -4214,19 +4179,21 @@
     ]
    },
    "assets": [
+    "release-linux.json",
     "release-windows.json",
     "spartanport-windows.zip",
-    "spartanport-windows.zip.sha256"
+    "spartanport-windows.zip.sha256",
+    "spartanport-x86_64.AppImage",
+    "spartanport-x86_64.AppImage.sha256"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
-    "linux",
     "macos"
    ]
   },
   "HayatoG/tlg_pc": {
-   "stars": 632,
-   "pushed_at": "2026-12-04T04:31:07Z",
+   "stars": 634,
+   "pushed_at": "2026-12-17T23:52:16Z",
    "archived": false,
    "release": {
     "tag": "v2026.11.14-ee3327d",
@@ -4248,10 +4215,11 @@
      "windows",
      "linux"
     ],
-    "issues30d": 7,
-    "bugs30d": 1,
-    "open": 26,
+    "issues30d": 6,
+    "bugs30d": 2,
+    "open": 27,
     "bugTitles": [
+     "Hard crash during cutscene (Trico eats boy)",
      "Problem report: AMD Radeon RX 7900 XTX, game freezes"
     ]
    },
@@ -4263,8 +4231,8 @@
    "targetsFrom": "assets"
   },
   "HayatoG/iss_pc": {
-   "stars": 1347,
-   "pushed_at": "2026-12-12T01:29:03Z",
+   "stars": 1373,
+   "pushed_at": "2026-12-17T23:51:57Z",
    "archived": false,
    "release": {
     "tag": "v2026.12.05-6eeab66",
@@ -4286,15 +4254,15 @@
      "windows",
      "linux"
     ],
-    "issues30d": 32,
-    "bugs30d": 6,
-    "open": 22,
+    "issues30d": 36,
+    "bugs30d": 7,
+    "open": 30,
     "bugTitles": [
+     "Linux/RADV: renderer v1 hangs in first-start shader compilation (~18%), main thread stuck in drm_syncobj wait (Wayland a",
      "Game closes/crashes when beginning shader compilation step",
      "Problem report: Problems when changing the language  in the game",
      "Story progression broken after a freeze at the start of the final mission.",
-     "Freezing",
-     "[Bug] Consistent Null Pointer Dereference crash at guest offset 0x71dea (build 6eeab66)"
+     "Freezing"
     ]
    },
    "assets": [
@@ -4305,12 +4273,12 @@
    "targetsFrom": "assets"
   },
   "Supermedo/uncharted_pc": {
-   "stars": 2468,
-   "pushed_at": "2026-11-28T21:11:53Z",
+   "stars": 2497,
+   "pushed_at": "2026-12-17T22:59:18Z",
    "archived": false,
    "release": {
-    "tag": "v0.3.16",
-    "published_at": "2026-11-28T21:12:08Z",
+    "tag": "v0.3.17",
+    "published_at": "2026-12-17T22:59:19Z",
     "prerelease": false
    },
    "targets": [
@@ -4326,15 +4294,15 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 46,
-    "bugs30d": 26,
+    "issues30d": 45,
+    "bugs30d": 25,
     "open": 41,
     "bugTitles": [
-     "crash uncharted 3",
-     "unchaarted 2 chapter 6 crash",
-     "My uncharted crash in specific chapter",
-     "Uncharted 3 chapter 14 crashes during the boat fight ",
-     "Uncharted 2 – Chapter 23 crash at hidden passage under the tree (Elena helps open the door) – exception 0x20474343, exit"
+     "Uncharted 3 - chapter 6 - The Chateau - Square tower cutscene - game freeze and crash",
+     "Uncharted 3 – crash in Yemen well puzzle (statues blocking path with spears), exception 0x20474343 (v0.3.17)",
+     "Uncharted 3 - On the ground.  As soon as i finish climbing the game keeps crash at the start of the cutscene.",
+     "Uncharted 3 crash",
+     "the three games crashes"
     ]
    },
    "assets": [
@@ -4343,8 +4311,8 @@
    "targetsFrom": "assets"
   },
   "bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port": {
-   "stars": 918,
-   "pushed_at": "2026-11-14T16:44:10Z",
+   "stars": 926,
+   "pushed_at": "2026-12-21T08:46:55Z",
    "archived": false,
    "release": {
     "tag": "v0.8.6",
@@ -4364,15 +4332,15 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 31,
+    "issues30d": 18,
     "bugs30d": 5,
-    "open": 38,
+    "open": 28,
     "bugTitles": [
+     "Uncharted 3 crash Chapter 16 - One Shot at This",
      "Uncharted 3 crashes after meeting Chloe – v0.3.16",
      "Uncharted 3 Crashes on the. A Plane to catch mission",
      "Uncharted 1 crash at chapter 21",
-     "Game Crashed and lost save",
-     "uncharted 3 loading screen stuck on ring spinning and game never loading"
+     "Game Crashed and lost save"
     ]
    },
    "assets": [
@@ -4381,12 +4349,12 @@
    "targetsFrom": "assets"
   },
   "AjncSystem/ShadowOfTheColossus-PC": {
-   "stars": 2204,
-   "pushed_at": "2026-12-09T13:34:35Z",
+   "stars": 2249,
+   "pushed_at": "2026-12-16T12:38:48Z",
    "archived": false,
    "release": {
-    "tag": "v0.80",
-    "published_at": "2026-12-09T13:33:57Z",
+    "tag": "v0.80.2",
+    "published_at": "2026-12-16T12:40:05Z",
     "prerelease": false
    },
    "targets": [
@@ -4403,15 +4371,15 @@
      "windows",
      "linux"
     ],
-    "issues30d": 34,
+    "issues30d": 39,
     "bugs30d": 7,
-    "open": 25,
+    "open": 30,
     "bugTitles": [
+     "game crashes 8 seconds in, code 4294967295",
+     "Crash no SOTC",
      "Crash on ryzen 5 5500h 8 ram with rtx 2050 4gb vram",
      "[Crash] RX 570 4GB still gets Vulkan device lost (0x17) on v0.79.1, with and without SOTC_AMD64_LDS=0",
-     "Game crash",
-     "[Crash] AMD Ryzen 5 pro 5650u /Mini PC Beelink eqr5",
-     "Intel Arc B580: game stalls during shader compilation and crashes in igvk64.dll"
+     "Game crash"
     ]
    },
    "assets": [
@@ -4424,7 +4392,7 @@
    ]
   },
   "GetLostIn/CTR-NitroFueled-PC": {
-   "stars": 787,
+   "stars": 789,
    "pushed_at": "2026-10-19T04:57:14Z",
    "archived": false,
    "release": {
@@ -4447,9 +4415,9 @@
      "linux",
      "macos"
     ],
-    "issues30d": 7,
+    "issues30d": 4,
     "bugs30d": 1,
-    "open": 39,
+    "open": 37,
     "bugTitles": [
      "Game Crashes or Restarts when initiating a new adventure mode file"
     ]
@@ -4464,8 +4432,8 @@
    ]
   },
   "OverkillLabs3/driveclub-recomp": {
-   "stars": 1200,
-   "pushed_at": "2026-12-13T04:09:56Z",
+   "stars": 1224,
+   "pushed_at": "2026-12-19T13:58:53Z",
    "archived": false,
    "release": {
     "tag": "v0.5.0",
@@ -4489,15 +4457,15 @@
      "linux",
      "macos"
     ],
-    "issues30d": 27,
+    "issues30d": 29,
     "bugs30d": 6,
-    "open": 30,
+    "open": 29,
     "bugTitles": [
+     "Crash on startup",
+     "Crash on startup (exit 23): Shadowed buffer arenas are not implemented on Windows (GTX 960M / Maxwell)",
+     "Crashing on M5 Macbook Air after I hit Play",
      "DriveClub Crashes when VRAM is 8GB [9060xt 8GB] !!VRAM LEAK!!",
-     "How to remap the keyboard? I cant drive with WASD default controls, how to change it to classic arrows?",
-     "Language changing not working",
-     "Game briefly shows a black screen and then exits",
-     "Any way to change keyboard controls?"
+     "How to remap the keyboard? I cant drive with WASD default controls, how to change it to classic arrows?"
     ]
    },
    "assets": [
@@ -4529,7 +4497,7 @@
    "assets": []
   },
   "LoreanXavier/pt-pc": {
-   "stars": 2649,
+   "stars": 2665,
    "pushed_at": "2026-12-14T08:23:13Z",
    "archived": false,
    "release": {
@@ -4572,8 +4540,8 @@
    "targetsFrom": "assets"
   },
   "boykopovar/AnyPS5": {
-   "stars": 63927,
-   "pushed_at": "2026-12-14T17:02:22Z",
+   "stars": 63988,
+   "pushed_at": "2026-12-21T07:47:40Z",
    "archived": false,
    "release": {
     "tag": "v0.1.6",
@@ -4590,9 +4558,9 @@
     "readmeTargets": [
      "macos"
     ],
-    "issues30d": 15,
+    "issues30d": 4,
     "bugs30d": 0,
-    "open": 2,
+    "open": 4,
     "bugTitles": []
    },
    "assets": [
@@ -4623,7 +4591,7 @@
    ]
   },
   "sp00nznet/ps3recomp": {
-   "stars": 785,
+   "stars": 796,
    "pushed_at": "2026-12-07T04:18:36Z",
    "archived": false,
    "release": {
@@ -4648,9 +4616,9 @@
      "linux",
      "macos"
     ],
-    "issues30d": 3,
+    "issues30d": 1,
     "bugs30d": 0,
-    "open": 2,
+    "open": 1,
     "bugTitles": []
    },
    "assets": [
@@ -4662,12 +4630,12 @@
    "targetsFrom": "assets"
   },
   "soyjxck/dod3-recomp": {
-   "stars": 419,
-   "pushed_at": "2026-12-14T11:47:38Z",
+   "stars": 424,
+   "pushed_at": "2026-12-20T21:31:07Z",
    "archived": false,
    "release": {
-    "tag": "v0.8.6-alpha",
-    "published_at": "2026-12-13T03:12:50Z",
+    "tag": "v0.8.11-alpha",
+    "published_at": "2026-12-19T16:11:21Z",
     "prerelease": true
    },
    "targets": [
@@ -4691,23 +4659,19 @@
      "android",
      "ps5"
     ],
-    "issues30d": 25,
-    "bugs30d": 3,
-    "open": 16,
-    "bugTitles": [
-     "v0.7.3 crashes on game launch (0xC0000409) when the install path contains Cyrillic / non-ASCII characters",
-     "Game crash after launch, but including the fix, caused by windows 11 protection itself",
-     "Crash when running with Vulkan (AMD)"
-    ]
+    "issues30d": 13,
+    "bugs30d": 0,
+    "open": 6,
+    "bugTitles": []
    },
    "assets": [
-    "dod3-recomp-v0.8.6-alpha-android-arm64.apk",
-    "dod3-recomp-v0.8.6-alpha-linux-x86_64-NoAVX2.tar.gz",
-    "dod3-recomp-v0.8.6-alpha-linux-x86_64.tar.gz",
-    "dod3-recomp-v0.8.6-alpha-macos-arm64.zip",
-    "dod3-recomp-v0.8.6-alpha-ps5.zip",
-    "dod3-recomp-v0.8.6-alpha-win64-NoAVX2.zip",
-    "dod3-recomp-v0.8.6-alpha-win64.zip"
+    "dod3-recomp-v0.8.11-alpha-android-arm64.apk",
+    "dod3-recomp-v0.8.11-alpha-linux-x86_64-NoAVX2.tar.gz",
+    "dod3-recomp-v0.8.11-alpha-linux-x86_64.tar.gz",
+    "dod3-recomp-v0.8.11-alpha-macos-arm64.zip",
+    "dod3-recomp-v0.8.11-alpha-ps5.zip",
+    "dod3-recomp-v0.8.11-alpha-win64-NoAVX2.zip",
+    "dod3-recomp-v0.8.11-alpha-win64.zip"
    ],
    "targetsFrom": "assets"
   },
@@ -4765,10 +4729,12 @@
      "linux",
      "macos"
     ],
-    "issues30d": 0,
-    "bugs30d": 0,
-    "open": 3,
-    "bugTitles": []
+    "issues30d": 1,
+    "bugs30d": 1,
+    "open": 4,
+    "bugTitles": [
+     "Windows Vulkan v1.01 test report — Logic Stone Equip freeze"
+    ]
    },
    "assets": []
   },
@@ -4792,7 +4758,7 @@
      "linux",
      "ps5"
     ],
-    "issues30d": 1,
+    "issues30d": 0,
     "bugs30d": 0,
     "open": 3,
     "bugTitles": []
@@ -4806,7 +4772,7 @@
    ]
   },
   "elripalda/SvR2008-Recomp-PS5": {
-   "stars": 2,
+   "stars": 3,
    "pushed_at": "2026-10-25T22:02:08Z",
    "archived": false,
    "release": {
@@ -4839,7 +4805,7 @@
    "targetsFrom": "readme"
   },
   "nefariousjosiah/WWE-SVR2008-RECOMP": {
-   "stars": 46,
+   "stars": 47,
    "pushed_at": "2026-12-05T20:51:23Z",
    "archived": false,
    "release": {
@@ -4876,12 +4842,12 @@
    "targetsFrom": "readme"
   },
   "OpenSmash-Ultimate/OpenSmash-Ultimate": {
-   "stars": 423,
-   "pushed_at": "2026-12-14T15:22:52Z",
+   "stars": 579,
+   "pushed_at": "2026-12-18T10:25:51Z",
    "archived": false,
    "release": {
-    "tag": "v0.6.0",
-    "published_at": "2026-12-14T15:11:13Z",
+    "tag": "v0.6.3",
+    "published_at": "2026-12-18T10:30:44Z",
     "prerelease": false
    },
    "targets": [
@@ -4901,15 +4867,15 @@
      "macos",
      "switch"
     ],
-    "issues30d": 26,
-    "bugs30d": 8,
-    "open": 25,
+    "issues30d": 36,
+    "bugs30d": 15,
+    "open": 33,
     "bugTitles": [
-     "If a character jumps off-screen, the game crashes.",
-     "Whenever I get a stock on someone offline, my game crashes",
-     "I can't open SSBU Arena. Game crashes in a freezed loading screen.",
-     "Game suddenly crashed after Dharkon was defeated in Adventure mode",
-     "tag team match texture bug in Direct3D 11 and Vulkan crash"
+     "Intel Iris Xe (ADL-P): GPU hang ~1-2 min into play on the DXVK path - fenced program switches fix it (Mesa ANV)",
+     "game keeps crashing when i do vanilla or modded play",
+     "Linux: the 0.6.0 first-load crash: a savestate load writes glibc's thread-locals back under a sleeping thread",
+     "Stuck at the waiting room",
+     "Online crashing randomly"
     ]
    },
    "assets": [
@@ -4920,7 +4886,7 @@
     "opensmash-release.json",
     "opensmash-runtime-windows-avx2.zip",
     "opensmash-runtime-windows-x86-64-v2.zip",
-    "OpenSmash-v0.6.0-Windows-x64.zip",
+    "OpenSmash-v0.6.3-Windows-x64.zip",
     "OpenSmash.exe",
     "OpenSmash.exe.sha256",
     "SHA256SUMS"
@@ -4928,7 +4894,7 @@
    "targetsFrom": "assets"
   },
   "OpenSmash-Ultimate/WindowSmash": {
-   "stars": 477,
+   "stars": 480,
    "pushed_at": "2026-11-17T14:30:03Z",
    "archived": false,
    "release": {
@@ -4963,7 +4929,7 @@
    "targetsFrom": "readme"
   },
   "Nycolazs/EoWRecomp": {
-   "stars": 204,
+   "stars": 211,
    "pushed_at": "2026-10-21T10:01:17Z",
    "archived": false,
    "release": {
@@ -4988,12 +4954,11 @@
      "macos",
      "android"
     ],
-    "issues30d": 5,
-    "bugs30d": 2,
+    "issues30d": 2,
+    "bugs30d": 1,
     "open": 10,
     "bugTitles": [
-     "Mac port black screen",
-     "Crash on linux"
+     "Mac port black screen"
     ]
    },
    "assets": [
@@ -5065,7 +5030,7 @@
    "assets": []
   },
   "MonsterDruide1/OdysseyDecomp": {
-   "stars": 524,
+   "stars": 525,
    "pushed_at": "2026-12-11T11:49:29Z",
    "archived": false,
    "release": null,
@@ -5084,7 +5049,7 @@
    "assets": []
   },
   "K0NL/B2recomp": {
-   "stars": 675,
+   "stars": 681,
    "pushed_at": "2026-12-12T19:44:44Z",
    "archived": false,
    "release": {
@@ -5107,10 +5072,12 @@
      "windows",
      "linux"
     ],
-    "issues30d": 13,
-    "bugs30d": 0,
-    "open": 25,
-    "bugTitles": []
+    "issues30d": 15,
+    "bugs30d": 1,
+    "open": 23,
+    "bugTitles": [
+     "Game crashing"
+    ]
    },
    "assets": [
     "B2recomp-builder-0987da0.zip"
@@ -5118,7 +5085,7 @@
    "targetsFrom": "readme"
   },
   "c22dev/mush8": {
-   "stars": 748,
+   "stars": 750,
    "pushed_at": "2026-11-17T10:52:12Z",
    "archived": false,
    "release": null,
@@ -5131,7 +5098,7 @@
      "macos",
      "ios"
     ],
-    "issues30d": 2,
+    "issues30d": 0,
     "bugs30d": 0,
     "open": 3,
     "bugTitles": []
@@ -5139,12 +5106,12 @@
    "assets": []
   },
   "smm2recomp/smm2recomp": {
-   "stars": 340,
-   "pushed_at": "2026-12-10T22:30:41Z",
+   "stars": 346,
+   "pushed_at": "2026-12-21T08:54:16Z",
    "archived": false,
    "release": {
-    "tag": "v0.7.22",
-    "published_at": "2026-12-10T23:06:22Z",
+    "tag": "v0.8.1",
+    "published_at": "2026-12-20T01:04:14Z",
     "prerelease": false
    },
    "targets": [
@@ -5166,14 +5133,15 @@
      "android",
      "ios"
     ],
-    "issues30d": 37,
-    "bugs30d": 4,
-    "open": 15,
+    "issues30d": 34,
+    "bugs30d": 6,
+    "open": 20,
     "bugTitles": [
+     "Crash: closed with code 134 after 87 s",
+     "Crash when attempting to create new Mii",
      "Crash: closed with code -1073740791: parou sozinho depois de um erro grave after 2139 s",
      "Game keeps crashing on AMDRX560 RADV",
-     "game crashes",
-     "Crash: SIGSEGV at 0x7320000000 in upload_texture (hash_full reads past GUEST_HI)"
+     "game crashes"
     ]
    },
    "assets": [
@@ -5213,15 +5181,15 @@
      "windows",
      "linux"
     ],
-    "issues30d": 33,
-    "bugs30d": 10,
+    "issues30d": 21,
+    "bugs30d": 9,
     "open": 8,
     "bugTitles": [
+     "Game closed: in the fight against torment the game crashed",
      "Game got stuck: After unlocking a skill in the \"Watch Skills\" section, the game becomes irrespon",
      "Controls: When use Xbox Controller he does not change with option NINTENDO Icons he keep N",
      "Game closed: black screen, have sound, and error",
-     "Game closed: Game crashed twice in the same spot",
-     "Game got stuck: 特工无法游玩"
+     "Game closed: Game crashed twice in the same spot"
     ]
    },
    "assets": [
@@ -5266,7 +5234,7 @@
    "assets": []
   },
   "coccofresco/TriAevum": {
-   "stars": 795,
+   "stars": 798,
    "pushed_at": "2026-11-12T20:56:17Z",
    "archived": false,
    "release": {
@@ -5289,8 +5257,8 @@
      "windows",
      "linux"
     ],
-    "issues30d": 42,
-    "bugs30d": 13,
+    "issues30d": 36,
+    "bugs30d": 10,
     "open": 41,
     "bugTitles": [
      "Majora's Mask crashes enabling borderless window",
@@ -5309,8 +5277,8 @@
    "targetsFrom": "assets"
   },
   "TeamGDB/Yakumo": {
-   "stars": 656,
-   "pushed_at": "2026-12-10T18:35:04Z",
+   "stars": 663,
+   "pushed_at": "2026-12-20T02:21:55Z",
    "archived": false,
    "release": {
     "tag": "v0.7.5",
@@ -5332,10 +5300,12 @@
      "linux",
      "macos"
     ],
-    "issues30d": 8,
-    "bugs30d": 1,
+    "issues30d": 10,
+    "bugs30d": 3,
     "open": 24,
     "bugTitles": [
+     "Black screen and vkCreateGraphicsPipelines: VK_ERROR_UNKNOWN on PowerVR BXM-8-256 (Moto G56 5G)",
+     "Stuck on CMD wont launch (PC native)",
      "Crash after creating character and trying to load the village after opening cutscene"
     ]
    },
@@ -5357,7 +5327,7 @@
    "targetsFrom": "assets"
   },
   "sp00nznet/flow": {
-   "stars": 21,
+   "stars": 22,
    "pushed_at": "2026-10-25T19:57:18Z",
    "archived": false,
    "release": null,
@@ -5380,12 +5350,12 @@
    "assets": []
   },
   "saulob/dragons-crown-pro-pc": {
-   "stars": 687,
-   "pushed_at": "2026-12-12T21:24:14Z",
+   "stars": 702,
+   "pushed_at": "2026-12-20T23:52:12Z",
    "archived": false,
    "release": {
-    "tag": "v2.0.0",
-    "published_at": "2026-12-12T21:07:51Z",
+    "tag": "v2.2.0",
+    "published_at": "2026-12-20T23:52:20Z",
     "prerelease": false
    },
    "targets": [
@@ -5405,29 +5375,28 @@
      "linux",
      "android"
     ],
-    "issues30d": 31,
-    "bugs30d": 4,
-    "open": 30,
+    "issues30d": 23,
+    "bugs30d": 3,
+    "open": 31,
     "bugTitles": [
      "Android v2.0.0 — black screen after Play on Retroid Pocket 6 (Android 13, Adreno 740)",
      "Won't launch on Win10",
-     "Crash: closed with code -805306369: it stopped responding and Windows closed it after 3224 s",
-     "Game crashed when tabbing back in"
+     "Crash: closed with code -805306369: it stopped responding and Windows closed it after 3224 s"
     ]
    },
    "assets": [
-    "DragonsCrownProPC-v2.0.0-android-arm64.apk",
-    "DragonsCrownProPC-v2.0.0-android-arm64.apk.sha256",
-    "DragonsCrownProPC-v2.0.0-windows-x64.zip",
-    "DragonsCrownProPC-v2.0.0-windows-x64.zip.sha256",
-    "DragonsCrownProPC-v2.0.0-x86_64.AppImage",
-    "DragonsCrownProPC-v2.0.0-x86_64.AppImage.sha256"
+    "DragonsCrownProPC-v2.2.0-android-arm64.apk",
+    "DragonsCrownProPC-v2.2.0-android-arm64.apk.sha256",
+    "DragonsCrownProPC-v2.2.0-windows-x64.zip",
+    "DragonsCrownProPC-v2.2.0-windows-x64.zip.sha256",
+    "DragonsCrownProPC-v2.2.0-x86_64.AppImage",
+    "DragonsCrownProPC-v2.2.0-x86_64.AppImage.sha256"
    ],
    "targetsFrom": "assets"
   },
   "bc160201983/medievil_2019_pc_port": {
-   "stars": 324,
-   "pushed_at": "2026-11-10T13:03:34Z",
+   "stars": 326,
+   "pushed_at": "2026-12-21T06:16:12Z",
    "archived": false,
    "release": {
     "tag": "v1.4.0",
@@ -5464,7 +5433,7 @@
    ]
   },
   "HayatoG/gr2_pc": {
-   "stars": 199,
+   "stars": 198,
    "pushed_at": "2026-10-24T03:01:09Z",
    "archived": false,
    "release": {
@@ -5487,12 +5456,11 @@
      "windows",
      "linux"
     ],
-    "issues30d": 3,
-    "bugs30d": 2,
+    "issues30d": 2,
+    "bugs30d": 1,
     "open": 27,
     "bugTitles": [
-     "Problem report: Game freeze on Forbidden lands",
-     "Freeze right after completing the first Trial — 100% reproducible (auto FREEZE report, RTX 4090)"
+     "Problem report: Game freeze on Forbidden lands"
     ]
    },
    "assets": [
@@ -5502,16 +5470,18 @@
    "targetsFrom": "assets"
   },
   "hachi23/unicorn_overlord_pc": {
-   "stars": 331,
-   "pushed_at": "2026-12-13T15:28:42Z",
+   "stars": 343,
+   "pushed_at": "2026-12-15T21:29:54Z",
    "archived": false,
    "release": {
-    "tag": "v1.7.0",
-    "published_at": "2026-12-10T12:16:45Z",
+    "tag": "v1.8.0",
+    "published_at": "2026-12-15T21:29:31Z",
     "prerelease": false
    },
    "targets": [
-    "android"
+    "android",
+    "windows",
+    "linux"
    ],
    "signals": {
     "readme": [
@@ -5524,27 +5494,33 @@
      "windows",
      "linux"
     ],
-    "issues30d": 17,
-    "bugs30d": 3,
+    "issues30d": 14,
+    "bugs30d": 4,
     "open": 12,
     "bugTitles": [
+     "Crash: closed with code 1 after 237 s",
      "Request: Option to prevent music change during fast forward",
      "Game Crash mid-stage on encountering enemy",
      "Crash: closed with code 1 after 90 s"
     ]
    },
    "assets": [
-    "SHA256SUMS.txt",
-    "UnicornOverlord-arm64-adreno.apk"
+    "ANDROID_EXPERIMENTAL.md",
+    "ANDROID_MODDING_GUIDE.md",
+    "ANDROID_SHA256SUMS",
+    "SHA256SUMS",
+    "unicorn-linux-symbols-55dc923216d4.tar.gz",
+    "Unicorn-Overlord-PC-windows.zip",
+    "Unicorn-Overlord-x86_64.AppImage",
+    "unicorn-shadps4-source-07663d76df9b.tar.gz",
+    "unicorn-source-55dc923216d4.tar.gz",
+    "unicorn-windows-symbols-55dc923216d4.tar.gz",
+    "UnicornOverlord-Experimental-pre29-arm64-Adreno.apk"
    ],
-   "targetsFrom": "assets",
-   "targetsReadmeOnly": [
-    "windows",
-    "linux"
-   ]
+   "targetsFrom": "assets"
   },
   "iHaiDeeZ/SSBU": {
-   "stars": 51,
+   "stars": 53,
    "pushed_at": "2026-10-29T13:45:03Z",
    "archived": false,
    "release": null,
@@ -5567,7 +5543,7 @@
    "assets": []
   },
   "iHaiDeeZ/SMW": {
-   "stars": 118,
+   "stars": 122,
    "pushed_at": "2026-10-19T15:11:36Z",
    "archived": false,
    "release": {
@@ -5602,7 +5578,7 @@
    "targetsFrom": "readme"
   },
   "eandis/SDOJ-Recomp": {
-   "stars": 200,
+   "stars": 201,
    "pushed_at": "2026-10-31T16:52:46Z",
    "archived": false,
    "release": {
@@ -5636,12 +5612,12 @@
    "targetsFrom": "assets"
   },
   "nathanialf/ico-pc": {
-   "stars": 645,
-   "pushed_at": "2026-12-14T17:02:55Z",
+   "stars": 653,
+   "pushed_at": "2026-12-21T06:35:56Z",
    "archived": false,
    "release": {
-    "tag": "v0.12.4",
-    "published_at": "2026-12-12T20:04:15Z",
+    "tag": "v0.12.6",
+    "published_at": "2026-12-19T07:49:18Z",
     "prerelease": false
    },
    "targets": [
@@ -5662,36 +5638,37 @@
      "android",
      "ios"
     ],
-    "issues30d": 29,
-    "bugs30d": 2,
-    "open": 3,
+    "issues30d": 35,
+    "bugs30d": 3,
+    "open": 10,
     "bugTitles": [
-     "[Request] the option to maintain a zoom value of 1 even while the shots change.",
-     "Crashes on start"
+     "Crash: closed with code -2147483647 after 24 s",
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 599 s",
+     "[Request] the option to maintain a zoom value of 1 even while the shots change."
     ]
    },
    "assets": [
-    "ico-pc-v0.12.4-android.apk",
-    "ico-pc-v0.12.4-ios-unsigned.ipa",
-    "ico-pc-v0.12.4-linux-aarch64.AppImage",
-    "ico-pc-v0.12.4-linux-aarch64.AppImage.sha256",
-    "ico-pc-v0.12.4-linux-arm64-portable.tar.gz",
-    "ico-pc-v0.12.4-linux-arm64-portable.tar.gz.sha256",
-    "ico-pc-v0.12.4-linux-arm64.tar.gz",
-    "ico-pc-v0.12.4-linux-arm64.tar.gz.sha256",
-    "ico-pc-v0.12.4-linux-portable.tar.gz",
-    "ico-pc-v0.12.4-linux-x86_64.AppImage",
-    "ico-pc-v0.12.4-linux-x86_64.AppImage.sha256",
-    "ico-pc-v0.12.4-linux.tar.gz",
-    "ico-pc-v0.12.4-macos-arm64.dmg",
-    "ico-pc-v0.12.4-macos-arm64.zip",
-    "ico-pc-v0.12.4-win-portable.zip",
-    "ico-pc-v0.12.4-win.zip"
+    "ico-pc-v0.12.6-android.apk",
+    "ico-pc-v0.12.6-ios-unsigned.ipa",
+    "ico-pc-v0.12.6-linux-aarch64.AppImage",
+    "ico-pc-v0.12.6-linux-aarch64.AppImage.sha256",
+    "ico-pc-v0.12.6-linux-arm64-portable.tar.gz",
+    "ico-pc-v0.12.6-linux-arm64-portable.tar.gz.sha256",
+    "ico-pc-v0.12.6-linux-arm64.tar.gz",
+    "ico-pc-v0.12.6-linux-arm64.tar.gz.sha256",
+    "ico-pc-v0.12.6-linux-portable.tar.gz",
+    "ico-pc-v0.12.6-linux-x86_64.AppImage",
+    "ico-pc-v0.12.6-linux-x86_64.AppImage.sha256",
+    "ico-pc-v0.12.6-linux.tar.gz",
+    "ico-pc-v0.12.6-macos-arm64.dmg",
+    "ico-pc-v0.12.6-macos-arm64.zip",
+    "ico-pc-v0.12.6-win-portable.zip",
+    "ico-pc-v0.12.6-win.zip"
    ],
    "targetsFrom": "assets"
   },
   "TekRantGaming/king-kong-recompiled": {
-   "stars": 320,
+   "stars": 328,
    "pushed_at": "2026-12-01T05:54:02Z",
    "archived": false,
    "release": {
@@ -5715,9 +5692,11 @@
      "linux"
     ],
     "issues30d": 7,
-    "bugs30d": 0,
+    "bugs30d": 1,
     "open": 11,
-    "bugTitles": []
+    "bugTitles": [
+     "Chapter 12 Softlock"
+    ]
    },
    "assets": [
     "KingKong-linux-x86_64.AppImage",
@@ -5727,7 +5706,7 @@
    "targetsFrom": "assets"
   },
   "raulzrrs/letsgo-recomp": {
-   "stars": 351,
+   "stars": 352,
    "pushed_at": "2026-11-21T21:02:31Z",
    "archived": false,
    "release": {
@@ -5748,14 +5727,14 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 18,
+    "issues30d": 13,
     "bugs30d": 4,
     "open": 34,
     "bugTitles": [
+     "Korean text shows as \"?\": the Korean shared font (type 4) gets a substitute without Hangul",
      "i dont know why but dawnload just stuck in 62% please fix that",
      "Crash: closed with code -1073741511: uma DLL de que ele precisa é antiga demais after 0 s",
-     "Crash on First Frame with Intel UHD Graphics Gen11 (Jasper Lake) – Recomp 0.7.8",
-     "Crash: closed with code 3 after 9 s"
+     "Crash on First Frame with Intel UHD Graphics Gen11 (Jasper Lake) – Recomp 0.7.8"
     ]
    },
    "assets": [
@@ -5784,9 +5763,11 @@
      "windows"
     ],
     "issues30d": 3,
-    "bugs30d": 0,
-    "open": 8,
-    "bugTitles": []
+    "bugs30d": 1,
+    "open": 9,
+    "bugTitles": [
+     "the game crash in chapter 8"
+    ]
    },
    "assets": [
     "theorder1886-windows.zip",
@@ -5795,12 +5776,12 @@
    "targetsFrom": "assets"
   },
   "Dittobyte/Recompia": {
-   "stars": 1304,
-   "pushed_at": "2026-12-14T17:11:08Z",
+   "stars": 1345,
+   "pushed_at": "2026-12-21T05:40:07Z",
    "archived": false,
    "release": {
-    "tag": "v0.25.4",
-    "published_at": "2026-12-12T20:55:00Z",
+    "tag": "v0.25.10",
+    "published_at": "2026-12-21T04:37:53Z",
     "prerelease": false
    },
    "targets": [
@@ -5810,44 +5791,37 @@
     "windows"
    ],
    "signals": {
-    "readme": [
-     "Interact everywhere (experimental, off by default).",
-     "On an Intel 13th or 14th generation desktop CPU, update the BIOS before you set up: without Intel's fix these CPUs can crash under long full load.",
-     "A crash also writes  pkp crash.txt ,  pkp freeze.txt  or  pkp fatal.txt ."
-    ],
+    "readme": [],
     "readmeTargets": [
      "windows",
      "linux",
      "android"
     ],
-    "issues30d": 36,
-    "bugs30d": 7,
-    "open": 27,
+    "issues30d": 6,
+    "bugs30d": 2,
+    "open": 6,
     "bugTitles": [
-     "Game 3.0.0 at 2160p: the render-target pool is about 550 MiB short, and the game's loader hangs when it fills",
-     "Infinite Ditto loading-screen loop / black screen when returning to the first town from Sky Island (Pokopia 3.0 + Recomp",
-     "Finding a habitat clue on the floor freezes the game once Ditto pulls out the pokedex",
-     "Android: game exits by itself about 2 s after start on 3.0.0 (no crash), OnePlus 15",
-     "Game crashes randomly after a couple of minutes despite running smoothly"
+     "Cloud Islands crash on macOS (Apple silicon): the runtime's code patch of DispatchFiberContext is refused",
+     "Black screen after 3.0"
     ]
    },
    "assets": [
-    "Recompia-0.25.4-android-arm64.apk",
-    "Recompia-0.25.4-linux-aarch64.tar.gz",
-    "Recompia-0.25.4-linux-x86_64.tar.gz",
-    "Recompia-0.25.4-macos-aarch64.zip",
-    "Recompia-0.25.4-windows-x64.zip",
+    "Recompia-0.25.10-android-arm64.apk",
+    "Recompia-0.25.10-linux-aarch64.tar.gz",
+    "Recompia-0.25.10-linux-x86_64.tar.gz",
+    "Recompia-0.25.10-macos-aarch64.zip",
+    "Recompia-0.25.10-windows-x64.zip",
     "SHA256SUMS.txt"
    ],
    "targetsFrom": "assets"
   },
   "Lucas-blip-png/dkb-pc-recomp": {
-   "stars": 1745,
-   "pushed_at": "2026-12-14T01:57:25Z",
+   "stars": 1797,
+   "pushed_at": "2026-12-21T05:44:39Z",
    "archived": false,
    "release": {
-    "tag": "v0.7.0",
-    "published_at": "2026-12-12T11:03:32Z",
+    "tag": "v0.7.1",
+    "published_at": "2026-12-17T15:27:34Z",
     "prerelease": false
    },
    "targets": [
@@ -5867,34 +5841,34 @@
      "linux",
      "macos"
     ],
-    "issues30d": 20,
+    "issues30d": 18,
     "bugs30d": 5,
-    "open": 16,
+    "open": 15,
     "bugTitles": [
-     "Crash: closed with code 1 after 0 s",
-     "Performance and crash",
-     "Crash: closed with code 1 after 0 s",
-     "Crash: closed with code 71 after 62 s",
-     "Severe stuttering, multi-second freezes and unusually slow file reads"
+     "WEIRD IMAGE DUPLICATION OF CHARACTERS WHEN CHANGING CLOTHES",
+     "crash after 3 MIN GAMEPLAY",
+     "Crash: closed with code 71 after 157 s",
+     "crash gpu rx 580",
+     "Crash: closed with code 1 after 0 s"
     ]
    },
    "assets": [
     "DKB-Launcher.exe",
     "dkb-release.txt",
-    "DKB-Setup-0.7.0+aa4b9bc4-linux-x86_64.tar.gz",
-    "DKB-Setup-0.7.0+aa4b9bc4-macos-arm64.zip",
-    "DKB-Setup-0.7.0+aa4b9bc4-windows.zip",
-    "DKB-Setup-0.7.0+aa4b9bc4-x86_64.AppImage"
+    "DKB-Setup-0.7.1+9b315787-linux-x86_64.tar.gz",
+    "DKB-Setup-0.7.1+9b315787-macos-arm64.zip",
+    "DKB-Setup-0.7.1+9b315787-windows.zip",
+    "DKB-Setup-0.7.1+9b315787-x86_64.AppImage"
    ],
    "targetsFrom": "assets"
   },
   "valentderah/totk-pc-recomp": {
-   "stars": 9130,
-   "pushed_at": "2026-12-14T17:28:14Z",
+   "stars": 9331,
+   "pushed_at": "2026-12-20T17:52:42Z",
    "archived": false,
    "release": {
-    "tag": "v0.5.2",
-    "published_at": "2026-12-05T10:38:32Z",
+    "tag": "v0.5.3",
+    "published_at": "2026-12-14T19:56:12Z",
     "prerelease": false
    },
    "targets": [
@@ -5910,31 +5884,31 @@
      "windows",
      "linux"
     ],
-    "issues30d": 17,
-    "bugs30d": 3,
-    "open": 15,
+    "issues30d": 23,
+    "bugs30d": 2,
+    "open": 17,
     "bugTitles": [
-     "Crash: closed with code 71 after 2 s",
-     "access violation at totk+0x27eb29d when entering gerudo coliseum region with randomizer",
-     "Crash: closed with code 71 after 1514 s"
+     "[Bug / Vulkan] Crash after ~10–15 mins on Intel UHD Graphics 620 (101.2145): vk: upload submit failed (-4) / device lost",
+     "Crash: closed with code 71 after 13 s"
     ]
    },
    "assets": [
-    "TotK-Setup-0.5.3-rc4-windows.zip",
-    "TotK-Setup-0.5.3-rc4-x86_64-pgo.AppImage"
+    "TotK-Setup-0.5.4-rc1-windows.zip",
+    "TotK-Setup-0.5.4-rc1-x86_64-pgo.AppImage"
    ],
    "targetsFrom": "assets"
   },
   "Revivedx/SavageWindRecomp": {
-   "stars": 5953,
-   "pushed_at": "2026-12-14T16:27:20Z",
+   "stars": 6137,
+   "pushed_at": "2026-12-21T01:36:47Z",
    "archived": false,
    "release": {
-    "tag": "nightly",
-    "published_at": "2026-12-14T16:27:21Z",
+    "tag": "v0.7.2-beta.1",
+    "published_at": "2026-12-21T01:31:21Z",
     "prerelease": true
    },
    "targets": [
+    "macos",
     "windows",
     "linux"
    ],
@@ -5950,37 +5924,36 @@
      "linux",
      "macos"
     ],
-    "issues30d": 30,
-    "bugs30d": 6,
-    "open": 18,
+    "issues30d": 19,
+    "bugs30d": 7,
+    "open": 15,
     "bugTitles": [
-     "The benchmark gets stuck because of unintentional character dialog, among other things",
-     "crashed after fast travel cutscene",
-     "Crash: Savage Wind Recomp closed with code -1073740791: it stopped itself after a seri…",
-     "Crash: closed with code -1073740791: it stopped itself after a serious error after 3574 s",
-     "The game crashes once i uninstall the mod of Linkle Skin and only run when is activated"
+     "Crash during gameplay – Access Violation (c0000005)",
+     "Crash: closed with code -1073740791: it stopped itself after a serious error after 1702 s",
+     "Crash/hang on exit in libnvidia-ngx (vk_dlss_shutdown) - Linux 0.7.1-beta.1, RTX 4060",
+     "Crash on launch | c0000005 error 298 even with sparse_heap = off",
+     "Crash: closed with code -1073740791: it stopped itself after a serious error after 1398 s"
     ]
    },
    "assets": [
-    "SavageWind-0.7.1-beta.1-nightly.202612141616-windows.zip",
-    "SavageWind-0.7.1-beta.1-nightly.202612141616-windows.zip.sig",
-    "Savage_Wind-0.7.1-beta.1-nightly.202612141616-aarch64.AppImage",
-    "Savage_Wind-0.7.1-beta.1-nightly.202612141616-aarch64.AppImage.sig",
-    "Savage_Wind-0.7.1-beta.1-nightly.202612141616-x86_64.AppImage",
-    "Savage_Wind-0.7.1-beta.1-nightly.202612141616-x86_64.AppImage.sig"
+    "Savage.Wind-0.7.2-beta.1-macOS.dmg",
+    "Savage.Wind-0.7.2-beta.1-macOS.dmg.sha256",
+    "SavageWind-0.7.2-beta.1-windows.zip",
+    "SavageWind-0.7.2-beta.1-windows.zip.sig",
+    "Savage_Wind-0.7.2-beta.1-aarch64.AppImage",
+    "Savage_Wind-0.7.2-beta.1-aarch64.AppImage.sig",
+    "Savage_Wind-0.7.2-beta.1-x86_64.AppImage",
+    "Savage_Wind-0.7.2-beta.1-x86_64.AppImage.sig"
    ],
-   "targetsFrom": "assets",
-   "targetsReadmeOnly": [
-    "macos"
-   ]
+   "targetsFrom": "assets"
   },
   "adriadam10/mkw-recomp": {
-   "stars": 2210,
-   "pushed_at": "2026-12-14T16:55:38Z",
+   "stars": 2275,
+   "pushed_at": "2026-12-21T08:20:25Z",
    "archived": false,
    "release": {
-    "tag": "v0.1.25",
-    "published_at": "2026-12-10T09:38:39Z",
+    "tag": "v0.1.26",
+    "published_at": "2026-12-15T15:32:13Z",
     "prerelease": false
    },
    "targets": [
@@ -5996,23 +5969,23 @@
      "linux",
      "switch"
     ],
-    "issues30d": 32,
-    "bugs30d": 8,
-    "open": 25,
+    "issues30d": 31,
+    "bugs30d": 13,
+    "open": 22,
     "bugTitles": [
-     "Crash: closed with code 71 after 121 s",
-     "Crash: closed with code 71 after 84 s",
-     "Game Crashing on Newest Version",
-     "Game crashing",
-     "crash when going to lan play, online play kicks back to main screen"
+     "Game crash on Sky High Sundae",
+     "changed to intel integrated gpu and then black to my nvidia rtx 4050 laptop",
+     "Crashes before entering mkw 1.9.0",
+     "Crash on map load with vk: upload submit failed (-4) on intel Arc",
+     "Crash: 0xc0000374 heap corruption in ntdll during free roam (v0.1.26, Intel Arc 140V)"
     ]
    },
    "assets": [
-    "mkw-recomp-0.1.25-aarch64.AppImage",
-    "mkw-recomp-0.1.25-windows-x64-noavx2.zip",
-    "mkw-recomp-0.1.25-windows-x64.zip",
-    "mkw-recomp-0.1.25-x86_64-noavx2.AppImage",
-    "mkw-recomp-0.1.25-x86_64.AppImage"
+    "mkw-recomp-0.1.26-aarch64.AppImage",
+    "mkw-recomp-0.1.26-windows-x64-noavx2.zip",
+    "mkw-recomp-0.1.26-windows-x64.zip",
+    "mkw-recomp-0.1.26-x86_64-noavx2.AppImage",
+    "mkw-recomp-0.1.26-x86_64.AppImage"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
@@ -6020,7 +5993,7 @@
    ]
   },
   "tangerineturtle1/NX2navi": {
-   "stars": 4342,
+   "stars": 4331,
    "pushed_at": "2026-11-16T02:02:29Z",
    "archived": false,
    "release": {
@@ -6041,15 +6014,12 @@
      "windows",
      "linux"
     ],
-    "issues30d": 43,
-    "bugs30d": 9,
-    "open": 41,
+    "issues30d": 11,
+    "bugs30d": 2,
+    "open": 40,
     "bugTitles": [
      "[v1.0.0] Hyrule Survivors CRASH at startup (GeneralFormatAsync_)",
-     "It crashes constantly while I’m playing.",
-     "Random Crashes when entering town or dungeon (other issue: controller icon not showing properly)",
-     "Severe FPS drop near water, then crash at the Hyrule Castle moat",
-     "Black screen after opening cutscene"
+     "It crashes constantly while I’m playing."
     ]
    },
    "assets": [
@@ -6059,7 +6029,7 @@
    "targetsFrom": "readme"
   },
   "kuraeow/ultratears": {
-   "stars": 1003,
+   "stars": 1004,
    "pushed_at": "2026-11-23T21:45:13Z",
    "archived": false,
    "release": {
@@ -6077,12 +6047,11 @@
      "windows",
      "linux"
     ],
-    "issues30d": 18,
-    "bugs30d": 2,
-    "open": 27,
+    "issues30d": 10,
+    "bugs30d": 1,
+    "open": 26,
     "bugTitles": [
-     "Game keeps crashing when loading",
-     "Random crash at start playing on linux appimage"
+     "Game keeps crashing when loading"
     ]
    },
    "assets": [
@@ -6092,12 +6061,12 @@
    "targetsFrom": "assets"
   },
   "morerokk/MHGURecomp": {
-   "stars": 927,
-   "pushed_at": "2026-12-14T17:18:40Z",
+   "stars": 975,
+   "pushed_at": "2026-12-20T19:58:05Z",
    "archived": false,
    "release": {
-    "tag": "0.22.2",
-    "published_at": "2026-12-11T17:41:22Z",
+    "tag": "0.23.2",
+    "published_at": "2026-12-19T12:35:33Z",
     "prerelease": false
    },
    "targets": [
@@ -6118,21 +6087,21 @@
      "macos",
      "android"
     ],
-    "issues30d": 43,
-    "bugs30d": 7,
-    "open": 18,
+    "issues30d": 42,
+    "bugs30d": 6,
+    "open": 21,
     "bugTitles": [
+     "Crash after 0.23.2 steam deck",
+     "Black screen on some maps, then crash (exit code 20) – MHGU Recomp 0.22.2",
      "[Bug Report] Friend settings changes are not detected as unsaved",
      "[Crash Report] Game crashes when sending a hunter through the Hunters for Hire system",
-     "[Crash / Feature Request] FATAL: nvn: out of command memory during heavy scenes",
-     "[CRASH/BUG] The game crashes because error",
-     "Changing the Confirm button causes the village Item Box to be impossible to exit normally-修改确认键导致村庄道具箱无法正常退出"
+     "[Crash / Feature Request] FATAL: nvn: out of command memory during heavy scenes"
     ]
    },
    "assets": [
-    "Android-MHGURecomp.0.22.3.apk",
-    "Linux-MHGURecomp.0.22.3.tar.gz",
-    "Windows-MHGURecomp.0.22.3.zip"
+    "Android-MHGURecomp.0.23.4.apk",
+    "Linux-MHGURecomp.0.23.4.tar.gz",
+    "Windows-MHGURecomp.0.23.4.zip"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
@@ -6140,8 +6109,8 @@
    ]
   },
   "yozander2009-stack/Metroid-Dread-Recomp": {
-   "stars": 535,
-   "pushed_at": "2026-12-14T12:03:00Z",
+   "stars": 549,
+   "pushed_at": "2026-12-20T10:57:12Z",
    "archived": false,
    "release": {
     "tag": "v0.7.0",
@@ -6163,14 +6132,15 @@
      "windows",
      "linux"
     ],
-    "issues30d": 26,
-    "bugs30d": 4,
-    "open": 8,
+    "issues30d": 27,
+    "bugs30d": 7,
+    "open": 15,
     "bugTitles": [
+     "game crash while using mods",
+     "Change Install Folder",
+     "Change install folder option",
      "Recomp Menu Crash",
-     "Crash: closed with code -805306369: it stopped responding and Windows closed it after 46 s",
-     "Crash (signal 11) at host pc=0x7f9e78f68d46",
-     "strange bug on 0.5.10 and black screen on 0.6.1"
+     "Crash: closed with code -805306369: it stopped responding and Windows closed it after 46 s"
     ]
    },
    "assets": [
@@ -6184,12 +6154,12 @@
    "targetsFrom": "assets"
   },
   "Zexyen/Witch-Time": {
-   "stars": 535,
-   "pushed_at": "2026-12-14T11:54:57Z",
+   "stars": 556,
+   "pushed_at": "2026-12-21T03:09:37Z",
    "archived": false,
    "release": {
-    "tag": "v0.25.0",
-    "published_at": "2026-12-13T01:35:13Z",
+    "tag": "v1.0.0",
+    "published_at": "2026-12-20T04:47:23Z",
     "prerelease": false
    },
    "targets": [
@@ -6209,23 +6179,22 @@
      "macos",
      "android"
     ],
-    "issues30d": 13,
-    "bugs30d": 4,
-    "open": 3,
+    "issues30d": 17,
+    "bugs30d": 3,
+    "open": 8,
     "bugTitles": [
+     "Black screen, no sounds, and low fps",
      "Exit code 5 (VK_ERROR_DEVICE_LOST) crashes in Chapters 1, 8, 9, 11, 12, and 14",
-     "Intel UHD 620: Crash Persistence Despite Performance Improvements",
-     "Crash after fight in Chapter 1 Verse 13",
-     "Crashing"
+     "Intel UHD 620: Crash Persistence Despite Performance Improvements"
     ]
    },
    "assets": [
-    "WitchTime-v0.25.0-aarch64.AppImage",
-    "WitchTime-v0.25.0-linux-aarch64.tar.gz",
-    "WitchTime-v0.25.0-linux-x86_64.tar.gz",
-    "WitchTime-v0.25.0-macos-arm64.tar.gz",
-    "WitchTime-v0.25.0-windows-x86_64.zip",
-    "WitchTime-v0.25.0-x86_64.AppImage"
+    "WitchTime-v1.0.0-aarch64.AppImage",
+    "WitchTime-v1.0.0-linux-aarch64.tar.gz",
+    "WitchTime-v1.0.0-linux-x86_64.tar.gz",
+    "WitchTime-v1.0.0-macos-arm64.tar.gz",
+    "WitchTime-v1.0.0-windows-x86_64.zip",
+    "WitchTime-v1.0.0-x86_64.AppImage"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
@@ -6233,7 +6202,7 @@
    ]
   },
   "PlagueDrRiess/salsburysteaks": {
-   "stars": 161,
+   "stars": 164,
    "pushed_at": "2026-11-30T06:12:32Z",
    "archived": false,
    "release": {
@@ -6251,14 +6220,12 @@
      "windows",
      "linux"
     ],
-    "issues30d": 22,
-    "bugs30d": 4,
-    "open": 12,
+    "issues30d": 18,
+    "bugs30d": 2,
+    "open": 14,
     "bugTitles": [
      "Vulkan doesn't change to OpenGL.",
-     "Shader building speed, crash",
-     "Crash at startup",
-     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 17 s"
+     "Shader building speed, crash"
     ]
    },
    "assets": [
@@ -6270,12 +6237,12 @@
    "targetsFrom": "readme"
   },
   "AksharDP/xc2-recomp": {
-   "stars": 455,
-   "pushed_at": "2026-12-13T23:08:58Z",
+   "stars": 460,
+   "pushed_at": "2026-12-21T05:39:38Z",
    "archived": false,
    "release": {
-    "tag": "v0.1.15",
-    "published_at": "2026-12-02T22:38:46Z",
+    "tag": "v0.1.16",
+    "published_at": "2026-12-21T02:07:28Z",
     "prerelease": false
    },
    "targets": [
@@ -6291,25 +6258,26 @@
      "linux"
     ],
     "issues30d": 5,
-    "bugs30d": 1,
-    "open": 5,
+    "bugs30d": 2,
+    "open": 4,
     "bugTitles": [
-     "Crash during blade creation cutscenes in Event Theater with FSR enabled"
+     "Game crashed with Vulkan (Windows / Intel Iris Xe)",
+     "VK Related Crashes (Ryzen 7 6800U - Radeon 680M - 16gb ram)"
     ]
    },
    "assets": [
-    "XC2-Setup-0.1.15-linux.AppImage",
-    "XC2-Setup-0.1.15-windows.zip"
+    "XC2-Setup-0.1.16-linux.AppImage",
+    "XC2-Setup-0.1.16-windows.zip"
    ],
    "targetsFrom": "assets"
   },
   "jmars125/xcx-recomp": {
-   "stars": 455,
-   "pushed_at": "2026-12-14T17:10:42Z",
+   "stars": 469,
+   "pushed_at": "2026-12-21T06:47:02Z",
    "archived": false,
    "release": {
-    "tag": "v0.1.23",
-    "published_at": "2026-12-03T11:10:59Z",
+    "tag": "v0.2.0",
+    "published_at": "2026-12-17T15:40:33Z",
     "prerelease": false
    },
    "targets": [
@@ -6326,25 +6294,28 @@
      "windows",
      "linux"
     ],
-    "issues30d": 1,
-    "bugs30d": 0,
-    "open": 1,
-    "bugTitles": []
+    "issues30d": 9,
+    "bugs30d": 2,
+    "open": 8,
+    "bugTitles": [
+     "Weapon editor cheat crashes when opening Items: code cave is not compiled",
+     "coop_transport_check: a Windows crash in the dtls check, and a bad-network timeout on slow runners"
+    ]
    },
    "assets": [
-    "XCX-Setup-test-0.2.0-rc1-linux.AppImage",
-    "XCX-Setup-test-0.2.0-rc1-linux.tar.gz",
-    "XCX-Setup-test-0.2.0-rc1-windows.zip"
+    "XCX-Setup-0.2.0-linux.AppImage",
+    "XCX-Setup-0.2.0-linux.tar.gz",
+    "XCX-Setup-0.2.0-windows.zip"
    ],
    "targetsFrom": "assets"
   },
   "rob646464/luigis-mansion-recompiled": {
-   "stars": 405,
-   "pushed_at": "2026-12-03T15:30:20Z",
+   "stars": 415,
+   "pushed_at": "2026-12-17T16:28:05Z",
    "archived": false,
    "release": {
-    "tag": "v1.1.7",
-    "published_at": "2026-12-02T00:11:02Z",
+    "tag": "v1.1.8",
+    "published_at": "2026-12-17T16:28:05Z",
     "prerelease": false
    },
    "targets": [
@@ -6355,25 +6326,27 @@
    "signals": {
     "readme": [],
     "readmeTargets": [],
-    "issues30d": 9,
-    "bugs30d": 0,
-    "open": 8,
-    "bugTitles": []
+    "issues30d": 10,
+    "bugs30d": 1,
+    "open": 11,
+    "bugTitles": [
+     "Crash: closed with code -1073740940: its memory got corrupted (heap corruption) after 384 s"
+    ]
    },
    "assets": [
-    "LuigisMansionRecompiled-1.1.7-linux-x86_64.tar.gz",
-    "LuigisMansionRecompiled-1.1.7-macos-arm64.tar.gz",
-    "LuigisMansionRecompiled-1.1.7-windows-x64.zip"
+    "LuigisMansionRecompiled-1.1.8-linux-x86_64.tar.gz",
+    "LuigisMansionRecompiled-1.1.8-macos-arm64.tar.gz",
+    "LuigisMansionRecompiled-1.1.8-windows-x64.zip"
    ],
    "targetsFrom": "assets"
   },
   "griches/EternalDarknessRecomp": {
-   "stars": 237,
-   "pushed_at": "2026-11-06T21:34:15Z",
+   "stars": 240,
+   "pushed_at": "2026-12-18T21:40:33Z",
    "archived": false,
    "release": {
-    "tag": "v0.9.6",
-    "published_at": "2026-10-24T20:35:29Z",
+    "tag": "v0.10.0",
+    "published_at": "2026-12-18T21:41:39Z",
     "prerelease": false
    },
    "targets": [
@@ -6392,20 +6365,20 @@
      "windows",
      "linux"
     ],
-    "issues30d": 5,
+    "issues30d": 4,
     "bugs30d": 0,
-    "open": 17,
+    "open": 18,
     "bugTitles": []
    },
    "assets": [
-    "EternalDarkness-linux-x86_64-202610242126-e9ff8d6.tar.gz",
-    "EternalDarkness-mac-202610200024-1cb3fe6.zip",
-    "EternalDarkness-windows-x64-202610200024-1cb3fe6.zip"
+    "EternalDarkness-linux-x86_64-202612182130-6d66893.tar.gz",
+    "EternalDarkness-mac-202612182130-6d66893.zip",
+    "EternalDarkness-windows-x64-202612182128-6d66893.zip"
    ],
    "targetsFrom": "assets"
   },
   "imnotsharingmyname/pcportastrobot": {
-   "stars": 1501,
+   "stars": 1541,
    "pushed_at": "2026-12-10T00:10:57Z",
    "archived": false,
    "release": {
@@ -6425,15 +6398,15 @@
      "windows",
      "linux"
     ],
-    "issues30d": 36,
-    "bugs30d": 15,
-    "open": 31,
+    "issues30d": 31,
+    "bugs30d": 16,
+    "open": 29,
     "bugTitles": [
-     "Reproducible Vulkan memory allocation crash in hero_ape_escape — Possible related fix in AnyPS5 PR #19100......",
-     "Freezing during the jump at the end of Hieroglitch Pyramid",
-     "Crash: closed with code 321 after 2551 s",
-     "Game freezes every time on Bathhouse Battle",
-     "Crash on boot: sceAudioPropagationSystemQueryMemory failed : 0x8a700001 (PPSA21567 01.019.000)"
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 581 s",
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 894 s",
+     "Cleaning interaction gets stuck in console piece ingame",
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 3621 s",
+     "Crash: closed with code 1 after 1 s"
     ]
    },
    "assets": [
@@ -6444,8 +6417,8 @@
    "targetsFrom": "assets"
   },
   "chasem-dev/sms-launcher": {
-   "stars": 671,
-   "pushed_at": "2026-12-04T03:04:32Z",
+   "stars": 680,
+   "pushed_at": "2026-12-19T22:40:14Z",
    "archived": false,
    "release": {
     "tag": "v1.2.0",
@@ -6469,33 +6442,35 @@
      "linux",
      "macos"
     ],
-    "issues30d": 11,
-    "bugs30d": 0,
-    "open": 26,
-    "bugTitles": []
+    "issues30d": 9,
+    "bugs30d": 1,
+    "open": 28,
+    "bugTitles": [
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 3 s"
+    ]
    },
    "assets": [
     "latest-linux.yml",
     "latest-mac.yml",
     "latest.yml",
-    "SMS-Launcher-1.2.0-beta.448-mac-universal.dmg",
-    "SMS-Launcher-1.2.0-beta.448-mac-universal.dmg.blockmap",
-    "SMS-Launcher-1.2.0-beta.448-mac-universal.zip",
-    "SMS-Launcher-1.2.0-beta.448-mac-universal.zip.blockmap",
-    "SMS-Launcher-1.2.0-beta.448-win-portable.exe",
-    "SMS-Launcher-Setup-1.2.0-beta.448.exe",
-    "SMS-Launcher-Setup-1.2.0-beta.448.exe.blockmap",
+    "SMS-Launcher-1.2.0-beta.490-mac-universal.dmg",
+    "SMS-Launcher-1.2.0-beta.490-mac-universal.dmg.blockmap",
+    "SMS-Launcher-1.2.0-beta.490-mac-universal.zip",
+    "SMS-Launcher-1.2.0-beta.490-mac-universal.zip.blockmap",
+    "SMS-Launcher-1.2.0-beta.490-win-portable.exe",
+    "SMS-Launcher-Setup-1.2.0-beta.490.exe",
+    "SMS-Launcher-Setup-1.2.0-beta.490.exe.blockmap",
     "SMS-Launcher.AppImage"
    ],
    "targetsFrom": "assets"
   },
   "SerenityG4K/SpaceAnimalsRecomp": {
-   "stars": 394,
-   "pushed_at": "2026-12-05T10:00:38Z",
+   "stars": 410,
+   "pushed_at": "2026-12-16T06:33:13Z",
    "archived": false,
    "release": {
-    "tag": "v1.2.0",
-    "published_at": "2026-11-21T18:02:07Z",
+    "tag": "v1.3.1",
+    "published_at": "2026-12-16T06:33:14Z",
     "prerelease": false
    },
    "targets": [
@@ -6513,24 +6488,26 @@
      "windows",
      "linux"
     ],
-    "issues30d": 20,
-    "bugs30d": 1,
-    "open": 17,
+    "issues30d": 22,
+    "bugs30d": 3,
+    "open": 13,
     "bugTitles": [
+     "Crash: closed with code -1073740940: its memory got corrupted (heap corruption) after 2026 s",
+     "Crash: closed with code -1073740940: its memory got corrupted (heap corruption) after 188 s",
      "Crash: closed with code -805306369: il ne répondait plus et Windows l'a fermé after 2703 s"
     ]
    },
    "assets": [
     "SHA256SUMS.txt",
-    "SpaceAnimalsRecomp-1.2.0-update.zip",
-    "SpaceAnimalsRecomp-1.2.0-windows.zip",
-    "SpaceAnimalsRecomp-1.2.0-x86_64.AppImage",
-    "spaceanimalsrecomp_1.2.0_amd64.deb"
+    "SpaceAnimalsRecomp-1.3.1-update.zip",
+    "SpaceAnimalsRecomp-1.3.1-windows.zip",
+    "SpaceAnimalsRecomp-1.3.1-x86_64.AppImage",
+    "spaceanimalsrecomp_1.3.1_amd64.deb"
    ],
    "targetsFrom": "assets"
   },
   "jmars125/xc3-recomp": {
-   "stars": 307,
+   "stars": 311,
    "pushed_at": "2026-12-01T14:35:54Z",
    "archived": false,
    "release": {
@@ -6553,10 +6530,10 @@
     ],
     "issues30d": 23,
     "bugs30d": 2,
-    "open": 17,
+    "open": 19,
     "bugTitles": [
-     "Game freezes after cutscene",
-     "Crash after video file"
+     "The game doesn't start and I just have a black screen",
+     "Game freezes after cutscene"
     ]
    },
    "assets": [
@@ -6566,49 +6543,56 @@
    "targetsFrom": "assets"
   },
   "Hero88go/melee-unlocked": {
-   "stars": 237,
-   "pushed_at": "2026-12-14T06:19:19Z",
+   "stars": 245,
+   "pushed_at": "2026-12-21T02:45:10Z",
    "archived": false,
    "release": {
-    "tag": "v1.0.80",
-    "published_at": "2026-12-14T06:19:20Z",
+    "tag": "v1.1.2",
+    "published_at": "2026-12-21T02:45:10Z",
     "prerelease": false
    },
    "targets": [
     "linux",
+    "macos",
     "windows"
    ],
    "signals": {
     "readme": [
-     "Windows Setup, Mac Setup (untested) and manual ZIP (https://melee-wii-yougame.pages.dev/beta)   ?",
      "Version 0.8.5 added the   experimental Mod Update  .",
-     "Mac is experimental: build it",
-     "Native DualShock 4 support is experimental."
+     "Native DualShock 4 support is experimental.",
+     "In a standard YouGame Friends beta room, the host permits each assist in",
+     "-B build-review -G \"Visual Studio 17 2022\" -A x64 -DMELEE BUILD EXPERIMENTAL PORT=ON"
     ],
     "readmeTargets": [
      "windows",
-     "linux"
+     "linux",
+     "macos"
     ],
-    "issues30d": 14,
-    "bugs30d": 1,
-    "open": 4,
+    "issues30d": 19,
+    "bugs30d": 7,
+    "open": 9,
     "bugTitles": [
-     "Arena: watching the live match backs your main game out of the lobby (background input), and the host is stuck waiting f"
+     "Crash: closed with code -1073741795: your processor doesn't have an instruction it needs after 1 s",
+     "Crash: closed with code -1073741795: your processor doesn't have an instruction it needs after 1 s",
+     "Crash: closed with code -1073741795: your processor doesn't have an instruction it needs after 1 s",
+     "Crash: closed with code -1073741795: your processor doesn't have an instruction it needs after 1 s",
+     "Crash: closed with code -1073741795: your processor doesn't have an instruction it needs after 1 s"
     ]
    },
    "assets": [
-    "MeleeUnlocked-1.0.80-linux-x86_64.tar.gz",
-    "MeleeUnlocked-1.0.80-win64.zip"
+    "MeleeUnlocked-1.1.2-linux-x86_64.tar.gz",
+    "MeleeUnlocked-1.1.2-macos-universal.zip",
+    "MeleeUnlocked-1.1.2-win64.zip"
    ],
    "targetsFrom": "assets"
   },
   "spacestate1/albw-native": {
-   "stars": 350,
-   "pushed_at": "2026-12-13T09:10:05Z",
+   "stars": 385,
+   "pushed_at": "2026-12-21T04:29:16Z",
    "archived": false,
    "release": {
-    "tag": "v0.6.1",
-    "published_at": "2026-12-13T01:14:40Z",
+    "tag": "v0.7.0",
+    "published_at": "2026-12-19T20:36:57Z",
     "prerelease": false
    },
    "targets": [
@@ -6618,36 +6602,39 @@
    ],
    "signals": {
     "readme": [
-     "(plus experimental 32-bit ARM Linux and Android builds), made from decompiled game code (based on",
+     "and Android (plus an experimental 32-bit ARM Linux build), made from decompiled game code (based on",
      "Work in progress.",
-     "Playable through the final boss on Linux and Windows, with a few remaining",
-     "bugs (including two known crashes in the final post-boss cutscenes; the credits and post-credits"
+     "Playable through the final boss, the post-boss cutscenes and the credits on",
+     "The Windows build is fully playable on Windows 10 / 11 hardware (releases up to v0.6.1 named the"
     ],
     "readmeTargets": [
      "windows",
      "linux",
      "android"
     ],
-    "issues30d": 20,
-    "bugs30d": 0,
-    "open": 17,
-    "bugTitles": []
+    "issues30d": 13,
+    "bugs30d": 2,
+    "open": 7,
+    "bugTitles": [
+     "crashing after game over",
+     "ALBW_RECORD/REPLAY: capture item strip and R3 menu actions (format change)"
+    ]
    },
    "assets": [
-    "ALBW-native-v0.6.1-armeabi-v7a.apk",
-    "ALBW-native-v0.6.1-x86_64.AppImage",
-    "ALBW-windows-v0.6.1-experimental.zip",
+    "ALBW-native-v0.7.0-armeabi-v7a.apk",
+    "ALBW-native-v0.7.0-x86_64.AppImage",
+    "ALBW-windows-v0.7.0.zip",
     "SHA256SUMS"
    ],
    "targetsFrom": "assets"
   },
   "UNDERdecoded/Gen2Recomped": {
-   "stars": 491,
-   "pushed_at": "2026-12-11T02:54:49Z",
+   "stars": 496,
+   "pushed_at": "2026-12-21T03:33:43Z",
    "archived": false,
    "release": {
-    "tag": "v0.8.68",
-    "published_at": "2026-12-11T02:54:49Z",
+    "tag": "v0.8.75",
+    "published_at": "2026-12-21T03:33:43Z",
     "prerelease": false
    },
    "targets": [
@@ -6673,30 +6660,30 @@
     ],
     "issues30d": 4,
     "bugs30d": 0,
-    "open": 6,
+    "open": 7,
     "bugTitles": []
    },
    "assets": [
-    "Gen2Recomped-0.8.68-android.apk",
-    "Gen2Recomped-0.8.68-ios.ipa",
-    "Gen2Recomped-0.8.68-linux.zip",
-    "Gen2Recomped-0.8.68-macos.zip",
-    "Gen2Recomped-0.8.68-ps5.zip",
-    "Gen2Recomped-0.8.68-rg34xxsp-stockos64-mod.zip",
-    "Gen2Recomped-0.8.68-switch.zip",
-    "Gen2Recomped-0.8.68-switch.zip.sha256",
-    "Gen2Recomped-0.8.68-windows.cer",
-    "Gen2Recomped-0.8.68-windows.msix",
-    "Gen2Recomped-0.8.68-windows.zip",
-    "Gen2Recomped-0.8.68-xbox-uwp.zip",
-    "Gen2Recomped-0.8.68.love",
+    "Gen2Recomped-0.8.75-android.apk",
+    "Gen2Recomped-0.8.75-ios.ipa",
+    "Gen2Recomped-0.8.75-linux.zip",
+    "Gen2Recomped-0.8.75-macos.zip",
+    "Gen2Recomped-0.8.75-ps5.zip",
+    "Gen2Recomped-0.8.75-rg34xxsp-stockos64-mod.zip",
+    "Gen2Recomped-0.8.75-switch.zip",
+    "Gen2Recomped-0.8.75-switch.zip.sha256",
+    "Gen2Recomped-0.8.75-windows.cer",
+    "Gen2Recomped-0.8.75-windows.msix",
+    "Gen2Recomped-0.8.75-windows.zip",
+    "Gen2Recomped-0.8.75-xbox-uwp.zip",
+    "Gen2Recomped-0.8.75.love",
     "sha256sums.txt"
    ],
    "targetsFrom": "assets"
   },
   "vfjoo888/SuperWonders": {
-   "stars": 363,
-   "pushed_at": "2026-12-13T23:07:43Z",
+   "stars": 394,
+   "pushed_at": "2026-12-17T17:46:09Z",
    "archived": false,
    "release": {
     "tag": "v1.2.0",
@@ -6717,15 +6704,15 @@
      "windows",
      "linux"
     ],
-    "issues30d": 46,
-    "bugs30d": 7,
-    "open": 4,
+    "issues30d": 45,
+    "bugs30d": 8,
+    "open": 9,
     "bugTitles": [
-     "Stuck on dark-green loading screen at startup on RADV",
-     "bug: Crash after updating from v1.0 to v1.1.2",
-     "[Linux/radv] Hang before displaying title screen",
-     "Crash: closed with code 1 after 82 s",
-     "Crash to desktop when adding new profile"
+     "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 83 s",
+     "Crash: closed with code -1073741795: your processor doesn't have an instruction it needs after 6 s",
+     "crash in long play session",
+     "Crash: SuperWonders closed with code -1073741795: your processor doesn't have an instr…",
+     "Stuck on dark-green loading screen at startup on RADV"
     ]
    },
    "assets": [
@@ -6737,12 +6724,12 @@
    "targetsFrom": "assets"
   },
   "SulphurS16/Regaliant": {
-   "stars": 629,
-   "pushed_at": "2026-12-14T17:25:05Z",
+   "stars": 654,
+   "pushed_at": "2026-12-16T09:14:07Z",
    "archived": false,
    "release": {
-    "tag": "v0.2.1",
-    "published_at": "2026-12-14T17:25:06Z",
+    "tag": "v0.2.3",
+    "published_at": "2026-12-16T09:14:07Z",
     "prerelease": false
    },
    "targets": [
@@ -6758,24 +6745,24 @@
      "linux"
     ],
     "issues30d": 50,
-    "bugs30d": 11,
-    "open": 24,
+    "bugs30d": 12,
+    "open": 31,
     "bugTitles": [
+     "Changing Graphics & Display options causes controller bindings to be changed",
+     "[Regression 0.1.10 -> 0.2.1] Graphical glitches on AMD GPU & Cutscene subtitles stuck in English",
      "If there is a DLSS plugin in the upscale folder, the game will not run and will crash.",
      "Bug Report — Intel Arc A580 (8 GB) Display Signal Hang & Black Screen Flickering on Regaliant 0.1.10",
-     "0.1.10 PPSA01342: Crash after intro at eboot+0xda3443",
-     "Reproducible crash during boot at eboot+0xa83ff8 (null read +0x78, BPE job worker)",
-     "GPU synchronization deadlock (WAIT_REG_MEM hang on gpu-acb queues)"
+     "0.1.10 PPSA01342: Crash after intro at eboot+0xda3443"
     ]
    },
    "assets": [
-    "Regaliant-0.2.1.zip",
-    "Regaliant-0.2.1.zip.sig"
+    "Regaliant-0.2.3.zip",
+    "Regaliant-0.2.3.zip.sig"
    ],
    "targetsFrom": "readme"
   },
   "Okxmir/super-mario-3d-land-recompiled": {
-   "stars": 179,
+   "stars": 181,
    "pushed_at": "2026-12-06T20:02:51Z",
    "archived": false,
    "release": {
@@ -6797,13 +6784,12 @@
      "windows",
      "linux"
     ],
-    "issues30d": 37,
-    "bugs30d": 3,
-    "open": 8,
+    "issues30d": 28,
+    "bugs30d": 2,
+    "open": 11,
     "bugTitles": [
-     "Black Screen on Fullscreen Launch and Performance Issues at Higher Resolutions",
-     "Black Screen",
-     "Crashes at World 2 Mystery Box"
+     "Stuck on preparing dependencies",
+     "Black Screen on Fullscreen Launch and Performance Issues at Higher Resolutions"
     ]
    },
    "assets": [
@@ -6813,7 +6799,7 @@
    "targetsFrom": "assets"
   },
   "portingpete/Saros-Recomp": {
-   "stars": 98,
+   "stars": 105,
    "pushed_at": "2026-12-09T13:15:13Z",
    "archived": false,
    "release": {
@@ -6831,9 +6817,9 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 21,
+    "issues30d": 23,
     "bugs30d": 7,
-    "open": 5,
+    "open": 7,
     "bugTitles": [
      "Crash: closed with code 1 after 21 s",
      "v0.4.0-rc3 crash at boot",
@@ -6874,9 +6860,9 @@
      "macos",
      "ps5"
     ],
-    "issues30d": 17,
-    "bugs30d": 6,
-    "open": 12,
+    "issues30d": 16,
+    "bugs30d": 5,
+    "open": 11,
     "bugTitles": [
      "Crash on launch",
      "[v0.2.0] Stuck on splash screen on PS5 Slim (FW 13.20); signal 11 after 1 second",
@@ -6897,12 +6883,12 @@
    ]
   },
   "gminustwo/mgs-snakes": {
-   "stars": 381,
-   "pushed_at": "2026-12-13T09:01:07Z",
+   "stars": 393,
+   "pushed_at": "2026-12-19T22:29:08Z",
    "archived": false,
    "release": {
-    "tag": "v1.1.3",
-    "published_at": "2026-12-13T04:31:00Z",
+    "tag": "v1.1.4",
+    "published_at": "2026-12-19T20:30:37Z",
     "prerelease": false
    },
    "targets": [
@@ -6924,32 +6910,32 @@
      "macos",
      "android"
     ],
-    "issues30d": 50,
+    "issues30d": 46,
     "bugs30d": 5,
-    "open": 9,
+    "open": 6,
     "bugTitles": [
+     "crash and lag on cutscenes",
      "Game crash in game menu Twin Snakes Recomp v1.1.3 Android",
      "Game crash",
      "Crashing on the first second of gameplay",
-     "Game Freeze",
-     "Crash to desktop after the end credits with Fast loading on"
+     "Game Freeze"
     ]
    },
    "assets": [
     "SHA256SUMS.txt",
-    "TwinSnakesRecomp-v1.1.3-android-arm64.apk",
-    "TwinSnakesRecomp-v1.1.3-linux-aarch64.AppImage",
-    "TwinSnakesRecomp-v1.1.3-linux-x86_64-compat.AppImage",
-    "TwinSnakesRecomp-v1.1.3-linux-x86_64.AppImage",
-    "TwinSnakesRecomp-v1.1.3-macos-arm64.zip",
-    "TwinSnakesRecomp-v1.1.3-windows-x64-compat.zip",
-    "TwinSnakesRecomp-v1.1.3-windows-x64.zip"
+    "TwinSnakesRecomp-v1.1.4-android-arm64.apk",
+    "TwinSnakesRecomp-v1.1.4-linux-aarch64.AppImage",
+    "TwinSnakesRecomp-v1.1.4-linux-x86_64-compat.AppImage",
+    "TwinSnakesRecomp-v1.1.4-linux-x86_64.AppImage",
+    "TwinSnakesRecomp-v1.1.4-macos-arm64.zip",
+    "TwinSnakesRecomp-v1.1.4-windows-x64-compat.zip",
+    "TwinSnakesRecomp-v1.1.4-windows-x64.zip"
    ],
    "targetsFrom": "assets"
   },
   "vfjoo888/Super3D": {
-   "stars": 261,
-   "pushed_at": "2026-12-13T23:07:45Z",
+   "stars": 277,
+   "pushed_at": "2026-12-20T00:27:36Z",
    "archived": false,
    "release": {
     "tag": "v0.8.0",
@@ -6962,15 +6948,16 @@
    ],
    "signals": {
     "readme": [
-     "-   Experimental two-player LAN   — In Launcher → Settings → LAN / Tailscale or F1 → Network, enter your friend's private LAN or Tailscale IPv4."
+     "-   Uncapped (experimental)   removes the software limiter.",
+     "-   Experimental LAN for 2–4 PCs   — In Launcher → Settings → LAN / Tailscale or F1 → Network, enter the private IPv4 addresses of   all other PCs  , separated by commas."
     ],
     "readmeTargets": [
      "windows",
      "linux"
     ],
     "issues30d": 47,
-    "bugs30d": 7,
-    "open": 3,
+    "bugs30d": 6,
+    "open": 5,
     "bugTitles": [
      "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 1063 s",
      "Crash: closed with code 1 after 0 s",
@@ -6988,8 +6975,8 @@
    "targetsFrom": "assets"
   },
   "sonicnext-dev/MarathonRecomp": {
-   "stars": 1055,
-   "pushed_at": "2026-12-14T16:54:35Z",
+   "stars": 1067,
+   "pushed_at": "2026-12-20T01:00:34Z",
    "archived": false,
    "release": {
     "tag": "v1.0.1",
@@ -7011,14 +6998,13 @@
      "linux",
      "macos"
     ],
-    "issues30d": 16,
-    "bugs30d": 4,
-    "open": 11,
+    "issues30d": 17,
+    "bugs30d": 3,
+    "open": 12,
     "bugTitles": [
      "Crash: closed with code -1073741819: it read or wrote memory it shouldn't (access violation) after 171 s",
      "Solaris super change voice lines are incorrect with PlayStation controllers",
-     "Crashing at startup",
-     "Game crashes CONSTANLY after finishing Mission 5"
+     "Crashing at startup"
     ]
    },
    "assets": [
@@ -7031,8 +7017,8 @@
    "targetsFrom": "assets"
   },
   "JonathanDC64/Soulbrandt": {
-   "stars": 694,
-   "pushed_at": "2026-12-14T17:28:13Z",
+   "stars": 704,
+   "pushed_at": "2026-12-16T22:41:22Z",
    "archived": false,
    "release": {
     "tag": "v0.2.2",
@@ -7040,6 +7026,7 @@
     "prerelease": false
    },
    "targets": [
+    "android",
     "linux",
     "macos",
     "windows"
@@ -7056,22 +7043,23 @@
      "linux",
      "macos"
     ],
-    "issues30d": 7,
+    "issues30d": 19,
     "bugs30d": 2,
-    "open": 1,
+    "open": 15,
     "bugTitles": [
-     "Crash: access violation reading 0xfc4aa09d8 at 0x1010a057c",
-     "Crash: access violation reading 0x12bf6709d8 at 0x10448c57c"
+     "Crash: closed with code 1 after 1310 s",
+     "Crash: closed with code 1 after 1310 s"
     ]
    },
    "assets": [
     "SHA256SUMS",
     "SHA256SUMS.sig",
-    "Soulbrandt-0.2.2-linux.tar.xz",
-    "Soulbrandt-0.2.2-macos.zip",
-    "Soulbrandt-0.2.2-source.zip",
-    "Soulbrandt-0.2.2-symbols.zip",
-    "Soulbrandt-0.2.2-windows.zip"
+    "Soulbrandt-0.2.3-pre.1-android.apk",
+    "Soulbrandt-0.2.3-pre.1-linux.tar.xz",
+    "Soulbrandt-0.2.3-pre.1-macos.zip",
+    "Soulbrandt-0.2.3-pre.1-source.zip",
+    "Soulbrandt-0.2.3-pre.1-symbols.zip",
+    "Soulbrandt-0.2.3-pre.1-windows.zip"
    ],
    "targetsFrom": "assets"
   },
@@ -7079,12 +7067,12 @@
    "missing": true
   },
   "freefrank/LostOdysseyRecomp": {
-   "stars": 1106,
-   "pushed_at": "2026-11-25T11:33:07Z",
+   "stars": 1117,
+   "pushed_at": "2026-12-20T11:43:59Z",
    "archived": false,
    "release": {
-    "tag": "v1.2.0",
-    "published_at": "2026-11-25T11:29:34Z",
+    "tag": "v1.2.3",
+    "published_at": "2026-12-20T11:40:52Z",
     "prerelease": false
    },
    "targets": [
@@ -7102,29 +7090,27 @@
      "linux",
      "macos"
     ],
-    "issues30d": 12,
-    "bugs30d": 4,
-    "open": 24,
+    "issues30d": 8,
+    "bugs30d": 2,
+    "open": 16,
     "bugTitles": [
      "[Bug] Game crashing during cutscene in final dungeon",
-     "[Bug][Windows][Vulkan] Random gameplay freezes while audio continues – RTX 2080 SUPER",
-     "Crash: closed with code 1 after 1258 s",
-     "Crash upon entering Ipsilon Mountains"
+     "[Bug][Windows][Vulkan] Random gameplay freezes while audio continues – RTX 2080 SUPER"
     ]
    },
    "assets": [
-    "LostOdysseyRecomp-android-arm64-v1.2.0.apk",
-    "LostOdysseyRecomp-linux-x64-v1.2.0.AppImage",
-    "LostOdysseyRecomp-linux-x64-v1.2.0.flatpak",
-    "LostOdysseyRecomp-linux-x64-v1.2.0.tar.gz",
-    "LostOdysseyRecomp-macos-arm64-v1.2.0.dmg",
-    "LostOdysseyRecomp-windows-x64-v1.2.0.zip"
+    "LostOdysseyRecomp-android-arm64-v1.2.3.apk",
+    "LostOdysseyRecomp-linux-x64-v1.2.3.AppImage",
+    "LostOdysseyRecomp-linux-x64-v1.2.3.flatpak",
+    "LostOdysseyRecomp-linux-x64-v1.2.3.tar.gz",
+    "LostOdysseyRecomp-macos-arm64-v1.2.3.dmg",
+    "LostOdysseyRecomp-windows-x64-v1.2.3.zip"
    ],
    "targetsFrom": "assets"
   },
   "keklick1337/silent-hill-pc": {
-   "stars": 868,
-   "pushed_at": "2026-12-13T02:55:01Z",
+   "stars": 859,
+   "pushed_at": "2026-12-21T05:26:48Z",
    "archived": false,
    "release": {
     "tag": "v1.4.3",
@@ -7167,12 +7153,12 @@
    "targetsFrom": "assets"
   },
   "TheDemandingNinja/Pluckomp": {
-   "stars": 43,
-   "pushed_at": "2026-12-11T01:08:57Z",
+   "stars": 52,
+   "pushed_at": "2026-12-20T02:36:40Z",
    "archived": false,
    "release": {
-    "tag": "v0.3.0",
-    "published_at": "2026-12-11T01:14:34Z",
+    "tag": "v0.4.0",
+    "published_at": "2026-12-20T02:37:47Z",
     "prerelease": false
    },
    "targets": [
@@ -7181,17 +7167,16 @@
    ],
    "signals": {
     "readme": [
-     "Alpha, for testers.",
-     "Frame rates above 30 fps are experimental and glitchy.",
-     "dynamic resolution, FSR 1 or (experimental) FSR 3.1 or DLSS upscaling of the 3D scene, frame limit up to 144 or unlimited (above 30 is experimental), VSync, aspect ratio,"
+     "- Upscaling with AMD FSR, or NVIDIA DLSS on RTX cards (experimental, downloaded on request)",
+     "experimental: expect wrong movement, animation or timing."
     ],
     "readmeTargets": [
      "windows",
      "linux"
     ],
-    "issues30d": 22,
+    "issues30d": 23,
     "bugs30d": 4,
-    "open": 6,
+    "open": 2,
     "bugTitles": [
      "The new linux build compiles successfully but crashes on launch with an \"exit code 71\" error (SteamOS)",
      "Photo Mode crashes game instantly",
@@ -7200,8 +7185,8 @@
     ]
    },
    "assets": [
-    "Pluckomp-0.3.0-linux-x64.zip",
-    "Pluckomp-0.3.0-windows-x64.zip",
+    "Pluckomp-0.4.0-linux-x64.zip",
+    "Pluckomp-0.4.0-windows-x64.zip",
     "pluckomp-toolchain-2c3f48bb31e410c6-windows-x64.zip",
     "pluckomp-toolchain-959f62a581dd847c-linux-x64.zip",
     "release.json",
@@ -7210,7 +7195,7 @@
    "targetsFrom": "assets"
   },
   "pixl27/ProjectReLink": {
-   "stars": 603,
+   "stars": 604,
    "pushed_at": "2026-12-07T13:13:47Z",
    "archived": false,
    "release": {
@@ -7226,7 +7211,7 @@
     "readmeTargets": [
      "windows"
     ],
-    "issues30d": 27,
+    "issues30d": 28,
     "bugs30d": 5,
     "open": 24,
     "bugTitles": [
@@ -7246,12 +7231,12 @@
    "targetsFrom": "assets"
   },
   "nsmbu-recomp/nsmbu-recomp": {
-   "stars": 222,
-   "pushed_at": "2026-12-13T22:41:54Z",
+   "stars": 231,
+   "pushed_at": "2026-12-20T08:35:20Z",
    "archived": false,
    "release": {
-    "tag": "v0.14.0",
-    "published_at": "2026-12-13T21:55:21Z",
+    "tag": "v0.16.1",
+    "published_at": "2026-12-19T20:48:18Z",
     "prerelease": false
    },
    "targets": [
@@ -7271,27 +7256,27 @@
      "android",
      "ios"
     ],
-    "issues30d": 47,
-    "bugs30d": 11,
-    "open": 4,
+    "issues30d": 50,
+    "bugs30d": 10,
+    "open": 2,
     "bugTitles": [
+     "Black Screen bug",
      "crash",
      "CRASH: Windows exception C0000005 at 00007FF69129B661 in nsmbu.exe+0x1ADB661 (base 00007FF68F7C0000)",
      "The Same Error as the Black Screen",
-     "Crash: closed with code 1 after 222 s",
-     "The game crashes after the latest update."
+     "Crash: closed with code 1 after 222 s"
     ]
    },
    "assets": [
-    "NSMBU-v0.14.0-android-arm64.apk",
-    "NSMBU-v0.14.0-android-x86_64.apk",
-    "NSMBU-v0.14.0-linux-aarch64.AppImage",
-    "NSMBU-v0.14.0-linux-aarch64.zip",
-    "NSMBU-v0.14.0-linux-x86_64.AppImage",
-    "NSMBU-v0.14.0-linux-x86_64.zip",
-    "NSMBU-v0.14.0-macos-arm64.zip",
-    "NSMBU-v0.14.0-windows-arm64.zip",
-    "NSMBU-v0.14.0-windows-x86_64.zip",
+    "NSMBU-v0.16.1-devel.441954bf-android-arm64.apk",
+    "NSMBU-v0.16.1-devel.441954bf-android-x86_64.apk",
+    "NSMBU-v0.16.1-devel.441954bf-linux-aarch64.AppImage",
+    "NSMBU-v0.16.1-devel.441954bf-linux-aarch64.zip",
+    "NSMBU-v0.16.1-devel.441954bf-linux-x86_64.AppImage",
+    "NSMBU-v0.16.1-devel.441954bf-linux-x86_64.zip",
+    "NSMBU-v0.16.1-devel.441954bf-macos-arm64.zip",
+    "NSMBU-v0.16.1-devel.441954bf-windows-arm64.zip",
+    "NSMBU-v0.16.1-devel.441954bf-windows-x86_64.zip",
     "SHA256SUMS.txt"
    ],
    "targetsFrom": "assets",
@@ -7300,8 +7285,8 @@
    ]
   },
   "Yokimitsuro/khdays-port": {
-   "stars": 263,
-   "pushed_at": "2026-12-10T23:05:55Z",
+   "stars": 271,
+   "pushed_at": "2026-12-20T05:40:30Z",
    "archived": false,
    "release": {
     "tag": "v0.1.5",
@@ -7323,14 +7308,14 @@
      "macos",
      "switch"
     ],
-    "issues30d": 4,
+    "issues30d": 1,
     "bugs30d": 0,
-    "open": 11,
+    "open": 12,
     "bugTitles": []
    },
    "assets": [
-    "KH-Studio-0.1.6-beta.194.zip",
-    "KH358-2-Days-Port-Setup-0.1.6-beta.194.exe"
+    "KH-Studio-0.1.6-beta.196.zip",
+    "KH358-2-Days-Port-Setup-0.1.6-beta.196.exe"
    ],
    "targetsFrom": "assets",
    "targetsReadmeOnly": [
@@ -7378,12 +7363,12 @@
    ]
   },
   "weile10000/xc2-ns2-recomp": {
-   "stars": 386,
-   "pushed_at": "2026-12-14T15:50:35Z",
+   "stars": 413,
+   "pushed_at": "2026-12-21T08:55:18Z",
    "archived": false,
    "release": {
-    "tag": "v0.4.0",
-    "published_at": "2026-12-11T11:52:32Z",
+    "tag": "v0.5.0",
+    "published_at": "2026-12-20T12:31:28Z",
     "prerelease": false
    },
    "targets": [
@@ -7400,31 +7385,30 @@
      "windows",
      "switch"
     ],
-    "issues30d": 38,
-    "bugs30d": 5,
-    "open": 15,
+    "issues30d": 34,
+    "bugs30d": 4,
+    "open": 16,
     "bugTitles": [
+     "The game always crashes at the exact same spot during a cutscene.",
+     "[Bug] Crash immediately upon clicking \"Play\" in launcher on ROG Ally X (v0.4.1)",
      "Quest \"Concerned Carpenter\" softlocks: only 1 of 3 Level 9 Nabadan Gogols spawns at Waytree",
-     "softlocked in chap. 4 quest",
-     "[0.3.6]与npc对话出现freeze画面冻结，有语音",
-     "Freeze - blackscreen during cutscene whenever a flashback occur",
-     "序章进会长房间开始剧情后，尼亚等人出场会直接黑屏，显示器显示无信号，但是声音会继续播放，只能重启解决。"
+     "softlocked in chap. 4 quest"
     ]
    },
    "assets": [
     "SHA256SUMS.txt",
-    "xc2-launcher-0.4.0-src.zip",
-    "XC2-package-dist-0.4.0.zip"
+    "xc2-launcher-0.5.0-src.zip",
+    "XC2-package-dist-0.5.0.zip"
    ],
    "targetsFrom": "readme"
   },
   "Shmargus/GSRecomp": {
-   "stars": 196,
-   "pushed_at": "2026-12-11T15:13:09Z",
+   "stars": 208,
+   "pushed_at": "2026-12-18T18:10:31Z",
    "archived": false,
    "release": {
-    "tag": "0.9.5",
-    "published_at": "2026-12-11T15:13:09Z",
+    "tag": "0.9.6",
+    "published_at": "2026-12-18T18:10:32Z",
     "prerelease": true
    },
    "targets": [
@@ -7441,27 +7425,26 @@
      "linux"
     ],
     "issues30d": 41,
-    "bugs30d": 2,
-    "open": 15,
+    "bugs30d": 1,
+    "open": 17,
     "bugTitles": [
-     "Android: TLA Crashes on startup from 0.9.3 on",
-     "Randomizer Potential Softlocks"
+     "Android: TLA Crashes on startup from 0.9.3 on"
     ]
    },
    "assets": [
-    "GoldenSunRecompiled-0.9.5-android.apk",
-    "GoldenSunRecompiled-0.9.5-linux.zip",
-    "GoldenSunRecompiled-0.9.5-windows.zip"
+    "GoldenSunRecompiled-0.9.6-android.apk",
+    "GoldenSunRecompiled-0.9.6-linux.zip",
+    "GoldenSunRecompiled-0.9.6-windows.zip"
    ],
    "targetsFrom": "assets"
   },
   "iCosiSenpai/age-of-decomp": {
-   "stars": 93,
-   "pushed_at": "2026-12-14T11:04:45Z",
+   "stars": 106,
+   "pushed_at": "2026-12-17T22:54:55Z",
    "archived": false,
    "release": {
-    "tag": "v0.4.4",
-    "published_at": "2026-12-13T04:09:27Z",
+    "tag": "v0.4.5",
+    "published_at": "2026-12-14T23:01:50Z",
     "prerelease": false
    },
    "targets": [
@@ -7477,21 +7460,20 @@
      "windows",
      "linux"
     ],
-    "issues30d": 19,
-    "bugs30d": 5,
-    "open": 10,
+    "issues30d": 20,
+    "bugs30d": 4,
+    "open": 11,
     "bugTitles": [
-     "Crash code 70 when I kill Miasgayla",
+     "game doesn't start at all",
+     "Permanent black screen when launch",
      "RecompLauncher's developer guide changed",
-     "RecompLauncher's developer guide changed",
-     "[AMD RX 6800 XT ] Black screen on 3D rendering (2D UI & audio work at 60 FPS) - host memory import failed (-1000072003)",
-     "game freezes during combat"
+     "Crash code 70 when I kill Miasgayla"
     ]
    },
    "assets": [
-    "AgeOfDecomp-v0.4.4-Linux-x64.AppImage",
-    "AgeOfDecomp-v0.4.4-Linux-x64.tar.xz",
-    "AgeOfDecomp-v0.4.4-Windows-x64.zip",
+    "AgeOfDecomp-v0.4.5-Linux-x64.AppImage",
+    "AgeOfDecomp-v0.4.5-Linux-x64.tar.xz",
+    "AgeOfDecomp-v0.4.5-Windows-x64.zip",
     "SHA256SUMS-Linux.txt",
     "SHA256SUMS.txt"
    ],
